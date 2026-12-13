@@ -1,0 +1,469 @@
+{
+  "carrera": "Licenciatura en Fonoaudiología",
+  "facultad": "Ciencias Médicas",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Fonoaudiologia-2026.pdf",
+  "revision": "última revisión marzo 2025",
+  "duracion": "11 períodos académicos de asignaturas y práctica profesional de 800 horas (PDF); la oferta indica 4.5 años.",
+  "total_asignaturas": 47,
+  "total_uv": 174,
+  "periodos": [
+    {
+      "nombre": "Primer período Primer año",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FAE-0201",
+          "nombre": "Psicología General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FAE-0301",
+          "nombre": "Introducción a la Rehabilitación",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "FAE-0401",
+          "nombre": "Introducción a la Fonoaudiología",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Nivel de Lengua I (Optativa de Lenguas Extranjeras)",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período (Primer año)",
+      "asignaturas": [
+        {
+          "codigo": "FAE-0602",
+          "nombre": "Lingüística I",
+          "uv": 4,
+          "requisitos": [
+            "EG-011"
+          ]
+        },
+        {
+          "codigo": "FAE-0702",
+          "nombre": "Psicología Evolutiva I",
+          "uv": 4,
+          "requisitos": [
+            "FAE-0201"
+          ]
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período (Primer año)",
+      "asignaturas": [
+        {
+          "codigo": "FAE-1003",
+          "nombre": "Lingüística II",
+          "uv": 4,
+          "requisitos": [
+            "FAE-0602"
+          ]
+        },
+        {
+          "codigo": "FAE-1103",
+          "nombre": "Psicología Evolutiva II",
+          "uv": 4,
+          "requisitos": [
+            "FAE-0702"
+          ]
+        },
+        {
+          "codigo": "FAE-1203",
+          "nombre": "Anatomía y Fisiología I",
+          "uv": 3,
+          "requisitos": [
+            "FAE-0301",
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "FAE-1303",
+          "nombre": "Embriología y Genética",
+          "uv": 3,
+          "requisitos": [
+            "FAE-0301",
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "R-150-170; RR-171-190",
+          "nombre": "Optativa Arte o Deporte (Educación Artística ó Cultura Física)",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "FAE-1504",
+          "nombre": "Adquisición y Desarrollo del Lenguaje",
+          "uv": 3,
+          "requisitos": [
+            "FAE-0702"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FAE-1704",
+          "nombre": "Bases Pedagógicas y Etica para Fonoaudiólogos",
+          "uv": 3,
+          "requisitos": [
+            "FF-101",
+            "FAE-0401"
+          ]
+        },
+        {
+          "codigo": "FAE-1804",
+          "nombre": "Anatomía y Fisiología para Fonoaudiólogos II",
+          "uv": 3,
+          "requisitos": [
+            "FAE-1203",
+            "BI-121"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período (Segundo año)",
+      "asignaturas": [
+        {
+          "codigo": "FAE-1905",
+          "nombre": "Sociolingüística",
+          "uv": 4,
+          "requisitos": [
+            "SC-101",
+            "FAE-1003"
+          ]
+        },
+        {
+          "codigo": "FAE-2005",
+          "nombre": "Psicolingüística",
+          "uv": 4,
+          "requisitos": [
+            "FAE-1003",
+            "FAE-1103"
+          ]
+        },
+        {
+          "codigo": "FAE-2105",
+          "nombre": "Audiología I",
+          "uv": 4,
+          "requisitos": [
+            "FAE-1804"
+          ]
+        },
+        {
+          "codigo": "MM-112",
+          "nombre": "Matemática 112",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período (Segundo año)",
+      "asignaturas": [
+        {
+          "codigo": "FAE-2306",
+          "nombre": "Trastornos Fonológicos y de Articulación",
+          "uv": 4,
+          "requisitos": [
+            "FAE-1804",
+            "FAE-1504"
+          ]
+        },
+        {
+          "codigo": "FAE-2406",
+          "nombre": "Trastornos de Lenguaje de 0 a 21 años",
+          "uv": 4,
+          "requisitos": [
+            "FAE-1504",
+            "FAE-1704"
+          ]
+        },
+        {
+          "codigo": "FAE-2506",
+          "nombre": "Audiología II",
+          "uv": 5,
+          "requisitos": [
+            "FAE-2105"
+          ]
+        },
+        {
+          "codigo": "MM-241",
+          "nombre": "Bioestadística",
+          "uv": 5,
+          "requisitos": [
+            "MM-112"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "FAE-2707",
+          "nombre": "Trastornos del Habla en Adultos",
+          "uv": 4,
+          "requisitos": [
+            "FAE-1804",
+            "FAE-1704",
+            "FAE-2306"
+          ]
+        },
+        {
+          "codigo": "FAE-2807",
+          "nombre": "Trastornos del Lenguaje en Adultos",
+          "uv": 4,
+          "requisitos": [
+            "FAE-2406",
+            "FAE-1704"
+          ]
+        },
+        {
+          "codigo": "FAE-2907",
+          "nombre": "Prevención e intervención temprana en Fonoaudiología",
+          "uv": 3,
+          "requisitos": [
+            "FAE-2306",
+            "FAE-2406",
+            "FAE-2506"
+          ]
+        },
+        {
+          "codigo": "FAE-3007",
+          "nombre": "Audiología III",
+          "uv": 4,
+          "requisitos": [
+            "FAE-2506"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período (Tercer año)",
+      "asignaturas": [
+        {
+          "codigo": "FAE-3108",
+          "nombre": "Trastornos del habla y Lenguaje asociados a otras patologías",
+          "uv": 4,
+          "requisitos": [
+            "FAE-1504"
+          ]
+        },
+        {
+          "codigo": "FAE-3208",
+          "nombre": "Evaluación e intervención Fonoaudiológica",
+          "uv": 4,
+          "requisitos": [
+            "FAE-2306",
+            "FAE-2406",
+            "FAE-2707",
+            "FAE-2807",
+            "FAE-3007"
+          ]
+        },
+        {
+          "codigo": "FAE-3308",
+          "nombre": "Métodos de Investigación para Fonoaudiólogos",
+          "uv": 4,
+          "requisitos": [
+            "MM-241"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período (Tercer año)",
+      "asignaturas": [
+        {
+          "codigo": "FAE-3509",
+          "nombre": "Trastornos de la Fluidez",
+          "uv": 3,
+          "requisitos": [
+            "FAE-1504",
+            "FAE1704",
+            "FAE-3108"
+          ]
+        },
+        {
+          "codigo": "FAE-3609",
+          "nombre": "Consejería",
+          "uv": 4,
+          "requisitos": [
+            "FAE-2707",
+            "FAE-2807",
+            "FAE-2907",
+            "FAE-3007"
+          ]
+        },
+        {
+          "codigo": "FAE-3709",
+          "nombre": "Práctica Supervisada I",
+          "uv": 4,
+          "requisitos": [
+            "FAE-2707",
+            "FAE-2807",
+            "FAE-3007",
+            "FAE-3108",
+            "FAE-3208",
+            "FAE-2907"
+          ]
+        },
+        {
+          "codigo": "FAE-3809",
+          "nombre": "Intervención Fonoaudiológica en Trastornos de la Audición",
+          "uv": 4,
+          "requisitos": [
+            "FAE-3007"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "FAE-3910",
+          "nombre": "Trastornos de la Deglución",
+          "uv": 4,
+          "requisitos": [
+            "FAE-1804",
+            "FAE-2707"
+          ]
+        },
+        {
+          "codigo": "FAE-4010",
+          "nombre": "Sistemas Aumentativos y/o Alternativos de Comunicación",
+          "uv": 4,
+          "requisitos": [
+            "FAE-1504",
+            "FAE-1704",
+            "FAE-2506",
+            "FAE3108",
+            "FAE-3809"
+          ]
+        },
+        {
+          "codigo": "FAE-4110",
+          "nombre": "Práctica Supervisada II",
+          "uv": 4,
+          "requisitos": [
+            "FAE-3509",
+            "FAE-3809"
+          ]
+        },
+        {
+          "codigo": "FAE-4210",
+          "nombre": "Trastornos del Lenguaje Escrito",
+          "uv": 3,
+          "requisitos": [
+            "FAE-1504",
+            "FAE-1704"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período (Cuarto año)",
+      "asignaturas": [
+        {
+          "codigo": "FAE-4311",
+          "nombre": "Trastornos de la Voz",
+          "uv": 3,
+          "requisitos": [
+            "FAE-1804",
+            "FAE-3910"
+          ]
+        },
+        {
+          "codigo": "FAE-4411",
+          "nombre": "Desarrollo Gerencial para Fonoaudiólogos",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "FAE-4511",
+          "nombre": "Práctica Supervisada III",
+          "uv": 4,
+          "requisitos": [
+            "FAE-3910",
+            "FAE-4010",
+            "FAE-4110",
+            "FAE-4210"
+          ]
+        },
+        {
+          "codigo": "FAE-4611",
+          "nombre": "Métodos de Investigación aplicados a la Fonoaudiología",
+          "uv": 4,
+          "requisitos": [
+            "FAE-3910",
+            "FAE-4010",
+            "FAE-3208",
+            "FAE3308"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto año, Tercer periodo",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional de 800 horas, obligatoria",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Oferta: presencial, solo CU, compite por cupo, entrevista. El archivo enlazado es Fonoaudiologia-2026.pdf pero la revisión impresa es marzo 2025. Verificación: 47 asignaturas en la tabla, igual que 'TOTAL DE ASIGNATURAS 47' impreso; el PDF no imprime total de UV: 174 es la suma de UV explícitas (Nivel de Lengua I sin código ni UV impresos, uv=null; la Práctica Profesional de 800 horas del tercer período de cuarto año va como registro extra sin código/UV, no contada en las 47, por lo que periodos contiene 48 registros). Los encabezados se reinician cada año; se añadió el año entre paréntesis. Anomalías tal cual: requisitos sin guion FAE1704 (FAE-3509), FAE3108 (FAE-4010) y FAE3308 (FAE-4611), huérfanos literales; separadores con ':' en FAE-4511/FAE-4611; código de optativa impreso en tres renglones 'R / R-150-170 / RR-171-190', registrado 'R-150-170; RR-171-190'; Optativa de Ciencias Naturales sin código ni requisito impreso."
+}

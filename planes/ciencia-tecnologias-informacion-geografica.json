@@ -1,0 +1,485 @@
+{
+  "carrera": "Licenciatura en Ciencia y Tecnologías de la Información Geográfica",
+  "facultad": "Ciencias Espaciales",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Ciencia-y-Tecnologia-de-la-Informacion-Geografica-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "4 años",
+  "total_asignaturas": 49,
+  "total_uv": 200,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemáticas I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "CTE-120",
+          "nombre": "Introducción a la CTIG",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filisofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-121",
+          "nombre": "Introducción a los Sistemas Computacionales",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "CTE-122",
+          "nombre": "Cartografía I",
+          "uv": 5,
+          "requisitos": [
+            "CTE-120"
+          ]
+        },
+        {
+          "codigo": "CTE-123",
+          "nombre": "Catastro I",
+          "uv": 4,
+          "requisitos": [
+            "CTE-120"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-131",
+          "nombre": "Algoritmos y estructuras de datos",
+          "uv": 4,
+          "requisitos": [
+            "CTE-121"
+          ]
+        },
+        {
+          "codigo": "MM-201",
+          "nombre": "Calculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "CTE-132",
+          "nombre": "Cartografía II",
+          "uv": 5,
+          "requisitos": [
+            "CTE-122"
+          ]
+        },
+        {
+          "codigo": "CTE-133",
+          "nombre": "Catrasto II",
+          "uv": 4,
+          "requisitos": [
+            "CTE-123"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-211",
+          "nombre": "Geodesia",
+          "uv": 4,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-401",
+          "nombre": "Estadística",
+          "uv": 3,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "CTE-212",
+          "nombre": "Programación orientada a Objetos",
+          "uv": 4,
+          "requisitos": [
+            "CTE-131"
+          ]
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "CTE-213",
+          "nombre": "Intriducción al CAD (Electiva 1)",
+          "uv": 3,
+          "requisitos": [
+            "cTE-132"
+          ]
+        },
+        {
+          "codigo": "CTE-214",
+          "nombre": "Calidad de la información geográfica (Electiva 1)",
+          "uv": 3,
+          "requisitos": [
+            "CTE-132"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-221",
+          "nombre": "Base de Datos I",
+          "uv": 5,
+          "requisitos": [
+            "CTE-212"
+          ]
+        },
+        {
+          "codigo": "CTE-222",
+          "nombre": "Fundamentos de sistemas de Información Geográfica (SIG)",
+          "uv": 4,
+          "requisitos": [
+            "CTE-132",
+            "CTE-211"
+          ]
+        },
+        {
+          "codigo": "CTE-223",
+          "nombre": "Topografía y Laboratorio",
+          "uv": 5,
+          "requisitos": [
+            "CTE-211"
+          ]
+        },
+        {
+          "codigo": "HN-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "CTE-224",
+          "nombre": "Valoración Catastral (Electiva 2)",
+          "uv": 4,
+          "requisitos": [
+            "CTE-133"
+          ]
+        },
+        {
+          "codigo": "CTE-225",
+          "nombre": "Atlas Electrónicos (Electiva 2)",
+          "uv": 4,
+          "requisitos": [
+            "CTE-133"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-231",
+          "nombre": "Fotogrametría",
+          "uv": 5,
+          "requisitos": [
+            "CTE-122",
+            "CTE-211"
+          ]
+        },
+        {
+          "codigo": "CTE-232",
+          "nombre": "Sistemas de Posicionamiento Global",
+          "uv": 4,
+          "requisitos": [
+            "CTE-211",
+            "CTE-223"
+          ]
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "FS-100",
+          "nombre": "Fisica General I",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "EO-025",
+          "nombre": "Redación General",
+          "uv": 4,
+          "requisitos": [
+            "EG-011"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-311",
+          "nombre": "Geografía de Honduras",
+          "uv": 3,
+          "requisitos": [
+            "HH-101"
+          ]
+        },
+        {
+          "codigo": "CTE-315",
+          "nombre": "Sistema de Información Catastral (Electiva 3)",
+          "uv": 4,
+          "requisitos": [
+            "CTE-222"
+          ]
+        },
+        {
+          "codigo": "CTE-316",
+          "nombre": "Evaluación de Impacto Ambiental (Electiva 3)",
+          "uv": 4,
+          "requisitos": [
+            "CTE-222"
+          ]
+        },
+        {
+          "codigo": "CTE-317",
+          "nombre": "Gestión de Riesgos (Electiva 3)",
+          "uv": 4,
+          "requisitos": [
+            "CTE-222"
+          ]
+        },
+        {
+          "codigo": "CTE-312",
+          "nombre": "Base de Datos II",
+          "uv": 5,
+          "requisitos": [
+            "CTE-221"
+          ]
+        },
+        {
+          "codigo": "CTE-313",
+          "nombre": "Percepción Remota I",
+          "uv": 5,
+          "requisitos": [
+            "FS-100",
+            "CTE-222"
+          ]
+        },
+        {
+          "codigo": "CTE-314",
+          "nombre": "Análisis y Modelamiento Espacial",
+          "uv": 4,
+          "requisitos": [
+            "CTE-222",
+            "MM-401"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-321",
+          "nombre": "SIG basado en software libre",
+          "uv": 5,
+          "requisitos": [
+            "CTE-222",
+            "CTE-313"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Cultura Fisica y Deporte o Arte (Electiva General)",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "CTE-322",
+          "nombre": "Percepción Remota II",
+          "uv": 5,
+          "requisitos": [
+            "CTE-313"
+          ]
+        },
+        {
+          "codigo": "CTE-323",
+          "nombre": "Geoestadística",
+          "uv": 4,
+          "requisitos": [
+            "CTE-314"
+          ]
+        },
+        {
+          "codigo": "CTE-324",
+          "nombre": "Ánalisis de Redes",
+          "uv": 3,
+          "requisitos": [
+            "CTE-314"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-331",
+          "nombre": "Servicios de Información Geográfica en Línea",
+          "uv": 4,
+          "requisitos": [
+            "CTE-321"
+          ]
+        },
+        {
+          "codigo": "CTE-332",
+          "nombre": "Administración de Proyectos",
+          "uv": 3,
+          "requisitos": [
+            "CTE-314"
+          ]
+        },
+        {
+          "codigo": "CTE-333",
+          "nombre": "Procesamiento Digital de Imágenes",
+          "uv": 4,
+          "requisitos": [
+            "CTE-322"
+          ]
+        },
+        {
+          "codigo": "CTE-334",
+          "nombre": "Desarrollo de aplicaciones sistemas de Información Geográfica",
+          "uv": 5,
+          "requisitos": [
+            "CTE-314"
+          ]
+        },
+        {
+          "codigo": "CTE-335",
+          "nombre": "Seminario de Innovaciones geotecnológicas",
+          "uv": 3,
+          "requisitos": [
+            "CTE-324"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-411",
+          "nombre": "Introducción a las Infraestructuras de Datos Espaciales",
+          "uv": 3,
+          "requisitos": [
+            "CTE-331"
+          ]
+        },
+        {
+          "codigo": "CTE-412",
+          "nombre": "Ordenamiento Territorial",
+          "uv": 4,
+          "requisitos": [
+            "CTE-314"
+          ]
+        },
+        {
+          "codigo": "CTE-413",
+          "nombre": "Redes Geodésicas (Electiva 4)",
+          "uv": 4,
+          "requisitos": [
+            "CTE-331",
+            "CTE-211"
+          ]
+        },
+        {
+          "codigo": "CTE-414",
+          "nombre": "Geo servicios web Map Service y Estándares (Electiva 4)",
+          "uv": 4,
+          "requisitos": [
+            "CTE-331",
+            "CTE-221"
+          ]
+        },
+        {
+          "codigo": "CTE-420",
+          "nombre": "Metadatos y Nomenclátor",
+          "uv": 4,
+          "requisitos": [
+            "CTE-331"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-421",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "PDF VOAE de 2 páginas; tabla en pág. 2, CU según oferta académica. El título impreso del plan dice 'Licenciatura en Ciencia y Tecnología de la Información Geográfica' (singular), mientras la oferta académica y el título a obtener (pág. 1) dicen 'Ciencia y Tecnologías' (plural); la oferta además lista la carrera dos veces, una en singular y otra en plural, con la misma duración de 4 años: es la misma carrera, un solo plan. Totales impresos: TOTAL ASIGNATURAS 49, TOTAL U.V 200. La tabla lista 54 registros que suman 219 UV porque incluye todas las opciones electivas: Electiva 1 (CTE-213/CTE-214, 3 UV), Electiva 2 (CTE-224/CTE-225, 4 UV), Electiva 3 (CTE-315/CTE-316/CTE-317, 4 UV) y Electiva 4 (CTE-413/CTE-414, 4 UV); eligiendo una de cada grupo se obtienen 49 asignaturas / 200 UV, coincide con lo impreso. Nota impresa: 'De las asignaturas ELECTIVAS I, II y III solo se debe cursar una' (se interpreta una de cada grupo, que es lo que cuadra con los totales; la Electiva 4 no se menciona en la nota). Sumas por período (registros): 21, 21, 18, 21, 26, 21, 29, 20, 19, 19, 4. La Electiva General del octavo período trae código impreso 'Variable' (registrada con codigo vacío). Requisito textual de CTE-421: 'Aprobado el 90% de asignaturas' (requisitos=[]). Anomalías tal cual impresas: encabezado 'NOVENO PRIMER PERÍODO' para el noveno período; 'Filisofía', 'Catrasto II', 'Intriducción al CAD', 'Redación General', 'Fisica General I', 'Cultura Fisica', 'Ánalisis de Redes' y 'Calculo I' sin acento; requisito 'cTE-132' con minúscula en CTE-213; HN-101 Historia de Honduras en el quinto período pero CTE-311 pide HH-101, código huérfano (no existe HH-101 en la tabla). Práctica Profesional Supervisada de 800 horas, 40 horas de trabajo social y Taller de Investigación en paralelo: requisitos de graduación pág. 1, no vienen como asignaturas en la tabla. Salida lateral: los primeros 7 períodos comparten asignaturas con el Técnico en Sistemas de Información Geográfica con Énfasis en Catastro."
+}

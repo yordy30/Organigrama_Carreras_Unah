@@ -1,0 +1,585 @@
+{
+  "carrera": "Arquitectura",
+  "facultad": "Humanidades y Artes",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Arquitectura-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "5 años y medio (2 semestres por año, 10 períodos).",
+  "total_asignaturas": 66,
+  "total_uv": 280.5,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AQ-201",
+          "nombre": "Métodos de Investigación",
+          "uv": 3.5,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AQ-401",
+          "nombre": "Representación Gráfica para el Diseño",
+          "uv": 4.5,
+          "requisitos": []
+        },
+        {
+          "codigo": "AQ-501",
+          "nombre": "Fundamentos de Diseño I",
+          "uv": 6,
+          "requisitos": []
+        },
+        {
+          "codigo": "MMA-601",
+          "nombre": "Matemática para Diseño I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Curso Inducción a la Arquitectura",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "AQ-212",
+          "nombre": "Introducción a la Historia y Teoría a la Arquitectura",
+          "uv": 3.5,
+          "requisitos": []
+        },
+        {
+          "codigo": "AQ-402",
+          "nombre": "Representación Arquitectónica I",
+          "uv": 4.5,
+          "requisitos": [
+            "AQ-401",
+            "AQ-501"
+          ]
+        },
+        {
+          "codigo": "AQ-502",
+          "nombre": "Fundamentos de Diseño II",
+          "uv": 6,
+          "requisitos": [
+            "AQ-501"
+          ]
+        },
+        {
+          "codigo": "FSG-612",
+          "nombre": "Física para la Arquitectura",
+          "uv": 4,
+          "requisitos": [
+            "MMA-601"
+          ]
+        },
+        {
+          "codigo": "MMA-602",
+          "nombre": "Matemática para Diseño II",
+          "uv": 4,
+          "requisitos": [
+            "MMA-601"
+          ]
+        },
+        {
+          "codigo": "AQ-612",
+          "nombre": "Sistemas Estructurales I",
+          "uv": 4.5,
+          "requisitos": [
+            "MMA-601"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "AQ-213",
+          "nombre": "Historia Crítica y Teoría de la Arquitectura I",
+          "uv": 3.5,
+          "requisitos": [
+            "AQ-212"
+          ]
+        },
+        {
+          "codigo": "AQ-413",
+          "nombre": "Diseño Asistido por Computadora I",
+          "uv": 3.5,
+          "requisitos": [
+            "AQ-402"
+          ]
+        },
+        {
+          "codigo": "AQ-403",
+          "nombre": "Representación Arquitectónica II",
+          "uv": 4.5,
+          "requisitos": [
+            "AQ-402"
+          ]
+        },
+        {
+          "codigo": "AQ-503",
+          "nombre": "Diseño Arquitectónico I",
+          "uv": 6,
+          "requisitos": [
+            "AQ-201",
+            "AQ-402",
+            "AQ-502"
+          ]
+        },
+        {
+          "codigo": "AQ-603",
+          "nombre": "Análisis Físico del Sitio",
+          "uv": 4.5,
+          "requisitos": [
+            "MMA-601"
+          ]
+        },
+        {
+          "codigo": "AQ-613",
+          "nombre": "Sistemas Estructurales II",
+          "uv": 4.5,
+          "requisitos": [
+            "FSG-612",
+            "AQ-612"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Acreditación de Competencias Básicas en Ofimática",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Optativa Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AQ-214",
+          "nombre": "Historia Crítica y Teoría de la Arquitectura II",
+          "uv": 3.5,
+          "requisitos": [
+            "AQ-213"
+          ]
+        },
+        {
+          "codigo": "AQ-414",
+          "nombre": "Diseño Asistido por Computadora II",
+          "uv": 3.5,
+          "requisitos": [
+            "AQ-413"
+          ]
+        },
+        {
+          "codigo": "AQ-504",
+          "nombre": "Diseño Arquitectónico II",
+          "uv": 6,
+          "requisitos": [
+            "AQ-503",
+            "AQ-212"
+          ]
+        },
+        {
+          "codigo": "AQ-604",
+          "nombre": "Construcción I",
+          "uv": 6,
+          "requisitos": [
+            "AQ-503",
+            "AQ-613",
+            "AQ-603"
+          ]
+        },
+        {
+          "codigo": "AQ-614",
+          "nombre": "Sistemas Estructurales III",
+          "uv": 4.5,
+          "requisitos": [
+            "MMA-602",
+            "AQ-613"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Optativa Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AQ-215",
+          "nombre": "Historia Crítica y Teoría de la Arquitectura III",
+          "uv": 3.5,
+          "requisitos": [
+            "FF-101",
+            "AQ-214"
+          ]
+        },
+        {
+          "codigo": "AQ-415",
+          "nombre": "Diseño Asistido por Computadora III",
+          "uv": 3.5,
+          "requisitos": [
+            "AQ-414"
+          ]
+        },
+        {
+          "codigo": "AQ-425",
+          "nombre": "Modelado Avanzado (Electiva)",
+          "uv": 3.5,
+          "requisitos": [
+            "AQ-414"
+          ]
+        },
+        {
+          "codigo": "AQ-505",
+          "nombre": "Diseño Arquitectónico III",
+          "uv": 6,
+          "requisitos": [
+            "AQ-403",
+            "AQ-504",
+            "AQ-603"
+          ]
+        },
+        {
+          "codigo": "AQ-605",
+          "nombre": "Sistemas Estructurales III",
+          "uv": 4.5,
+          "requisitos": [
+            "AQ-614"
+          ]
+        },
+        {
+          "codigo": "AQ-615",
+          "nombre": "Construcción II",
+          "uv": 6,
+          "requisitos": [
+            "AQ-614",
+            "AQ-604"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Optativa Lenguas Extranjeras",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AQ-216",
+          "nombre": "Historia Crítica y Teoría de la Arquitectura IV",
+          "uv": 3.5,
+          "requisitos": [
+            "AQ-215"
+          ]
+        },
+        {
+          "codigo": "AQ-306",
+          "nombre": "Sistemas de Información Geográfica",
+          "uv": 4,
+          "requisitos": [
+            "AQ-201",
+            "AQ-413"
+          ]
+        },
+        {
+          "codigo": "AQ-426",
+          "nombre": "Medios Digitales (Selectiva)",
+          "uv": 3.5,
+          "requisitos": [
+            "AQ-414"
+          ]
+        },
+        {
+          "codigo": "AQ-506",
+          "nombre": "Diseño Arquitectónico IV",
+          "uv": 6,
+          "requisitos": [
+            "AQ-214",
+            "AQ-505",
+            "AQ-604"
+          ]
+        },
+        {
+          "codigo": "AQ-606",
+          "nombre": "Construcción III",
+          "uv": 6,
+          "requisitos": [
+            "AQ-605",
+            "AQ-615"
+          ]
+        },
+        {
+          "codigo": "AQ-616",
+          "nombre": "Sistemas Estructurales IV",
+          "uv": 4.5,
+          "requisitos": [
+            "AQ-615"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Acreditación de Competencias en Lenguas Extranjeras",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AQ-307",
+          "nombre": "Urbanismo, Paisaje y Territorio",
+          "uv": 3.5,
+          "requisitos": [
+            "AQ-215",
+            "AQ-306",
+            "AQ-505"
+          ]
+        },
+        {
+          "codigo": "AQ-517",
+          "nombre": "Arquitectura de Interiores (Selectiva)",
+          "uv": 4.5,
+          "requisitos": [
+            "AQ-506"
+          ]
+        },
+        {
+          "codigo": "AQ-507",
+          "nombre": "Diseño Arquitectónico V",
+          "uv": 6,
+          "requisitos": [
+            "AQ-415",
+            "AQ-506",
+            "AQ-605"
+          ]
+        },
+        {
+          "codigo": "AQ-607",
+          "nombre": "Construcción IV",
+          "uv": 6,
+          "requisitos": [
+            "AQ-506",
+            "AQ-606",
+            "AQ-616"
+          ]
+        },
+        {
+          "codigo": "AQ-627",
+          "nombre": "Gerencia de Empresas y Proyectos I",
+          "uv": 4.5,
+          "requisitos": [
+            "AQ-606"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AQ-218",
+          "nombre": "Arquitectura y Patrimonio",
+          "uv": 3.5,
+          "requisitos": [
+            "HH-101",
+            "AQ-307"
+          ]
+        },
+        {
+          "codigo": "AQ-308",
+          "nombre": "Planificación y Urbanismo I",
+          "uv": 6,
+          "requisitos": [
+            "AQ-307"
+          ]
+        },
+        {
+          "codigo": "AQ-318",
+          "nombre": "Arquitectura del Paisaje (Selectiva)",
+          "uv": 4.5,
+          "requisitos": [
+            "AQ-307"
+          ]
+        },
+        {
+          "codigo": "AQ-508",
+          "nombre": "Diseño Arquitectónico VI",
+          "uv": 6,
+          "requisitos": [
+            "AQ-216",
+            "AQ-507",
+            "AQ-606"
+          ]
+        },
+        {
+          "codigo": "AQ-608",
+          "nombre": "Iluminación Arquitectónica (Selectiva)",
+          "uv": 4.5,
+          "requisitos": [
+            "AQ-606"
+          ]
+        },
+        {
+          "codigo": "AQ-628",
+          "nombre": "Gerencia de Empresas y Proyectos II",
+          "uv": 4.5,
+          "requisitos": [
+            "AQ-627"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Optativa Humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AQ-209",
+          "nombre": "Taller de Investigación",
+          "uv": 4.5,
+          "requisitos": [
+            "AQ-307",
+            "AQ-508"
+          ]
+        },
+        {
+          "codigo": "AQ-309",
+          "nombre": "Planificacación y Urbanismo II",
+          "uv": 6,
+          "requisitos": [
+            "AQ-308"
+          ]
+        },
+        {
+          "codigo": "AQ-319",
+          "nombre": "Gestión Social del Hábitat",
+          "uv": 4.5,
+          "requisitos": [
+            "SC-101",
+            "AQ-308"
+          ]
+        },
+        {
+          "codigo": "AQ-509",
+          "nombre": "Diseño Arquitectónico VII",
+          "uv": 6,
+          "requisitos": [
+            "AQ-308",
+            "AQ-508"
+          ]
+        },
+        {
+          "codigo": "AQ-609",
+          "nombre": "Instalaciones Especiales y Domótica (Selectiva)",
+          "uv": 4.5,
+          "requisitos": [
+            "AQ-606"
+          ]
+        },
+        {
+          "codigo": "AQ-629",
+          "nombre": "Emprendimiento en Arquitectura (optativa)",
+          "uv": 4.5,
+          "requisitos": [
+            "AQ-623"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "AQ-220",
+          "nombre": "Debate Contemporáneo de la Arquitectura (Selectiva)",
+          "uv": 3.5,
+          "requisitos": [
+            "AQ-218",
+            "AQ-216"
+          ]
+        },
+        {
+          "codigo": "AQ-510",
+          "nombre": "Proyecto Integral",
+          "uv": 12,
+          "requisitos": [
+            "AQ-509",
+            "AQ-607",
+            "AQ-628"
+          ]
+        },
+        {
+          "codigo": "AQ-630",
+          "nombre": "Gestión Inmobiliaria",
+          "uv": 4.5,
+          "requisitos": [
+            "AQ-628"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Curso Introducción a la Vida Profesional",
+          "uv": null,
+          "requisitos": []
+        },
+        {
+          "codigo": "AQ-711",
+          "nombre": "Práctica Profesional Supervisada",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Créditos académicos (CA) con medios puntos tal cual. El PDF no imprime total de asignaturas ni de CA; total_uv es la suma de los CA impresos incluyendo todas las electivas/selectivas listadas (AQ-425, AQ-426, AQ-517, AQ-318, AQ-608, AQ-609, AQ-629, AQ-220), por lo que un recorrido real puede sumar menos si no se cursan todas. Sin código, CA ni requisito impresos (uv=null): Curso Inducción a la Arquitectura (1.º), Acreditación de Competencias Básicas en Ofimática (3.º), Acreditación de Competencias en Lenguas Extranjeras (6.º), Curso Introducción a la Vida Profesional y AQ-711 Práctica Profesional Supervisada (10.º; 800 horas según requisitos de graduación). Anomalías tal cual: «Sistemas Estructurales III» duplicado como AQ-614 (4.º) y AQ-605 (5.º); «Planificacación» en AQ-309; requisito huérfano AQ-623 (AQ-629), sin asignatura con ese código en la tabla. En 2.º los requisitos de AQ-402/AQ-502/FSG-612/MMA-602/AQ-612 se leen por alineación de filas (AQ-401+AQ-501, AQ-501, MMA-601, MMA-601, MMA-601)."
+}

@@ -1,0 +1,483 @@
+{
+  "carrera": "Licenciatura en Nutrición",
+  "facultad": "Ciencias Médicas",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Nutricion-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "Doce períodos académicos (PDF); la oferta indica 5.0 años.",
+  "total_asignaturas": 48,
+  "total_uv": 188,
+  "periodos": [
+    {
+      "nombre": "Primer período Primer año",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español Gral.",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-112",
+          "nombre": "Matemática",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-123",
+          "nombre": "Biología Médica",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-111",
+          "nombre": "Química Médica I",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "RR-*",
+          "nombre": "Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-112",
+          "nombre": "Química Médica II",
+          "uv": 5,
+          "requisitos": [
+            "QQ-111"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "RR-*",
+          "nombre": "Optativa Humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 3,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "QQ-321",
+          "nombre": "Bioquímica",
+          "uv": 5,
+          "requisitos": [
+            "QQ-112",
+            "BI-123"
+          ]
+        },
+        {
+          "codigo": "MM-241",
+          "nombre": "Bioestadística",
+          "uv": 5,
+          "requisitos": [
+            "MM-112"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "NUT-012",
+          "nombre": "Morfofisiología aplicada a la Nutrición",
+          "uv": 4,
+          "requisitos": [
+            "QQ-321"
+          ]
+        },
+        {
+          "codigo": "NUT-101",
+          "nombre": "Introducción a la Nutrición y Bioética",
+          "uv": 4,
+          "requisitos": [
+            "QQ-111",
+            "BI-123"
+          ]
+        },
+        {
+          "codigo": "NUT-102",
+          "nombre": "Desarrollo Humano y Comunicación",
+          "uv": 4,
+          "requisitos": [
+            "SC-101",
+            "HH-101",
+            "EG-011"
+          ]
+        },
+        {
+          "codigo": "NUT-103",
+          "nombre": "Antropologia Alimentaria",
+          "uv": 3,
+          "requisitos": [
+            "FF-101",
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "NUT-104",
+          "nombre": "Nutrición Básica",
+          "uv": 5,
+          "requisitos": [
+            "QQ-321",
+            "NUT-101"
+          ]
+        },
+        {
+          "codigo": "NUT-011",
+          "nombre": "Metodología de la Investigación",
+          "uv": 3,
+          "requisitos": [
+            "EG-011",
+            "NUT-101"
+          ]
+        },
+        {
+          "codigo": "NUT-113",
+          "nombre": "Socioeconomía alimentaria Nutricional",
+          "uv": 4,
+          "requisitos": [
+            "NUT-103",
+            "NUT-102"
+          ]
+        },
+        {
+          "codigo": "NUT-114",
+          "nombre": "Computación e Informática aplicada a la Nutrición",
+          "uv": 2,
+          "requisitos": [
+            "NUT-104"
+          ]
+        },
+        {
+          "codigo": "IN-103",
+          "nombre": "Inglés III",
+          "uv": 3,
+          "requisitos": [
+            "IN-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "NUT-204",
+          "nombre": "Evaluación del Estado Nutricional",
+          "uv": 4,
+          "requisitos": [
+            "NUT-104",
+            "NUT-011",
+            "NUT-114"
+          ]
+        },
+        {
+          "codigo": "NUT-205",
+          "nombre": "Bioquímica de los Alimentos",
+          "uv": 4,
+          "requisitos": [
+            "QQ-321",
+            "NUT-104"
+          ]
+        },
+        {
+          "codigo": "NUT-206",
+          "nombre": "Microbiología e Higiene de los Alimentos",
+          "uv": 4,
+          "requisitos": [
+            "NUT-104"
+          ]
+        },
+        {
+          "codigo": "NUT-207",
+          "nombre": "Nutrición en el ciclo de Vida",
+          "uv": 5,
+          "requisitos": [
+            "NUT-104",
+            "NUT-114"
+          ]
+        },
+        {
+          "codigo": "NUT-209",
+          "nombre": "Selección y preparación de los Alimentos I",
+          "uv": 3,
+          "requisitos": [
+            "NUT-103",
+            "NUT-104"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Septimo período Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "NUT-208",
+          "nombre": "Fisiopatología Aplicada a la Nutrición",
+          "uv": 4,
+          "requisitos": [
+            "NUT-204",
+            "NUT-207"
+          ]
+        },
+        {
+          "codigo": "NUT-302",
+          "nombre": "Información, Educación y Comunicación en Nutrición",
+          "uv": 3,
+          "requisitos": [
+            "NUT-102",
+            "NUT-011",
+            "NUT-207"
+          ]
+        },
+        {
+          "codigo": "NUT-306",
+          "nombre": "Tecnología de los Alimentos",
+          "uv": 3,
+          "requisitos": [
+            "NUT-205",
+            "NUT-206"
+          ]
+        },
+        {
+          "codigo": "NUT-307",
+          "nombre": "Nutrición Pública",
+          "uv": 4,
+          "requisitos": [
+            "NUT-204",
+            "NUT-207",
+            "NUT-113"
+          ]
+        },
+        {
+          "codigo": "NUT-309",
+          "nombre": "Selección y Preparación de los alimentos II",
+          "uv": 3,
+          "requisitos": [
+            "NUT-209"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "NUT-310",
+          "nombre": "Dietética",
+          "uv": 4,
+          "requisitos": [
+            "NUT-407",
+            "NUT-204",
+            "NUT-309"
+          ]
+        },
+        {
+          "codigo": "NUT-311",
+          "nombre": "Epidemiología aplicada a la Nutrición",
+          "uv": 3,
+          "requisitos": [
+            "NUT-011",
+            "NUT-208"
+          ]
+        },
+        {
+          "codigo": "NUT-402",
+          "nombre": "Promoción de la salud Aplicada a la Nutrición",
+          "uv": 4,
+          "requisitos": [
+            "NUT-302",
+            "NUT-307"
+          ]
+        },
+        {
+          "codigo": "NUT-407",
+          "nombre": "Investigación en Nutrición Pública",
+          "uv": 4,
+          "requisitos": [
+            "NUT-209"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "NUT-506",
+          "nombre": "Seguridad alimentaria y gestión del desarrollo",
+          "uv": 3,
+          "requisitos": [
+            "NUT-311",
+            "NUT-402",
+            "NUT-407"
+          ]
+        },
+        {
+          "codigo": "NUT-507",
+          "nombre": "Nutrición comunitaria",
+          "uv": 4,
+          "requisitos": [
+            "NUT-311",
+            "NUT-402"
+          ]
+        },
+        {
+          "codigo": "NUT-510",
+          "nombre": "Dietoterapia del niño y Adolecente",
+          "uv": 5,
+          "requisitos": [
+            "NUT-402",
+            "NUT-407",
+            "NUT-310"
+          ]
+        },
+        {
+          "codigo": "NUT-511",
+          "nombre": "Dietética Institucional",
+          "uv": 5,
+          "requisitos": [
+            "NUT-402",
+            "NUT-407"
+          ]
+        },
+        {
+          "codigo": "NUT-603",
+          "nombre": "Dietoterapia del Adulto",
+          "uv": 5,
+          "requisitos": [
+            "NUT-402",
+            "NUT-407"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Decimo período Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "NUT-601",
+          "nombre": "Proyectos Integrales de Seguridad Alimentaria y Nutricional",
+          "uv": 5,
+          "requisitos": [
+            "NUT-506",
+            "NUT-507"
+          ]
+        },
+        {
+          "codigo": "NUT-602",
+          "nombre": "Formulación y Ejecución de Políticas en Seguridad Alimentaria y Nutricional",
+          "uv": 5,
+          "requisitos": [
+            "NUT-407",
+            "NUT-506",
+            "NUT-507"
+          ]
+        },
+        {
+          "codigo": "NUT-604",
+          "nombre": "Seminario del Alimentación y nutrición en situaciones especiales",
+          "uv": 4,
+          "requisitos": [
+            "NUT-407",
+            "NUT-507",
+            "NUT-510"
+          ]
+        },
+        {
+          "codigo": "NUT-605",
+          "nombre": "Administración de Servicios de Alimentación y Nutrición",
+          "uv": 4,
+          "requisitos": [
+            "NUT-511",
+            "NUT-510"
+          ]
+        },
+        {
+          "codigo": "NUT-512",
+          "nombre": "Nutrición Preventiva",
+          "uv": 3,
+          "requisitos": [
+            "NUT-510",
+            "NUT-511"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Undecimo período",
+      "asignaturas": [
+        {
+          "codigo": "NUT-701",
+          "nombre": "Práctica Instituciona Supervisada",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Doceavo período",
+      "asignaturas": [
+        {
+          "codigo": "NUT-801",
+          "nombre": "Servicio Social Comunitario",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Oferta: presencial, solo CU, compite por cupo. Verificación: la tabla lista 50 registros que suman 188 UV explícitas; el PDF imprime 'Número de Asignaturas 48' y 'Unidades Valorativas 188', es decir el conteo impreso excluye NUT-701 Práctica Instituciona Supervisada (sic) y NUT-801 Servicio Social Comunitario, ambas sin UV impresa (uv=null, 6 meses calendario cada una según observación del PDF). total_asignaturas=48 sigue lo impreso; periodos contiene 50 registros. Requisitos textuales (requisitos=[]): NUT-701 'Haber cursado todo el pensum de la carrera'; NUT-801 'Práctica Institucional supervisada'. Anomalías: NUT-310 exige NUT-407, que se cursa en su mismo período (octavo); código RR-* repetido para Arte o Deporte y Optativa Humanidades (nota del PDF: se recomienda Derechos Humanos / Estudios de la mujer); separadores de requisitos con guion en algunos casos (QQ-321-NUT-104, SC-101-HH-101) registrados como códigos separados."
+}

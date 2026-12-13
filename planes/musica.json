@@ -1,0 +1,574 @@
+{
+  "carrera": "Licenciatura en Música",
+  "facultad": "Humanidades y Artes",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Musica-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "5 años (10 períodos).",
+  "total_asignaturas": 64,
+  "total_uv": 194,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "ML-130",
+          "nombre": "Instrumento I",
+          "uv": 2,
+          "requisitos": [
+            "PCTI*"
+          ]
+        },
+        {
+          "codigo": "ML-131",
+          "nombre": "Solfeo I",
+          "uv": 4,
+          "requisitos": [
+            "PCTI*"
+          ]
+        },
+        {
+          "codigo": "ML-132",
+          "nombre": "Armonía I",
+          "uv": 4,
+          "requisitos": [
+            "PCTI*"
+          ]
+        },
+        {
+          "codigo": "HH-034",
+          "nombre": "Historia del Arte I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "ML-135",
+          "nombre": "Piano Complementario I (O)",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-101",
+          "nombre": "Español I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Idioma Extranjero I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "ML-230",
+          "nombre": "Instrumento II",
+          "uv": 2,
+          "requisitos": [
+            "ML-130",
+            "ML-131"
+          ]
+        },
+        {
+          "codigo": "ML-231",
+          "nombre": "Solfeo II",
+          "uv": 4,
+          "requisitos": [
+            "ML-131"
+          ]
+        },
+        {
+          "codigo": "ML-232",
+          "nombre": "Armonía II",
+          "uv": 4,
+          "requisitos": [
+            "ML-132"
+          ]
+        },
+        {
+          "codigo": "HH-015",
+          "nombre": "Historia del Arte II",
+          "uv": 4,
+          "requisitos": [
+            "HH-034"
+          ]
+        },
+        {
+          "codigo": "ML-235",
+          "nombre": "Piano Complementario II (O)",
+          "uv": 2,
+          "requisitos": [
+            "ML-135"
+          ]
+        },
+        {
+          "codigo": "EE-102",
+          "nombre": "Español II",
+          "uv": 4,
+          "requisitos": [
+            "EE-101"
+          ]
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Idioma Extranjero II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "ML-330",
+          "nombre": "Instrumento III",
+          "uv": 2,
+          "requisitos": [
+            "ML-230",
+            "ML-231"
+          ]
+        },
+        {
+          "codigo": "ML-331",
+          "nombre": "Solfeo III",
+          "uv": 4,
+          "requisitos": [
+            "ML-231"
+          ]
+        },
+        {
+          "codigo": "ML-332",
+          "nombre": "Armonía III",
+          "uv": 4,
+          "requisitos": [
+            "ML-232"
+          ]
+        },
+        {
+          "codigo": "ML-142",
+          "nombre": "Historia de la Música I",
+          "uv": 4,
+          "requisitos": [
+            "HH-035"
+          ]
+        },
+        {
+          "codigo": "ML-335",
+          "nombre": "Piano Complementario III (O)",
+          "uv": 2,
+          "requisitos": [
+            "ML-235"
+          ]
+        },
+        {
+          "codigo": "IN-103",
+          "nombre": "Idioma Extranjero III",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        },
+        {
+          "codigo": "HH-028",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "ML-430",
+          "nombre": "Instrumento IV",
+          "uv": 2,
+          "requisitos": [
+            "ML-330",
+            "ML-331"
+          ]
+        },
+        {
+          "codigo": "ML-431",
+          "nombre": "Solfeo IV",
+          "uv": 4,
+          "requisitos": [
+            "ML-331"
+          ]
+        },
+        {
+          "codigo": "ML-432",
+          "nombre": "Armonía IV",
+          "uv": 4,
+          "requisitos": [
+            "ML-332"
+          ]
+        },
+        {
+          "codigo": "ML-242",
+          "nombre": "Historia de la Música II",
+          "uv": 4,
+          "requisitos": [
+            "ML-142"
+          ]
+        },
+        {
+          "codigo": "ML-435",
+          "nombre": "Piano Complementario IV(O)",
+          "uv": 2,
+          "requisitos": [
+            "ML-335"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "ML-530",
+          "nombre": "Instrumento V",
+          "uv": 2,
+          "requisitos": [
+            "ML-430",
+            "ML-431"
+          ]
+        },
+        {
+          "codigo": "ML-133",
+          "nombre": "Análisis y Formas Musicales I",
+          "uv": 2,
+          "requisitos": [
+            "ML-432",
+            "ML-431"
+          ]
+        },
+        {
+          "codigo": "ML-342",
+          "nombre": "Historia de la Música III",
+          "uv": 4,
+          "requisitos": [
+            "ML-242"
+          ]
+        },
+        {
+          "codigo": "ML-141",
+          "nombre": "Música de Cámara I",
+          "uv": 3,
+          "requisitos": [
+            "ML-430"
+          ]
+        },
+        {
+          "codigo": "FF-110",
+          "nombre": "Estética",
+          "uv": 3,
+          "requisitos": [
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "ML-535",
+          "nombre": "Piano Complementario V (O)",
+          "uv": 2,
+          "requisitos": [
+            "ML-435"
+          ]
+        },
+        {
+          "codigo": "ML-139",
+          "nombre": "Orquesta I (O)",
+          "uv": 3,
+          "requisitos": [
+            "ML-430",
+            "ML-435"
+          ]
+        },
+        {
+          "codigo": "CP-101",
+          "nombre": "Ciencias Políticas",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "ML-630",
+          "nombre": "Instrumento VI",
+          "uv": 2,
+          "requisitos": [
+            "ML-530"
+          ]
+        },
+        {
+          "codigo": "ML-233",
+          "nombre": "Análisis y Formas Musicales II",
+          "uv": 2,
+          "requisitos": [
+            "ML-133"
+          ]
+        },
+        {
+          "codigo": "ML-442",
+          "nombre": "Historia de la Música IV",
+          "uv": 4,
+          "requisitos": [
+            "ML-342"
+          ]
+        },
+        {
+          "codigo": "ML-241",
+          "nombre": "Música de Cámara II",
+          "uv": 2,
+          "requisitos": [
+            "ML-141",
+            "ML-530"
+          ]
+        },
+        {
+          "codigo": "ML-635",
+          "nombre": "Piano Complementario VI (O)",
+          "uv": 2,
+          "requisitos": [
+            "ML-535"
+          ]
+        },
+        {
+          "codigo": "ML-239",
+          "nombre": "Orquesta II (O)",
+          "uv": 3,
+          "requisitos": [
+            "ML-139",
+            "ML-530"
+          ]
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Introducción a la Estadística Social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "RR-171-190",
+          "nombre": "Cultura Física y Deportes",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "ML-730",
+          "nombre": "Instrumento VII",
+          "uv": 2,
+          "requisitos": [
+            "ML-630"
+          ]
+        },
+        {
+          "codigo": "ML-341",
+          "nombre": "Música de Cámara III",
+          "uv": 2,
+          "requisitos": [
+            "ML-241",
+            "ML-630"
+          ]
+        },
+        {
+          "codigo": "ML-134",
+          "nombre": "Polifonía I",
+          "uv": 2,
+          "requisitos": [
+            "ML-233"
+          ]
+        },
+        {
+          "codigo": "ML-542",
+          "nombre": "Historia de la Música V",
+          "uv": 4,
+          "requisitos": [
+            "ML-442"
+          ]
+        },
+        {
+          "codigo": "ML-143",
+          "nombre": "Evaluación de la Educación Musical",
+          "uv": 3,
+          "requisitos": [
+            "ML-630"
+          ]
+        },
+        {
+          "codigo": "ML-339",
+          "nombre": "Orquesta III (O)",
+          "uv": 3,
+          "requisitos": [
+            "ML-239",
+            "ML-630"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "ML-830",
+          "nombre": "Instrumento VIII",
+          "uv": 2,
+          "requisitos": [
+            "ML-730"
+          ]
+        },
+        {
+          "codigo": "ML-441",
+          "nombre": "Música de Cámara IV",
+          "uv": 2,
+          "requisitos": [
+            "ML-341",
+            "ML-730"
+          ]
+        },
+        {
+          "codigo": "ML-234",
+          "nombre": "Polifonía II",
+          "uv": 2,
+          "requisitos": [
+            "ML-134"
+          ]
+        },
+        {
+          "codigo": "ML-642",
+          "nombre": "Historia de la Música VI",
+          "uv": 4,
+          "requisitos": [
+            "ML-542"
+          ]
+        },
+        {
+          "codigo": "ML-243",
+          "nombre": "Metodología de la Enseñanza de la Música I",
+          "uv": 3,
+          "requisitos": [
+            "ML-143",
+            "ML-730"
+          ]
+        },
+        {
+          "codigo": "ML-439",
+          "nombre": "Orquesta IV (O)",
+          "uv": 3,
+          "requisitos": [
+            "ML-339",
+            "ML-730"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "ML-930",
+          "nombre": "Instrumento IX",
+          "uv": 2,
+          "requisitos": [
+            "ML-830"
+          ]
+        },
+        {
+          "codigo": "ML-541",
+          "nombre": "Música de Cámara V",
+          "uv": 2,
+          "requisitos": [
+            "ML-830",
+            "ML-234",
+            "ML-441"
+          ]
+        },
+        {
+          "codigo": "ML-343",
+          "nombre": "Metodología de la Enseñanza de la Música II",
+          "uv": 3,
+          "requisitos": [
+            "ML-243",
+            "ML-830"
+          ]
+        },
+        {
+          "codigo": "ML-539",
+          "nombre": "Orquesta V (O)",
+          "uv": 3,
+          "requisitos": [
+            "ML-439",
+            "ML-830"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "ML-030",
+          "nombre": "Instrumento X (concierto de Grado)",
+          "uv": 2,
+          "requisitos": [
+            "ML-930"
+          ]
+        },
+        {
+          "codigo": "ML-641",
+          "nombre": "Música de Cámara VI (Concierto de Grado)",
+          "uv": 2,
+          "requisitos": [
+            "ML-541",
+            "ML-930"
+          ]
+        },
+        {
+          "codigo": "ML-639",
+          "nombre": "Orquesta VI (O)",
+          "uv": 3,
+          "requisitos": [
+            "ML-539"
+          ]
+        },
+        {
+          "codigo": "ML-900",
+          "nombre": "Seminario taller de investigación",
+          "uv": 4,
+          "requisitos": [
+            "Haber APR todas las asignaturas del IX período"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Orientaciones por instrumento: (O) Instrumentista Orquestante, (P) Piano, (G) Guitarra. periodos trae el recorrido completo (O), incluyendo Piano Complementario I–VI (O) y Orquesta I–VI (O), sin las asignaturas solo (P)/(G). Filas solo (P)/(G) impresas: 1.º ML-136 Historia y Literatura de Piano I (P) 2 Ninguno, ML-137 Historia y Literarura de la Guitarra I (G) 2 Ninguno; 2.º ML-236 Hist.Y Literatura del Piano II (P) 2 req. ML-136, ML-237 Historia y Literatura de La Guitarra II (G) 2 req. ML-137; 3.º ML-138 Acompañamiento I (P)(G) 2 req. ML-230; 4.º ML-238 Acompañamiento II (P) (G) 2 req. Ninguno (así impreso); 5.º ML-338 Acompañamiento III (P) (G) 2 req. ML-238, ML-140 Coro I (P) (G) 3 req. ML-431; 6.º ML-438 Acompañamiento IV (P) (G) 2 req. ML-338, ML-240 Coro II (P) (G) 3 req. ML-140; 7.º ML-340 Coro III (P) (G) 3 req. ML-240; 8.º ML-440 Coro IV (P( (G) 3 req. ML-340; 9.º ML-540 Coro V (P) (G) 3 req. ML-440, ML-830; 10.º ML-640 Coro VI (P) (G) 3 req. ML-540. El PDF no imprime totales; además exige cursar una optativa de Arte o Cultura Física y Deportes (lista de 12 en el trifolio, sin código/UV en la tabla), no incluida en periodos. Ingreso: PCTI* (Prueba de Conocimientos Teóricos e Instrumentales) como requisito textual de ML-130/131/132. Anomalías tal cual: requisito huérfano HH-035 (ML-142; Historia del Arte II es HH-015), EE-102 Español II exige EE-101 pero Español I figura como EG-101, «Literarura», ML-030 Instrumento X fuera de la serie ML-x30, requisito textual de ML-900."
+}

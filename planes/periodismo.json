@@ -1,0 +1,449 @@
+{
+  "carrera": "Licenciatura en Periodismo",
+  "facultad": "Ciencias Sociales",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Periodismo-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "4 años",
+  "total_asignaturas": 50,
+  "total_uv": 239,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "PS-101",
+          "nombre": "Psicología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental (Campo de CC NN)",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "PER-121",
+          "nombre": "Introducción al Periodismo",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EO-025",
+          "nombre": "Redacción General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "PER-131",
+          "nombre": "Historia del Periodismo",
+          "uv": 4,
+          "requisitos": [
+            "HH-101"
+          ]
+        },
+        {
+          "codigo": "CP-101",
+          "nombre": "Ciencias Políticas (CC SS)",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "PER-132",
+          "nombre": "Redacción Periodística I",
+          "uv": 4,
+          "requisitos": [
+            "PER-121"
+          ]
+        },
+        {
+          "codigo": "IN-103",
+          "nombre": "Inglés III",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        },
+        {
+          "codigo": "CE-020",
+          "nombre": "Principios de Economía",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "Varios códigos",
+          "nombre": "Optativa de Artes o Deportes",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "PER-211",
+          "nombre": "Teoría de la Comunicación I",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "PER-212",
+          "nombre": "Redacción Periodística II",
+          "uv": 4,
+          "requisitos": [
+            "PER-132"
+          ]
+        },
+        {
+          "codigo": "MMP-100",
+          "nombre": "Introducción a la Estadística Social para Periodismo",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-213",
+          "nombre": "Inglés IV",
+          "uv": 4,
+          "requisitos": [
+            "IN-103"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "PER-221",
+          "nombre": "Fotografía Periodística",
+          "uv": 4,
+          "requisitos": [
+            "PER-212"
+          ]
+        },
+        {
+          "codigo": "PER-222",
+          "nombre": "Teoría de la Comunicación II",
+          "uv": 5,
+          "requisitos": [
+            "PER-211"
+          ]
+        },
+        {
+          "codigo": "PER-223",
+          "nombre": "Géneros Periodísticos I",
+          "uv": 5,
+          "requisitos": [
+            "PER-212"
+          ]
+        },
+        {
+          "codigo": "PER-224",
+          "nombre": "Periodismo y Legislación I",
+          "uv": 5,
+          "requisitos": [
+            "PER-121"
+          ]
+        },
+        {
+          "codigo": "PER-225",
+          "nombre": "Etica y Legislación de Prensa",
+          "uv": 4,
+          "requisitos": [
+            "PER-131",
+            "PER-121"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "PER-231",
+          "nombre": "Diseño Periodístico",
+          "uv": 4,
+          "requisitos": [
+            "PER-221"
+          ]
+        },
+        {
+          "codigo": "PER-232",
+          "nombre": "Métodos de Investigación I",
+          "uv": 5,
+          "requisitos": [
+            "MMP-100",
+            "PER-222"
+          ]
+        },
+        {
+          "codigo": "PER-233",
+          "nombre": "Géneros Periodísticos II",
+          "uv": 4,
+          "requisitos": [
+            "PER-223"
+          ]
+        },
+        {
+          "codigo": "PER-234",
+          "nombre": "Periodismo y Legislación II",
+          "uv": 5,
+          "requisitos": [
+            "PER-224"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "PER-311",
+          "nombre": "Periodismo Digital I",
+          "uv": 5,
+          "requisitos": [
+            "PER-231",
+            "PER-233"
+          ]
+        },
+        {
+          "codigo": "PER-312",
+          "nombre": "Métodos de Investigación II",
+          "uv": 4,
+          "requisitos": [
+            "PER-232"
+          ]
+        },
+        {
+          "codigo": "PER-313",
+          "nombre": "Géneros Periodísticos III",
+          "uv": 4,
+          "requisitos": [
+            "PER-233"
+          ]
+        },
+        {
+          "codigo": "PER-314",
+          "nombre": "Periodismo y Legislación III",
+          "uv": 5,
+          "requisitos": [
+            "PER-234"
+          ]
+        },
+        {
+          "codigo": "PER-315",
+          "nombre": "Periodismo Audiovisual I",
+          "uv": 5,
+          "requisitos": [
+            "PER-233"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "PER-321",
+          "nombre": "Periodismo Digital II",
+          "uv": 5,
+          "requisitos": [
+            "PER-311"
+          ]
+        },
+        {
+          "codigo": "PER-322",
+          "nombre": "Proyecto de Investigación Científica",
+          "uv": 5,
+          "requisitos": [
+            "PER-312"
+          ]
+        },
+        {
+          "codigo": "PER-323",
+          "nombre": "Lenguaje Radiofónico",
+          "uv": 5,
+          "requisitos": [
+            "PER-313"
+          ]
+        },
+        {
+          "codigo": "PER-324",
+          "nombre": "Periodismo Audiovisual II",
+          "uv": 5,
+          "requisitos": [
+            "PER-315"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "PER-331",
+          "nombre": "Comunicación Corporativa",
+          "uv": 5,
+          "requisitos": [
+            "PER-321",
+            "PER-324"
+          ]
+        },
+        {
+          "codigo": "PER-332",
+          "nombre": "Formulación y Evaluación de Proyectos",
+          "uv": 5,
+          "requisitos": [
+            "PER-322"
+          ]
+        },
+        {
+          "codigo": "PER-333",
+          "nombre": "Estrategias y Campañas Publicitarias",
+          "uv": 5,
+          "requisitos": [
+            "PER-321",
+            "PER-324"
+          ]
+        },
+        {
+          "codigo": "PER-334",
+          "nombre": "Géneros Radiofónicos",
+          "uv": 4,
+          "requisitos": [
+            "PER-323"
+          ]
+        },
+        {
+          "codigo": "PER-335",
+          "nombre": "Periodismo Audiovisual III",
+          "uv": 4,
+          "requisitos": [
+            "PER-324"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "PER-415",
+          "nombre": "Administración de la Empresa Periodística",
+          "uv": 5,
+          "requisitos": [
+            "PER-332"
+          ]
+        },
+        {
+          "codigo": "PER-416",
+          "nombre": "Propaganda",
+          "uv": 5,
+          "requisitos": [
+            "PER-333"
+          ]
+        },
+        {
+          "codigo": "PER-417",
+          "nombre": "Producción Radiofónica",
+          "uv": 4,
+          "requisitos": [
+            "PER-334"
+          ]
+        },
+        {
+          "codigo": "PER-418",
+          "nombre": "Periodismo de Investigación",
+          "uv": 5,
+          "requisitos": [
+            "PER-312"
+          ]
+        },
+        {
+          "codigo": "PER-411",
+          "nombre": "Electivas del Campo Periodismo Especializado (Cultural, Político, Deportivo, Económico)",
+          "uv": 5,
+          "requisitos": [
+            "PER-313"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "PER-419",
+          "nombre": "Práctica Profesional Supervisada I",
+          "uv": 14,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "PER-420",
+          "nombre": "Práctica Profesional Supervisada II",
+          "uv": 14,
+          "requisitos": [
+            "PER-419"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "PDF VOAE de 2 páginas; la tabla está en la pág. 2 y la duración (4 años, 12 períodos) en la pág. 1. El PDF no imprime total general de asignaturas ni de UV: total_asignaturas=50 y total_uv=239 son la suma de la tabla; las sumas UV por período coinciden con los totales impresos (21, 20, 20, 19, 23, 18, 23, 20, 23, 24, 14, 14). PER-419 Práctica Profesional Supervisada I: requisito textual impreso 'Haber aprobado todas las asignaturas del Plan', registrado requisitos=[]; PER-420 requiere PER-419. Cuarto período: la Optativa de Artes o Deportes trae en la columna Código 'Varios códigos' (sin código único), registrado tal cual. Décimo período: PER-411 Electivas del Campo Periodismo Especializado aparece impreso al final, después de PER-415 a PER-418; se conserva el orden impreso. Inglés IV se imprime IN-213 (tras IN-101, IN-102 e IN-103) y 'Etica y Legislación de Prensa' sin tilde en Etica; ambos tal como impresos. Todos los requisitos con código existen como asignaturas en el plan; no hay códigos de requisito inexistentes. Nota al pie del PDF: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General'."
+}

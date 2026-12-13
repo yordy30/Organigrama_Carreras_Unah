@@ -1,0 +1,237 @@
+{
+  "carrera": "Técnico Universitario en Gestión y Calidad del Agua",
+  "facultad": "Ciencias",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/C.-Atlantida-El-Paraido-Tecnico-Universitario-en-Gestion-y-Calidad-del-Agua-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "2 años y 3 meses (7 períodos), solo en Campus Atlántida y Campus El Paraíso",
+  "total_asignaturas": 24,
+  "total_uv": 102,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-103",
+          "nombre": "Química General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "TGCA-101",
+          "nombre": "Introducción a la Gestión y Calidad del Agua",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-112",
+          "nombre": "Matemática",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-211",
+          "nombre": "Química Analítica",
+          "uv": 6,
+          "requisitos": [
+            "QQ-103"
+          ]
+        },
+        {
+          "codigo": "TGCA-112",
+          "nombre": "Principios de Ecología",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "MM-241",
+          "nombre": "Bioestadística",
+          "uv": 5,
+          "requisitos": [
+            "MM-112"
+          ]
+        },
+        {
+          "codigo": "TGCA-123",
+          "nombre": "Química Ambiental",
+          "uv": 5,
+          "requisitos": [
+            "QQ-103"
+          ]
+        },
+        {
+          "codigo": "TGCA-133",
+          "nombre": "Recursos Naturales",
+          "uv": 3,
+          "requisitos": [
+            "TGCA-112"
+          ]
+        },
+        {
+          "codigo": "TGCA-143",
+          "nombre": "Hidrobiología",
+          "uv": 6,
+          "requisitos": [
+            "TGCA-112"
+          ]
+        },
+        {
+          "codigo": "TGCA-153",
+          "nombre": "Valoración Económica del Agua",
+          "uv": 3,
+          "requisitos": [
+            "MM-112"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "TGCA-164",
+          "nombre": "Manejo de Ambientes Acuáticos",
+          "uv": 4,
+          "requisitos": [
+            "TGCA-123",
+            "TGCA-133",
+            "MM-241"
+          ]
+        },
+        {
+          "codigo": "TGCA-174",
+          "nombre": "Uso y Distribución del Agua en Honduras",
+          "uv": 4,
+          "requisitos": [
+            "TGCA-133",
+            "TGCA-153"
+          ]
+        },
+        {
+          "codigo": "TGCA-184",
+          "nombre": "Dinámica de Aguas",
+          "uv": 4,
+          "requisitos": [
+            "TGCA-123",
+            "TGCA-143"
+          ]
+        },
+        {
+          "codigo": "TGCA-194",
+          "nombre": "Normativa del Agua en Honduras",
+          "uv": 3,
+          "requisitos": [
+            "TGCA-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "TGCA-205",
+          "nombre": "Gestión Integral del Agua I",
+          "uv": 5,
+          "requisitos": [
+            "TGCA-164",
+            "TGCA-174",
+            "TGCA-194"
+          ]
+        },
+        {
+          "codigo": "TGCA-215",
+          "nombre": "Fundamentos de la Calidad del Agua I",
+          "uv": 5,
+          "requisitos": [
+            "TGCA-184"
+          ]
+        },
+        {
+          "codigo": "TGCA-225",
+          "nombre": "Sistemas de Gestión de Calidad en Laboratorio",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TGCA-236",
+          "nombre": "Gestión Integral del Agua II",
+          "uv": 5,
+          "requisitos": [
+            "TGCA-205",
+            "TGCA-215",
+            "TGCA-225"
+          ]
+        },
+        {
+          "codigo": "TGCA-246",
+          "nombre": "Fundamentos de la Calidad del Agua II",
+          "uv": 5,
+          "requisitos": [
+            "TGCA-205",
+            "TGCA-215",
+            "TGCA-225"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional 400 horas",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Carrera de centros regionales: Campus Atlántida y Campus El Paraíso (oferta académica y pág. 1 del PDF; el nombre del archivo dice 'El-Paraido' por El Paraíso). La pág. 1 declara 'Aprobar todas las asignaturas del plan de estudios (100 créditos)', pero la tabla suma 102 UV en 24 asignaturas codificadas (UV por período: 20, 23, 22, 15, 12, 10): diferencia de 2 UV contra lo declarado, sin corregir; total_uv=102 es la suma por filas. La Práctica Profesional de 400 horas (séptimo período, requisito textual 'Haber cursado todos los espacios de aprendizaje del plan de estudios', requisitos=[]) va como registro extra sin código ni UV, fuera del conteo de asignaturas. Todo requisito codificado existe en el plan. El PDF advierte que es una síntesis informativa y su versión oficial está en la Secretaría General, última revisión marzo 2026."
+}

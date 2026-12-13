@@ -1,0 +1,296 @@
+{
+  "carrera": "Técnico Universitario en Seguridad e Higiene Industrial",
+  "facultad": "Facultad de Ingeniería",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/15.-TU-Seguridad-e-Higiene-Industrial-2025.pdf",
+  "revision": "última revisión junio, 2025",
+  "duracion": "2 años y 1 periodo académico",
+  "total_asignaturas": 30,
+  "total_uv": 113,
+  "periodos": [
+    {
+      "nombre": "Primer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "TSHI-031",
+          "nombre": "Introducción a la Seguridad e Higiene Industrial",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "TSHI-062",
+          "nombre": "Inglés Técnico",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-100",
+          "nombre": "Química Fundamental",
+          "uv": 4,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "TSHI-092",
+          "nombre": "Normativa y legislación nacional",
+          "uv": 3,
+          "requisitos": [
+            "TSHI-031"
+          ]
+        },
+        {
+          "codigo": "TSHI-102",
+          "nombre": "Fundamentos de Toxicología Industrial",
+          "uv": 4,
+          "requisitos": [
+            "TSHI-031"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FS-106",
+          "nombre": "Física Básica",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "TSHI-143",
+          "nombre": "Sistemas de Información de Seguridad e Higiene Industrial",
+          "uv": 4,
+          "requisitos": [
+            "TSHI-031"
+          ]
+        },
+        {
+          "codigo": "TSHI-153",
+          "nombre": "Normativa y Certificaciones de Seguridad Internacionales",
+          "uv": 3,
+          "requisitos": [
+            "TSHI-092"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "TSHI-164",
+          "nombre": "Psicología del trabajo",
+          "uv": 3,
+          "requisitos": [
+            "TSHI-153"
+          ]
+        },
+        {
+          "codigo": "TSHI-174",
+          "nombre": "Seguridad en edificios",
+          "uv": 4,
+          "requisitos": [
+            "TSHI-143",
+            "TSHI-153"
+          ]
+        },
+        {
+          "codigo": "TCNC-143",
+          "nombre": "Metrología",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Introducción a la Estadística Social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TSHI-204",
+          "nombre": "Procesos Industriales",
+          "uv": 4,
+          "requisitos": [
+            "TSHI-153"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "TSHI-215",
+          "nombre": "Ruidos y vibraciones",
+          "uv": 3,
+          "requisitos": [
+            "TCNC-143",
+            "TSHI-174"
+          ]
+        },
+        {
+          "codigo": "TSHI-225",
+          "nombre": "Ventilación y temperatura",
+          "uv": 3,
+          "requisitos": [
+            "TCNC-143",
+            "TSHI-174"
+          ]
+        },
+        {
+          "codigo": "TSHI-235",
+          "nombre": "Iluminación y color",
+          "uv": 3,
+          "requisitos": [
+            "TCNC-143",
+            "TSHI-174"
+          ]
+        },
+        {
+          "codigo": "IIG-286",
+          "nombre": "Metodología de la Investigación Tecnológica",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TSHI-255",
+          "nombre": "Ergonomía",
+          "uv": 5,
+          "requisitos": [
+            "TSHI-164",
+            "TSHI-204"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "TSHI-266",
+          "nombre": "Relaciones Humanas",
+          "uv": 3,
+          "requisitos": [
+            "TSHI-164",
+            "TSHI-204"
+          ]
+        },
+        {
+          "codigo": "TSHI-276",
+          "nombre": "Seguridad y Salud Ocupacional",
+          "uv": 4,
+          "requisitos": [
+            "TSHI-255"
+          ]
+        },
+        {
+          "codigo": "TSHI-286",
+          "nombre": "Higiene ambiental",
+          "uv": 3,
+          "requisitos": [
+            "TSHI-215",
+            "TSHI-225",
+            "TSHI-235"
+          ]
+        },
+        {
+          "codigo": "AGE-102",
+          "nombre": "Administración",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": null,
+          "nombre": "Práctica Profesional de 100 horas",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "TSHI-307",
+          "nombre": "Planes de emergencia y contingencia",
+          "uv": 5,
+          "requisitos": [
+            "TSHI-276"
+          ]
+        },
+        {
+          "codigo": null,
+          "nombre": "Práctica Profesional de 300 horas",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "Documento VOAE de 2 páginas (Facultad de Ingeniería, disponible en UNAH Cortés); la tabla del plan está en la página 2. El PDF advierte: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General' (con comilla de cierre sin apertura).",
+    "La columna de créditos se encabeza 'CA' pero el total impreso dice 'Total Unidades Valorativas 113'; los valores se registraron como uv. Verificación: 30 asignaturas con código suman 113 UV (20+19+20+18+17+14+5 por período), coincidiendo con los totales impresos 'Total Asignaturas 30' y 'Total Unidades Valorativas 113'.",
+    "Prácticas profesionales: el plan incluye dos tramos sin código ni UV (codigo y uv en null), no contados en el total impreso de 30 asignaturas: 'Práctica Profesional de 100 horas' en el tercer período del segundo año, requisito textual 'Haber cursado los espacios de aprendizaje de los 5 periodos anteriores'; y 'Práctica Profesional de 300 horas' en el primer período del tercer año, requisito textual 'Haber realizado las primeras 100 horas de práctica profesional y las clases hasta el sexto periodo'. Por eso periodos contiene 32 registros (30 asignaturas + 2 tramos de práctica) y requisitos=[] en ambos (requisito no codificado). Suman las 400 horas de Práctica Profesional Supervisada exigidas para graduarse (pág. 1), junto con completar el 100% de las clases y 30 horas de Trabajo Social según Artículo 140.",
+    "Los encabezados de período se reinician cada año (primer/segundo/tercer período de primer y segundo año, primer período de tercer año = 7 períodos); se añadió el año a cada nombre para desambiguar.",
+    "Requisitos múltiples impresos con '/' (p. ej. 'TSHI-143 / TSHI-153'); se registraron todos como requisitos. Verificación: todos los códigos citados como requisito existen en el plan y pertenecen a períodos anteriores; sin códigos huérfanos ni duplicados.",
+    "Anomalías de impresión: el encabezado de columna del tercer año dice 'Espacio de Aprediizaje' [sic]; el título a obtener impreso es 'Técnico Universitario en Seguridad e Higiene' (omite 'Industrial'); grado impreso: 'Tecnólogo Universitario'.",
+    "Códigos de otras áreas en el plan: TCNC-143 Metrología, IIG-286 Metodología de la Investigación Tecnológica y AGE-102 Administración, transcritos tal cual."
+  ]
+}

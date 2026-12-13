@@ -1,0 +1,441 @@
+{
+  "carrera": "Licenciatura en Pedagogía y Ciencias de la Educación",
+  "facultad": "Humanidades y Artes",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Pedagogia-y-Ciencias-de-la-Educacion-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "4 años y medio (9 períodos; oferta: 5.0 años, CU y UNAH Cortés, presencial/virtual/distancia CRAED).",
+  "total_asignaturas": 51,
+  "total_uv": 189,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-101",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Introducción a la estadística social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "PA-101",
+          "nombre": "Pedagogía General",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Electiva Campo de las Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva Lenguas Extranjeras",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva Campo de las Humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "PA-102",
+          "nombre": "Didáctica General",
+          "uv": 5,
+          "requisitos": [
+            "PA-101"
+          ]
+        },
+        {
+          "codigo": "PA-103",
+          "nombre": "Metodología de la Investigación Educativa I",
+          "uv": 4,
+          "requisitos": [
+            "MM-100"
+          ]
+        },
+        {
+          "codigo": "PA-104",
+          "nombre": "Filosofía de la Educación",
+          "uv": 3,
+          "requisitos": [
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "PS-101",
+          "nombre": "Psicología General",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "PA-105",
+          "nombre": "Sociología de la Educación",
+          "uv": 3,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "PA-106",
+          "nombre": "Metodología de la Investigación Educativa II",
+          "uv": 4,
+          "requisitos": [
+            "PA-103"
+          ]
+        },
+        {
+          "codigo": "PA-107",
+          "nombre": "Ética Profesional",
+          "uv": 3,
+          "requisitos": [
+            "PA-104"
+          ]
+        },
+        {
+          "codigo": "PA-108",
+          "nombre": "Política Educativa",
+          "uv": 4,
+          "requisitos": [
+            "PA-104"
+          ]
+        },
+        {
+          "codigo": "PA-110",
+          "nombre": "Teorías y sistemas Educativos I",
+          "uv": 4,
+          "requisitos": [
+            "PA-101"
+          ]
+        },
+        {
+          "codigo": "PA-124",
+          "nombre": "Supervisión Educativa",
+          "uv": 4,
+          "requisitos": [
+            "PA-101"
+          ]
+        },
+        {
+          "codigo": "PA-112",
+          "nombre": "Psicología del Desarrollo",
+          "uv": 4,
+          "requisitos": [
+            "PA-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "PA-109",
+          "nombre": "Legislación educativa",
+          "uv": 3,
+          "requisitos": [
+            "PA-108"
+          ]
+        },
+        {
+          "codigo": "PA-113",
+          "nombre": "Evaluación Educativa",
+          "uv": 3,
+          "requisitos": [
+            "PA-102"
+          ]
+        },
+        {
+          "codigo": "PA-114",
+          "nombre": "Bases Biológicas de la Educación",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "PA-115",
+          "nombre": "Administración Educativa I",
+          "uv": 5,
+          "requisitos": [
+            "PA-101"
+          ]
+        },
+        {
+          "codigo": "PA-116",
+          "nombre": "Teorías y sistemas Educativos II",
+          "uv": 4,
+          "requisitos": [
+            "PA-110"
+          ]
+        },
+        {
+          "codigo": "PA-117",
+          "nombre": "Psicología de la Educación",
+          "uv": 4,
+          "requisitos": [
+            "PA-112"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva Arte y Deporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período (Orientación en Administración y Planeamiento de la Educación)",
+      "asignaturas": [
+        {
+          "codigo": "PA-216",
+          "nombre": "Administración Educativa II",
+          "uv": 5,
+          "requisitos": [
+            "PA-115"
+          ]
+        },
+        {
+          "codigo": "PA-118",
+          "nombre": "Planificación Educativa I",
+          "uv": 5,
+          "requisitos": [
+            "PA-115"
+          ]
+        },
+        {
+          "codigo": "PA-119",
+          "nombre": "Orientación Educativa I",
+          "uv": 5,
+          "requisitos": [
+            "PA-112"
+          ]
+        },
+        {
+          "codigo": "PA-120",
+          "nombre": "Tecnología Educativa I",
+          "uv": 4,
+          "requisitos": [
+            "PA-102"
+          ]
+        },
+        {
+          "codigo": "PA-121",
+          "nombre": "Educación Comparada",
+          "uv": 4,
+          "requisitos": [
+            "PA-116"
+          ]
+        },
+        {
+          "codigo": "PA-205",
+          "nombre": "Admón. de Recursos Humanos",
+          "uv": 4,
+          "requisitos": [
+            "PA-115"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período (Orientación en Administración y Planeamiento de la Educación)",
+      "asignaturas": [
+        {
+          "codigo": "PA-202",
+          "nombre": "Economía de la Educación",
+          "uv": 4,
+          "requisitos": [
+            "PA-118"
+          ]
+        },
+        {
+          "codigo": "PA-204",
+          "nombre": "Planificación Educativa II",
+          "uv": 5,
+          "requisitos": [
+            "PA-118"
+          ]
+        },
+        {
+          "codigo": "PA-207",
+          "nombre": "Psicología Organizacional",
+          "uv": 4,
+          "requisitos": [
+            "PS-101"
+          ]
+        },
+        {
+          "codigo": "PA-209",
+          "nombre": "Tecnología Educativa II",
+          "uv": 3,
+          "requisitos": [
+            "PA-120"
+          ]
+        },
+        {
+          "codigo": "PA-211",
+          "nombre": "Presupuesto en Educación",
+          "uv": 4,
+          "requisitos": [
+            "PA-11"
+          ]
+        },
+        {
+          "codigo": "PA-217",
+          "nombre": "Administración Educativa III",
+          "uv": 5,
+          "requisitos": [
+            "PA-216"
+          ]
+        },
+        {
+          "codigo": "PA-601",
+          "nombre": "Taller de Practica Uniprofesional Supervisada I",
+          "uv": null,
+          "requisitos": [
+            "*BA"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período (Orientación en Administración y Planeamiento de la Educación)",
+      "asignaturas": [
+        {
+          "codigo": "PA-206",
+          "nombre": "Macro educación",
+          "uv": 4,
+          "requisitos": [
+            "PA-202"
+          ]
+        },
+        {
+          "codigo": "PA-208",
+          "nombre": "Planificación Educativa III",
+          "uv": 5,
+          "requisitos": [
+            "PA-204"
+          ]
+        },
+        {
+          "codigo": "PA-210",
+          "nombre": "Recurso Financiero en Educación",
+          "uv": 4,
+          "requisitos": [
+            "PA-202"
+          ]
+        },
+        {
+          "codigo": "PA-215",
+          "nombre": "Diseño y Administración del Curriculum",
+          "uv": 5,
+          "requisitos": [
+            "PA-115"
+          ]
+        },
+        {
+          "codigo": "PA-218",
+          "nombre": "Admón. de Proyectos Educativos",
+          "uv": 4,
+          "requisitos": [
+            "PA-211"
+          ]
+        },
+        {
+          "codigo": "PA-122",
+          "nombre": "Informática Aplicada de la Educación",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "PA-602",
+          "nombre": "Taller de Practica Uníprofesional Supervisada II",
+          "uv": null,
+          "requisitos": [
+            "*BA",
+            "PA-601"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período (Orientación en Administración y Planeamiento de la Educación)",
+      "asignaturas": [
+        {
+          "codigo": "PA-214",
+          "nombre": "Admón. de Espacios Físicos",
+          "uv": 4,
+          "requisitos": [
+            "PA-217"
+          ]
+        },
+        {
+          "codigo": "PA-123",
+          "nombre": "Andragogia",
+          "uv": 4,
+          "requisitos": [
+            "PA-112"
+          ]
+        },
+        {
+          "codigo": "PA-603",
+          "nombre": "Taller de Practica Supervisada Uniprofesional III",
+          "uv": null,
+          "requisitos": [
+            "PA-602",
+            "PA-208"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período (Orientación en Administración y Planeamiento de la Educación)",
+      "asignaturas": [
+        {
+          "codigo": "PA-604",
+          "nombre": "Practica Profesional Supervisada",
+          "uv": null,
+          "requisitos": [
+            "EGRESADO"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Formación pedagógica común 1.º–4.º (27 asignaturas, 103 UV) y cuatro orientaciones 5.º–9.º; periodos trae el recorrido completo de Administración y Planeamiento de la Educación. Las prácticas PA-601 (130 HRS), PA-602 (130 HRS), PA-603 (140HRS) y PA-604 (400HRS) no traen UV (uv=null; requisito «*BA» = bloque de asignaturas, consultar en el departamento; PA-604 «EGRESADO»). Totales impresos por orientación: Administración 189 UV/47 asignaturas, Orientación Educativa 188/47, Educación de Adultos 187/48, Educación Especial 196/53; la suma de UV del recorrido Administración en periodos es 189, como lo impreso; las filas son 51 porque el total impreso de 47 asignaturas excluye las 4 prácticas sin UV (PA-601 a PA-604), y total_asignaturas de este JSON cuenta todas las filas. Otras orientaciones tal cual (código nombre UV requisito): ORIENTACIÓN EDUCATIVA 5.º PA-120 Tecnología Educativa I 4 PA-102; PA-122 Informática Aplicada de la Educación 4 Ninguno; PA-121 Educación Comparada 4 PA-116; PA-123 Andragogía 4 PA-112; PA-301 Psicología de la Personalidad 4 PA-112; PA-302 Psicología social 4 PA-112. 6.º PA-119 Orientación Educativa I 5 PA-112; PA-303 Psicometría Educativa 4 PA-106; PA-304 Dinámica y Orientación Grupal 4 PA-302; PA-305 Orientación Educativa II 5 PA-119; PA-308 Orientación Familiar 4 PA-302; PA-307 Metodología de la Educación Popular 4 PA-302; PA-601 Taller I 130HRS *BA. 7.º PA-306 Educación y Comunidad 4 PA-302; PA-118 Planificación Educativa I 5 PA-115; PA-309 Diagnósticos Educacionales 4 PA-303; PA-310 Orientación Educativa III 5 PA-305; PA-207 Psicología Organizacional 4 PS-101; PA-215 Diseño y Administración del Curriculum 5 PA-115; PA-602 Taller II 130HRS *BA, PA-601. 8.º PA-205 Admón. de Recursos Humanos Educativos 4 PA-115; PA-316 Admón. de Servicios de Orientación 4 PA-310; PA-603 Taller III 140HRS *BA PA-602. 9.º PA-604 400 HRS EGRESADO. EDUCACIÓN DE ADULTOS 5.º PA-118 Planificación Educativa I 5 PA-115; PA-119 Orientación Educativa I 5 PA-112; PA-401 Educación y Desarrollo 3 SC-101; PA-123 Andragogia 4 PA-112; PA-302 Psicología social 4 PA-112; PA-404 Ps. Del Aprendizaje del Adulto 4 PA-112. 6.º PA-120 Tecnología Educativa I 4 PA-102; PA-408 Sociología Urbana y rural 3 SC-101; PA-121 Educación Comparada 4 PA-116; PA-406 Educación Permanente 3 PA-404; PA-215 Diseño y Administración del Curriculum 5 PA-115; PA-405 Metodología de la Educación de adultos 5 PA-404; PA-601 Taller I 130HRS *BA. 7.º PA-211 Presupuesto en Educación 4 PA-118; PA-202 Economía de la Educación 4 PA-118; PA-412 Educación en la Población 3 Ninguno; PA-407 Admón. de la Educación de Adultos 5 PA-405; PA-409 Tecno y desarrollo Urbano y rural 5 PA-408; PA-602 Taller II 130HRS *BA PA-601. 8.º PA-206 Macro educación 4 PA-202; PA-218 Admón. Proyectos Educativos 4 PA-211; PA-410 Edu. Y Sociedad Latinoamericana 3 Ninguno; PA-122 Informática Aplicada de la Educación 4 Ninguno; PA-603 Taller III 140HRS *BA. 9.º PA-604 400 HRS EGRESADO. EDUCACIÓN ESPECIAL (Área de Retardo Mental y Aprendizaje) 5.º PA-120 Etnología Educativa I 4 PA-102; PA-121 Educación Comparada 4 PA-116; PA-501 Fundamentos de Anatomía y Fisiología 3 PA-114; PA-503 Fundamentos de Embriología 3 PA-114; PA-302 Psicología social 4 PA-112; PA-301 Psicología de la Personalidad 4 PA-112. 6.º PA-119 Orientación Educativa I 5 PA-112; PA-509 Didáctica especial lecto Escritura I 3 PA-102; PA-510 Didáctica especial de la Matemática I 3 PA-102; PA-308 Orientación Familiar 4 PA-302; PA-507 Psicología del Excepcional 3 PA-301; PA-215 Diseño y Administración del Curriculum 5 PA-115; PA-518 Re-educación Psicomotriz 3 PA-501; PA-601 Taller 130HRS *BA. 7.º PA-506 Admon. de Instituc. De Edu. Especial 3 PA-115; PA-512 Didáctica especial lecto Escritura II 3 PA-509; PA-513 Didáctica especial de la Matemática II 4 PA-510; PA-514 Curriculum de Excepcional 3 PA-507; PA-515 Problemas de audición Y lenguaje 3 PA-507; PA-516 Fundamentos de neuropsicología 3 PA-507; PA-303 Psicometría educativa 4 PA-106; PA-602 Taller II 130HRS PA-601. 8.º PA-519 Diagnostico Psicológico 3 PA-507; PA-520 Diagnostico Social 3 PA-105; PA-521 orientación y Formación laboral 3 PA-109; PA-118 Planificación educativa I 5 PA-115; PA-122 Información Aplicada a la educación 4 Ninguno; PA-123 Andragogia 4 PA-112; PA-603 Taller III 140HRS PA-514. 9.º PA-604 400HRS EGRESADO. Anomalías tal cual: requisito truncado PA-11 (PA-211 en Administración 6.º; en Adultos 7.º el mismo PA-211 exige PA-118); PA-120 es Tecnología Educativa I en tres orientaciones pero «Etnología Educativa I» en Educación Especial; PA-122 «Informática/Información Aplicada» según orientación; 800 horas de práctica profesional y 40 de trabajo comunitario como requisitos de graduación."
+}

@@ -1,0 +1,297 @@
+{
+  "carrera": "Técnico Universitario en Salud Familiar",
+  "facultad": "Ciencias Médicas",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/C.-Copan-Tecnico-Universitario-Salud-Familiar-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "2 años y 6 meses, 8 períodos (PDF); la oferta indica 2.5 años.",
+  "total_asignaturas": 28,
+  "total_uv": 101,
+  "periodos": [
+    {
+      "nombre": "Primer período Primer año",
+      "asignaturas": [
+        {
+          "codigo": "TUSF-011",
+          "nombre": "Introducción a la Salud Familiar",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-112",
+          "nombre": "Matemática",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TUSF-082",
+          "nombre": "Bioética",
+          "uv": 3,
+          "requisitos": [
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "MM-241",
+          "nombre": "Bioestadística",
+          "uv": 5,
+          "requisitos": [
+            "MM-112"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "TUSF-103",
+          "nombre": "Metodología de la Investigación Aplicada",
+          "uv": 4,
+          "requisitos": [
+            "MM-241",
+            "TUSF-082"
+          ]
+        },
+        {
+          "codigo": "TUSF-113",
+          "nombre": "Fundamentos de Antropología de la Salud",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "DM-207",
+          "nombre": "Técnicas de Organización y Capacitación para el Desarrollo Local",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "SP-401",
+          "nombre": "Salud Pública",
+          "uv": 4,
+          "requisitos": [
+            "MM-241"
+          ]
+        },
+        {
+          "codigo": "TUSF-144",
+          "nombre": "Legislación en Salud",
+          "uv": 3,
+          "requisitos": [
+            "TUSF-082"
+          ]
+        },
+        {
+          "codigo": "TUSF-154",
+          "nombre": "Ordenamiento Territorial",
+          "uv": 4,
+          "requisitos": [
+            "TUSF-011"
+          ]
+        },
+        {
+          "codigo": "TUSF-164",
+          "nombre": "Salud Ocupacional y Bioseguridad",
+          "uv": 3,
+          "requisitos": [
+            "TUSF-011"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "TUSF-175",
+          "nombre": "Promoción de la Salud",
+          "uv": 4,
+          "requisitos": [
+            "SP-401",
+            "TUSF-144",
+            "TUSF-164"
+          ]
+        },
+        {
+          "codigo": "TUSF-185",
+          "nombre": "Atención Primaria en Salud",
+          "uv": 4,
+          "requisitos": [
+            "SP-401",
+            "TUSF-144",
+            "TUSF-164"
+          ]
+        },
+        {
+          "codigo": "TUSF-195",
+          "nombre": "Promoción Social",
+          "uv": 4,
+          "requisitos": [
+            "SP-401",
+            "TUSF-144",
+            "TUSF-164"
+          ]
+        },
+        {
+          "codigo": "TUSF-205",
+          "nombre": "Diseño Plan de Intervención en Salud",
+          "uv": 4,
+          "requisitos": [
+            "SP-401",
+            "TUSF-144",
+            "TUSF-164"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TUSF-216",
+          "nombre": "Promoción de la Salud Integral al Niño",
+          "uv": 3,
+          "requisitos": [
+            "TUSF-175",
+            "TUSF-185",
+            "TUSF-195",
+            "TUSF-205"
+          ]
+        },
+        {
+          "codigo": "TUSF-226",
+          "nombre": "Promoción de la Salud Integral Adolescente",
+          "uv": 3,
+          "requisitos": [
+            "TUSF-175",
+            "TUSF-185",
+            "TUSF-195",
+            "TUSF-205"
+          ]
+        },
+        {
+          "codigo": "TUSF-236",
+          "nombre": "Promoción de la Salud Integral a la Mujer",
+          "uv": 3,
+          "requisitos": [
+            "TUSF-175",
+            "TUSF-185",
+            "TUSF-195",
+            "TUSF-205"
+          ]
+        },
+        {
+          "codigo": "TUSF-246",
+          "nombre": "Promoción de la Salud Integral del Hombre",
+          "uv": 3,
+          "requisitos": [
+            "TUSF-175",
+            "TUSF-185",
+            "TUSF-195",
+            "TUSF-205"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "TUSF-257",
+          "nombre": "Promoción de la Salud Integral del Adulto Mayor",
+          "uv": 3,
+          "requisitos": [
+            "TUSF-216",
+            "TUSF-226",
+            "TUSF-236",
+            "TUSF-246"
+          ]
+        },
+        {
+          "codigo": "TUSF-267",
+          "nombre": "Promoción de la Salud Mental",
+          "uv": 3,
+          "requisitos": [
+            "TUSF-216",
+            "TUSF-226",
+            "TUSF-236",
+            "TUSF-246"
+          ]
+        },
+        {
+          "codigo": "TUSF-277",
+          "nombre": "Promoción de la Salud ambiental",
+          "uv": 3,
+          "requisitos": [
+            "TUSF-216",
+            "TUSF-226",
+            "TUSF-236",
+            "TUSF-246"
+          ]
+        },
+        {
+          "codigo": "TUSF-287",
+          "nombre": "Taller Integrador: Promoción de la Salud Familiar",
+          "uv": 2,
+          "requisitos": [
+            "TUSF-216",
+            "TUSF-226",
+            "TUSF-236",
+            "TUSF-246"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "400 horas de práctica profesional (200 horas área pública, 200 horas área privada)",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "SOLO CENTRO REGIONAL: se imparte únicamente en Campus Copán (Santa Rosa de Copán), según oferta y PDF. Créditos encabezados 'CA', registrados como uv. Verificación: 28 asignaturas con código, sumas por período 20, 17, 11, 14, 16, 12, 11 = 101, igual que los 'Total C.A.' impresos y el 'Total CA 101' final. El octavo período es la práctica profesional de 400 horas sin código ni CA (uv=null, requisito textual 'Haber cursado todos los espacios de aprendizaje de la carrera', requisitos=[]), no contada en las 28; periodos contiene 29 registros. Anomalía pág. 1: 'Número de periodos académicos: 28' (son 8 períodos y 28 asignaturas)."
+}

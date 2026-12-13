@@ -1,0 +1,293 @@
+{
+  "carrera": "Técnico Universitario en Intérprete de la Lengua de Señas Hondureñas",
+  "facultad": "Humanidades y Artes",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Lenguaje-de-senas-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "2 años y 1 periodo académico (6 períodos).",
+  "total_asignaturas": 30,
+  "total_uv": 100,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TIL-021",
+          "nombre": "LESHO I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TIL-031",
+          "nombre": "Taller de LESHO I",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "TIL-041",
+          "nombre": "Introducción a la interpretación de LESHO",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "LG-106",
+          "nombre": "Introducción a la Lingüística",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofia",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TIL-072",
+          "nombre": "LESHO II",
+          "uv": 4,
+          "requisitos": [
+            "TIL-021",
+            "LG-106",
+            "TIL-031"
+          ]
+        },
+        {
+          "codigo": "TIL-082",
+          "nombre": "Taller de LESHO II",
+          "uv": 2,
+          "requisitos": [
+            "TIL-021",
+            "TIL-031",
+            "LG-106"
+          ]
+        },
+        {
+          "codigo": "TIL-092",
+          "nombre": "Cultura y comunidad sorda",
+          "uv": 3,
+          "requisitos": [
+            "TIL-021",
+            "TIL-031"
+          ]
+        },
+        {
+          "codigo": "TIL-102",
+          "nombre": "Ofimática",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TIL-112",
+          "nombre": "Comunicación visual y gestual",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TIL-133",
+          "nombre": "LESHO III",
+          "uv": 4,
+          "requisitos": [
+            "TIL-072",
+            "TIL-082"
+          ]
+        },
+        {
+          "codigo": "TIL-143",
+          "nombre": "Taller de LESHO III",
+          "uv": 2,
+          "requisitos": [
+            "TIL-072",
+            "TIL-082"
+          ]
+        },
+        {
+          "codigo": "TIL-153",
+          "nombre": "Connotaciones de la sordera",
+          "uv": 3,
+          "requisitos": [
+            "TIL-092"
+          ]
+        },
+        {
+          "codigo": "TIL-163",
+          "nombre": "Normativa y políticas públicas para la discapacidad",
+          "uv": 3,
+          "requisitos": [
+            "TIL-092"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TIL-184",
+          "nombre": "LESHO IV",
+          "uv": 4,
+          "requisitos": [
+            "TIL-133",
+            "TIL-143"
+          ]
+        },
+        {
+          "codigo": "TIL-194",
+          "nombre": "Taller de LESHO IV",
+          "uv": 2,
+          "requisitos": [
+            "TIL-133",
+            "TIL-143"
+          ]
+        },
+        {
+          "codigo": "TIL-204",
+          "nombre": "Interpretación I",
+          "uv": 4,
+          "requisitos": [
+            "TIL-133",
+            "TIL-143",
+            "LG-106",
+            "TIL-112"
+          ]
+        },
+        {
+          "codigo": "TIL-214",
+          "nombre": "Taller de Interpretación I",
+          "uv": 2,
+          "requisitos": [
+            "TIL-133",
+            "TIL-143",
+            "LG-106",
+            "TIL-112"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "TIL-225",
+          "nombre": "Morfología y sintaxis del español para la interpretación de LESHO",
+          "uv": 4,
+          "requisitos": [
+            "LG-106"
+          ]
+        },
+        {
+          "codigo": "TIL-235",
+          "nombre": "Lingüística teórico-práctica",
+          "uv": 3,
+          "requisitos": [
+            "TIL-041",
+            "TIL-092",
+            "LG-106"
+          ]
+        },
+        {
+          "codigo": "TIL-245",
+          "nombre": "Fundamentos teóricos de investigación en LESHO",
+          "uv": 4,
+          "requisitos": [
+            "TIL-184",
+            "TIL-102"
+          ]
+        },
+        {
+          "codigo": "TIL-255",
+          "nombre": "Interpretación II",
+          "uv": 4,
+          "requisitos": [
+            "TIL-184",
+            "TIL-194",
+            "TIL-204",
+            "TIL-214"
+          ]
+        },
+        {
+          "codigo": "TIL-265",
+          "nombre": "Taller de Interpretación II",
+          "uv": 2,
+          "requisitos": [
+            "TIL-184",
+            "TIL-194",
+            "TIL-204",
+            "TIL-214"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TIL-276",
+          "nombre": "Semántica y semiótica del Español para la interpretación de LESHO",
+          "uv": 4,
+          "requisitos": [
+            "LG-106"
+          ]
+        },
+        {
+          "codigo": "TIL-286",
+          "nombre": "Métodos y técnicas de interpretación",
+          "uv": 4,
+          "requisitos": [
+            "TIL-255",
+            "TIL-265"
+          ]
+        },
+        {
+          "codigo": "TIL-296",
+          "nombre": "Interpretación III",
+          "uv": 4,
+          "requisitos": [
+            "TIL-225",
+            "TIL-235",
+            "TIL-255",
+            "TIL-265"
+          ]
+        },
+        {
+          "codigo": "TIL-306",
+          "nombre": "Taller de Interpretación III",
+          "uv": 2,
+          "requisitos": [
+            "TIL-225",
+            "TIL-235",
+            "TIL-255",
+            "TIL-265"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "En la oferta académica figura como «No Disponible» (CU, presencial, 2.5 años); el PDF VOAE enlazado es la revisión marzo 2026. Créditos por período impresos: 18+19+16+16+17+14=100 CA, que cuadran con la suma de asignaturas (30 espacios). La Práctica Profesional Supervisada es requisito de graduación pero no aparece como asignatura en la tabla. «Filosofia» sin tilde tal cual en el PDF."
+}

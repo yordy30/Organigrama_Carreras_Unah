@@ -1,0 +1,529 @@
+{
+  "carrera": "Licenciatura en Psicología",
+  "facultad": "Ciencias Sociales",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Psicologia-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "5 años. 15 períodos académicos.",
+  "total_asignaturas": 53,
+  "total_uv": 235,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "PSE-012",
+          "nombre": "Fundamentos de la Psicología",
+          "uv": 4,
+          "requisitos": [
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-145",
+          "nombre": "Introducción a la Epistemología",
+          "uv": 4,
+          "requisitos": [
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Lenguas Extranjeras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "PSE-023",
+          "nombre": "Teorías y Sistemas Psicológicos I",
+          "uv": 4,
+          "requisitos": [
+            "PSE-012"
+          ]
+        },
+        {
+          "codigo": "PSE-033",
+          "nombre": "Bases Biológicas de la Conducta",
+          "uv": 4,
+          "requisitos": [
+            "BI-121",
+            "PSE-012"
+          ]
+        },
+        {
+          "codigo": "AN-101",
+          "nombre": "Antropología General",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Introducción a la Estadística Social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "PSE-044",
+          "nombre": "Teorías y Sistemas Psicológicos II",
+          "uv": 4,
+          "requisitos": [
+            "PSE-023"
+          ]
+        },
+        {
+          "codigo": "PSE-054",
+          "nombre": "Psicología del Desarrollo de la Niñez",
+          "uv": 4,
+          "requisitos": [
+            "PSE-033"
+          ]
+        },
+        {
+          "codigo": "PSE-064",
+          "nombre": "Procesos Cognitivos",
+          "uv": 4,
+          "requisitos": [
+            "PSE-033"
+          ]
+        },
+        {
+          "codigo": "PSE-074",
+          "nombre": "Métodos de Investigación Cuantitativos",
+          "uv": 5,
+          "requisitos": [
+            "MM-100",
+            "FF-145",
+            "PSE-012"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "PSE-085",
+          "nombre": "Ética Psicológica",
+          "uv": 4,
+          "requisitos": [
+            "PSE-044",
+            "FF-145"
+          ]
+        },
+        {
+          "codigo": "PSE-095",
+          "nombre": "Psicología del Desarrollo Adolescente",
+          "uv": 4,
+          "requisitos": [
+            "PSE-054"
+          ]
+        },
+        {
+          "codigo": "PSE-105",
+          "nombre": "Psicofisiología de los Procesos Básicos",
+          "uv": 4,
+          "requisitos": [
+            "PSE-064"
+          ]
+        },
+        {
+          "codigo": "PSE-115",
+          "nombre": "Métodos de Investigación Cualitativos",
+          "uv": 5,
+          "requisitos": [
+            "AN-101",
+            "PSE-074"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "PSE-126",
+          "nombre": "Introducción a los Procesos de Medición Psicológica",
+          "uv": 5,
+          "requisitos": [
+            "PSE-085",
+            "PSE-115"
+          ]
+        },
+        {
+          "codigo": "PSE-136",
+          "nombre": "Psicología del Desarrollo del Adulto",
+          "uv": 4,
+          "requisitos": [
+            "PSE-095"
+          ]
+        },
+        {
+          "codigo": "PSE-146",
+          "nombre": "Psicopatología de la Niñez y Adolescencia",
+          "uv": 5,
+          "requisitos": [
+            "PSE-044",
+            "PSE-095",
+            "PSE-105"
+          ]
+        },
+        {
+          "codigo": "PSE-156",
+          "nombre": "Estrategias de Recolección de Datos",
+          "uv": 4,
+          "requisitos": [
+            "PSE-085",
+            "PSE-115"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "PSE-167",
+          "nombre": "Evaluación Psicológica en la Primera Infancia",
+          "uv": 4,
+          "requisitos": [
+            "PSE-054",
+            "PSE-146",
+            "PSE-126"
+          ]
+        },
+        {
+          "codigo": "PSE-177",
+          "nombre": "Entrevista Psicológica",
+          "uv": 3,
+          "requisitos": [
+            "EG-011",
+            "PSE-085",
+            "PSE-156"
+          ]
+        },
+        {
+          "codigo": "PSE-187",
+          "nombre": "Psicopatología del Adulto",
+          "uv": 5,
+          "requisitos": [
+            "PSE-136",
+            "PSE-146"
+          ]
+        },
+        {
+          "codigo": "PSE-197",
+          "nombre": "Diseño de Proyectos de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "SC-101",
+            "PSE-156"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "PSE-208",
+          "nombre": "Evaluación Psicológica Infanto Juvenil",
+          "uv": 4,
+          "requisitos": [
+            "PSE-095",
+            "PSE-167"
+          ]
+        },
+        {
+          "codigo": "PSE-218",
+          "nombre": "Psicología Social",
+          "uv": 4,
+          "requisitos": [
+            "HH-101",
+            "PSE-197"
+          ]
+        },
+        {
+          "codigo": "PSE-228",
+          "nombre": "Práctica Integral Inicial (450 horas)",
+          "uv": 10,
+          "requisitos": [
+            "PSE-167",
+            "PSE-197"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "PSE-239",
+          "nombre": "Evaluación Psicológica del Adulto",
+          "uv": 4,
+          "requisitos": [
+            "PSE-187",
+            "PSE-208"
+          ]
+        },
+        {
+          "codigo": "PSE-249",
+          "nombre": "Psicología de los Grupos y del Comportamiento Colectivo",
+          "uv": 4,
+          "requisitos": [
+            "PSE-218",
+            "PSE-187"
+          ]
+        },
+        {
+          "codigo": "PSE-259",
+          "nombre": "Fundamentos de la Psicología Educativa",
+          "uv": 4,
+          "requisitos": [
+            "PSE-208",
+            "PSE-228"
+          ]
+        },
+        {
+          "codigo": "PSE-269",
+          "nombre": "Consejería",
+          "uv": 4,
+          "requisitos": [
+            "PSE-177",
+            "PSE-218",
+            "PSE-187",
+            "PSE-228"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "PSE-2710",
+          "nombre": "Introducción a los Sistemas Terapéuticos",
+          "uv": 4,
+          "requisitos": [
+            "PSE-239",
+            "PSE-269"
+          ]
+        },
+        {
+          "codigo": "PSE-2810",
+          "nombre": "Evaluación del Entorno Educativo",
+          "uv": 4,
+          "requisitos": [
+            "PSE-259"
+          ]
+        },
+        {
+          "codigo": "PSE-2910",
+          "nombre": "Psicodiagnóstico",
+          "uv": 6,
+          "requisitos": [
+            "PSE-228",
+            "PSE-239"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "PSE-3011",
+          "nombre": "Formulación de Proyectos Sociales",
+          "uv": 4,
+          "requisitos": [
+            "PSE-249"
+          ]
+        },
+        {
+          "codigo": "PSE-3111",
+          "nombre": "Psicología de la Salud",
+          "uv": 4,
+          "requisitos": [
+            "PSE-249",
+            "PSE-269"
+          ]
+        },
+        {
+          "codigo": "PSE-3211",
+          "nombre": "Modelos de Intervención en Crisis",
+          "uv": 4,
+          "requisitos": [
+            "PSE-2710"
+          ]
+        },
+        {
+          "codigo": "PSE-3311",
+          "nombre": "Gestión del Talento Humano",
+          "uv": 4,
+          "requisitos": [
+            "PSE-249"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "PSE-3412",
+          "nombre": "Psicología Comunitaria",
+          "uv": 4,
+          "requisitos": [
+            "PSE-3011",
+            "PSE-3111"
+          ]
+        },
+        {
+          "codigo": "PSE-3512",
+          "nombre": "Practica Integral Intermedia (315 horas)",
+          "uv": 7,
+          "requisitos": [
+            "PSE-2910",
+            "PSE-3011",
+            "PSE-3111",
+            "PSE-3211"
+          ]
+        },
+        {
+          "codigo": "PSE-3612",
+          "nombre": "Evaluación del Talento Humano",
+          "uv": 4,
+          "requisitos": [
+            "PSE-2910",
+            "PSE-3311"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo tercer período",
+      "asignaturas": [
+        {
+          "codigo": "PSE-3713",
+          "nombre": "Orientación Educativa",
+          "uv": 4,
+          "requisitos": [
+            "PSE-2810",
+            "PSE-3412",
+            "PSE-3512"
+          ]
+        },
+        {
+          "codigo": "PSE-3813",
+          "nombre": "Gestión y Evaluación de Proyectos Sociales",
+          "uv": 4,
+          "requisitos": [
+            "PSE-3011",
+            "PSE-3512"
+          ]
+        },
+        {
+          "codigo": "PSE-3913",
+          "nombre": "Comportamiento Organizacional",
+          "uv": 4,
+          "requisitos": [
+            "PSE-3512",
+            "PSE-3612"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "PSE-4014",
+          "nombre": "Intervención de Problemas en el Entorno Educativo",
+          "uv": 4,
+          "requisitos": [
+            "PSE-3713"
+          ]
+        },
+        {
+          "codigo": "PSE-4114",
+          "nombre": "Práctica Profesional Supervisada I (360 horas)",
+          "uv": 8,
+          "requisitos": [
+            "PSE-3813",
+            "PSE-3913"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo quinto período",
+      "asignaturas": [
+        {
+          "codigo": "PSE-4215",
+          "nombre": "Práctica Profesional Supervisada II (450 horas)",
+          "uv": 10,
+          "requisitos": [
+            "PSE-4014",
+            "PSE-4114"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Documento VOAE de 2 páginas; la tabla del plan está en la página 2. Enlace 'Descargar Plan de estudios' de la oferta académica oficial de la carrera (unah.edu.hn/oferta-academica/carrera/4). La columna de créditos se titula CA (créditos académicos); se registran en el campo uv. El documento no imprime totales de asignaturas ni de CA por período ni generales: total_asignaturas=53 y total_uv=235 son la suma de la tabla transcrita. Sin código impreso (en el PDF aparecen como '---', registrados con codigo=\"\"): Optativa Ciencias Naturales (3 CA), Optativa de Lenguas Extranjeras (4 CA) y Optativa de Arte o Deporte (3 CA). Anomalía del PDF: el último bloque se titula 'DECIMO SEGUNDO PERÍODO' por error de imprenta (repite el encabezado del período 12); por la secuencia, la duración impresa de 15 períodos y el código PSE-4215, corresponde al décimo quinto período y así se registra. Grafías conservadas tal cual: 'Practica Integral Intermedia' sin tilde (PSE-3512) frente a 'Práctica' con tilde en PSE-228, PSE-4114 y PSE-4215; códigos de cuatro dígitos desde el décimo período (PSE-2710 en adelante), donde los dos últimos dígitos indican el período. La práctica está integrada en el plan con código y CA: Práctica Integral Inicial (450 h, 10 CA), Practica Integral Intermedia (315 h, 7 CA), Práctica Profesional Supervisada I (360 h, 8 CA) y II (450 h, 10 CA); no hay bloque de práctica separado sin código. Sin orientaciones ni énfasis en este plan. Disponible en UNAH Ciudad Universitaria y UNAH Cortés."
+}

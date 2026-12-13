@@ -1,0 +1,235 @@
+{
+  "carrera": "Técnico Universitario en Monitoreo Marino Costero",
+  "facultad": "Ciencias",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/C.-Choluteca-Tecnico-Universitario-en-Monitoreo-Marino-Costero-2026-TUMMC.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "2 años y 1 periodo académico (7 períodos), solo en Campus Choluteca e ITST",
+  "total_asignaturas": 24,
+  "total_uv": 101,
+  "periodos": [
+    {
+      "nombre": "Primer período / primer año",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TMMC-041",
+          "nombre": "Introducción a las ciencias marino costeras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "MM-112",
+          "nombre": "Matemática",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-103",
+          "nombre": "Química general",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología general",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español general",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "BI-213",
+          "nombre": "Bioestadística",
+          "uv": 5,
+          "requisitos": [
+            "MM-112"
+          ]
+        },
+        {
+          "codigo": "QQ-211",
+          "nombre": "Química analítica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-103"
+          ]
+        },
+        {
+          "codigo": "TMMC-123",
+          "nombre": "Zoología aplicada al medio acuático",
+          "uv": 4,
+          "requisitos": [
+            "BI-121",
+            "TMMC-041"
+          ]
+        },
+        {
+          "codigo": "TMMC-133",
+          "nombre": "Fundamentos de botánica marina y ficología",
+          "uv": 4,
+          "requisitos": [
+            "BI-121",
+            "TMMC-041"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período / segundo año",
+      "asignaturas": [
+        {
+          "codigo": "FS-104",
+          "nombre": "Física general",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TMMC-154",
+          "nombre": "Química aplicada a la zona marino costera",
+          "uv": 4,
+          "requisitos": [
+            "QQ-211",
+            "TMMC-041"
+          ]
+        },
+        {
+          "codigo": "TMMC-164",
+          "nombre": "Fundamentos de ecología acuática",
+          "uv": 4,
+          "requisitos": [
+            "TMMC-123",
+            "TMMC-133"
+          ]
+        },
+        {
+          "codigo": "TMMC-174",
+          "nombre": "Pesquerías",
+          "uv": 4,
+          "requisitos": [
+            "BI-213",
+            "TMMC-123"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "TMMC-185",
+          "nombre": "Dinámica marino costera",
+          "uv": 4,
+          "requisitos": [
+            "FS-104"
+          ]
+        },
+        {
+          "codigo": "TMMC-195",
+          "nombre": "Contaminación del medio acuático",
+          "uv": 4,
+          "requisitos": [
+            "TMMC-154",
+            "TMMC-164"
+          ]
+        },
+        {
+          "codigo": "TMMC-205",
+          "nombre": "Ecología de lagunas costeras, estuarios y manglares",
+          "uv": 4,
+          "requisitos": [
+            "TMMC-154",
+            "TMMC-164"
+          ]
+        },
+        {
+          "codigo": "TMMC-215",
+          "nombre": "Pesca artesanal",
+          "uv": 4,
+          "requisitos": [
+            "TMMC-174"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TMMC-226",
+          "nombre": "Planificación y Gestión Integrada de Áreas Marino Costeras",
+          "uv": 4,
+          "requisitos": [
+            "TMMC-185",
+            "TMMC-195"
+          ]
+        },
+        {
+          "codigo": "TMMC-236",
+          "nombre": "Ecología de Arrecifes de Coral",
+          "uv": 4,
+          "requisitos": [
+            "TMMC-195",
+            "TMMC-205"
+          ]
+        },
+        {
+          "codigo": "TMMC-246",
+          "nombre": "Métodos y Técnicas en Investigación y Monitoreo",
+          "uv": 5,
+          "requisitos": [
+            "TMMC-205",
+            "TMMC-215"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período / tercer año",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Práctica profesional Supervisada de 400 horas",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Carrera de centros regionales: Campus Choluteca e Instituto Tecnológico Superior de Tela (ITST), según la oferta académica. Créditos en CA según la tabla. Totales por período impresos (20, 19, 17, 16, 16, 13) cuadran con las filas; el PDF no imprime total general: 24 asignaturas codificadas / 101 CA es la suma. La Práctica profesional Supervisada de 400 horas (séptimo período, requisito textual 'Haber cursado el 100% de los espacios de aprendizaje de la carrera', requisitos=[]) va como registro extra sin código ni CA, fuera del conteo. Todo requisito codificado existe en el plan. El PDF advierte que es una síntesis informativa y su versión oficial está en la Secretaría General, última revisión marzo 2026."
+}

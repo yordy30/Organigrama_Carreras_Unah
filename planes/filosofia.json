@@ -1,0 +1,525 @@
+{
+  "carrera": "Licenciatura en Filosofía",
+  "facultad": "Humanidades y Artes",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Filosofia-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "De 4 a 5 años (5 años, 3 períodos por año, 15 períodos).",
+  "total_asignaturas": 60,
+  "total_uv": 200,
+  "periodos": [
+    {
+      "nombre": "Primer período (primer año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EE-101",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-300",
+          "nombre": "Historia Fil. Antigua",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-130",
+          "nombre": "Introducción a la Metafísica",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período (primer año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-302",
+          "nombre": "Historia Filosofía Medieval",
+          "uv": 3,
+          "requisitos": [
+            "FF-300"
+          ]
+        },
+        {
+          "codigo": "FF-510",
+          "nombre": "Introducción a la Lógica",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período (primer año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-304",
+          "nombre": "Historia Filosofía Moderna",
+          "uv": 3,
+          "requisitos": [
+            "FF-302"
+          ]
+        },
+        {
+          "codigo": "FF-600",
+          "nombre": "Introducción Antropología Filosófica",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-903",
+          "nombre": "Griego I",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "RR",
+          "nombre": "Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período (segundo año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-306",
+          "nombre": "Historia Filosofía Moderna Temas Fundamentales",
+          "uv": 3,
+          "requisitos": [
+            "FF-304"
+          ]
+        },
+        {
+          "codigo": "FF-140",
+          "nombre": "Teoría del Conocimiento",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-101",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Ingles I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período (segundo año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-142",
+          "nombre": "Introducción a la Filosofía de la Naturaleza",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-513",
+          "nombre": "Lógica Formal",
+          "uv": 3,
+          "requisitos": [
+            "FF-510"
+          ]
+        },
+        {
+          "codigo": "FF-350",
+          "nombre": "Introducción a la Ética",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-901",
+          "nombre": "Latín I",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período (segundo año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-310",
+          "nombre": "Historia Filosofía Contemporánea",
+          "uv": 3,
+          "requisitos": [
+            "FF-304"
+          ]
+        },
+        {
+          "codigo": "FF-801",
+          "nombre": "Invest. Filosófica I",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-415",
+          "nombre": "Introducción a la Estética",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-132",
+          "nombre": "Ontología ; Cuestiones de Metodo",
+          "uv": 3,
+          "requisitos": [
+            "FF-310"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período (tercer año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-145",
+          "nombre": "Int.Epistemología",
+          "uv": 3,
+          "requisitos": [
+            "FF-350"
+          ]
+        },
+        {
+          "codigo": "FF-312",
+          "nombre": "Sem.Hist.Fil. Contemp.",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "PS-101",
+          "nombre": "Psicología General",
+          "uv": 3,
+          "requisitos": [
+            "FF-801"
+          ]
+        },
+        {
+          "codigo": "FF-904",
+          "nombre": "Griego II",
+          "uv": 3,
+          "requisitos": [
+            "FF-901"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período (tercer año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-357",
+          "nombre": "Axiología",
+          "uv": 3,
+          "requisitos": [
+            "FF-350"
+          ]
+        },
+        {
+          "codigo": "FF-400",
+          "nombre": "Introd. Filosofía. Política",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-802",
+          "nombre": "Inves.Filosófica II.",
+          "uv": 3,
+          "requisitos": [
+            "FF-801"
+          ]
+        },
+        {
+          "codigo": "FF-902",
+          "nombre": "Latín II",
+          "uv": 3,
+          "requisitos": [
+            "FF-901"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período (tercer año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-143",
+          "nombre": "Seminario Filosofía de la Naturaleza",
+          "uv": 4,
+          "requisitos": [
+            "FF-142"
+          ]
+        },
+        {
+          "codigo": "FF-320",
+          "nombre": "Pensamiento Latinoamericano",
+          "uv": 3,
+          "requisitos": [
+            "FF-304"
+          ]
+        },
+        {
+          "codigo": "FF-522",
+          "nombre": "Lógica Formal Superior",
+          "uv": 3,
+          "requisitos": [
+            "FF-513"
+          ]
+        },
+        {
+          "codigo": "--------",
+          "nombre": "Orientación I",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período (cuarto año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-403",
+          "nombre": "Teo. del Poder y Estado",
+          "uv": 3,
+          "requisitos": [
+            "FF-400"
+          ]
+        },
+        {
+          "codigo": "FF-135",
+          "nombre": "Seminario de Ontología",
+          "uv": 3,
+          "requisitos": [
+            "FF-132"
+          ]
+        },
+        {
+          "codigo": "FF-322",
+          "nombre": "Pensamiento Centroamericano",
+          "uv": 4,
+          "requisitos": [
+            "FF-304"
+          ]
+        },
+        {
+          "codigo": "--------",
+          "nombre": "Orientación II",
+          "uv": 3,
+          "requisitos": [
+            "Or.I"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período (cuarto año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-740",
+          "nombre": "Fil. de la Historia",
+          "uv": 4,
+          "requisitos": [
+            "FF-301"
+          ]
+        },
+        {
+          "codigo": "FF-146",
+          "nombre": "Epistemología Estructura de la Ciencia",
+          "uv": 3,
+          "requisitos": [
+            "FF-145"
+          ]
+        },
+        {
+          "codigo": "FF-420",
+          "nombre": "Categ. de la Estética",
+          "uv": 3,
+          "requisitos": [
+            "FF-415"
+          ]
+        },
+        {
+          "codigo": "--------",
+          "nombre": "Orientación III",
+          "uv": 3,
+          "requisitos": [
+            "Or.II"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período (cuarto año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-405",
+          "nombre": "Seminario. Filosof.Política",
+          "uv": 3,
+          "requisitos": [
+            "FF-403"
+          ]
+        },
+        {
+          "codigo": "FF-358",
+          "nombre": "Seminario de Ética",
+          "uv": 3,
+          "requisitos": [
+            "FF-357"
+          ]
+        },
+        {
+          "codigo": "FF-602",
+          "nombre": "Sem. de Antropología Fil.",
+          "uv": 4,
+          "requisitos": [
+            "FF-600"
+          ]
+        },
+        {
+          "codigo": "--------",
+          "nombre": "Orientación IV",
+          "uv": 3,
+          "requisitos": [
+            "Or.III"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período (quinto año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-339",
+          "nombre": "Pensamiento Hondureño",
+          "uv": 3,
+          "requisitos": [
+            "FF-304"
+          ]
+        },
+        {
+          "codigo": "FF-750",
+          "nombre": "Sem.Fenomenología",
+          "uv": 4,
+          "requisitos": [
+            "FF-304"
+          ]
+        },
+        {
+          "codigo": "FF-803",
+          "nombre": "Invest. Filosófica III",
+          "uv": 3,
+          "requisitos": [
+            "FF-802"
+          ]
+        },
+        {
+          "codigo": "--------",
+          "nombre": "Orientación V",
+          "uv": 3,
+          "requisitos": [
+            "Or.IV"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período (quinto año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-150",
+          "nombre": "Sem.Epistemología",
+          "uv": 3,
+          "requisitos": [
+            "FF-146"
+          ]
+        },
+        {
+          "codigo": "FF-761",
+          "nombre": "Filosofía Analítica",
+          "uv": 4,
+          "requisitos": [
+            "FF-304"
+          ]
+        },
+        {
+          "codigo": "FF-804",
+          "nombre": "Invest.Filosófica IV",
+          "uv": 3,
+          "requisitos": [
+            "FF-803"
+          ]
+        },
+        {
+          "codigo": "--------",
+          "nombre": "Orientación VI",
+          "uv": 3,
+          "requisitos": [
+            "Or.V"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período (quinto año)",
+      "asignaturas": [
+        {
+          "codigo": "FF-745",
+          "nombre": "Seminario de Filosofía de la Praxis",
+          "uv": 3,
+          "requisitos": [
+            "FF-304"
+          ]
+        },
+        {
+          "codigo": "FF-422",
+          "nombre": "Seminario de la Estética",
+          "uv": 3,
+          "requisitos": [
+            "FF-420"
+          ]
+        },
+        {
+          "codigo": "FF-760",
+          "nombre": "Filosofía del Lenguaje",
+          "uv": 4,
+          "requisitos": [
+            "FF-304"
+          ]
+        },
+        {
+          "codigo": "--------",
+          "nombre": "Orientacion VII",
+          "uv": 3,
+          "requisitos": [
+            "Or.VI"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Requisitos de graduación impresos: completar el plan de estudios (200 UV) y elaborar/defender tesis; la suma de UV de la tabla es exactamente 200 (60 asignaturas). Orientación I–VII sin código (impreso «--------», 3 UV c/u, requisitos Or.I–Or.VI en cadena); el PDF solo dice «CONSULTAR EN LA CARRERA SOBRE LAS ORIENTACIONES», sin detallarlas. Anomalías tal cual: requisito huérfano FF-301 (FF-740), sin asignatura con ese código; FF-904 Griego II exige FF-901 Latín I (no Griego I) y FF-902 Latín II también FF-901; código «RR» sin número para Arte o Deporte; «Ingles», «Metodo», «Orientacion» sin tilde. En Primer período (segundo año) y Segundo período (cuarto año) las columnas UV/Requisito vienen desplazadas una fila hacia arriba en la impresión; se asignaron por correspondencia de contenido (FF-306 3/FF-304, FF-140 4, BI-101 5, IN-101 4; FF-740 4/FF-301, FF-146 3/FF-145, FF-420 3/FF-415, Orientación III 3/Or.II)."
+}

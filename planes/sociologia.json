@@ -1,0 +1,487 @@
+{
+  "carrera": "Licenciatura en Sociología",
+  "facultad": "Ciencias Sociales",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Sociologia-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "4 años y medio. 13 períodos académicos.",
+  "total_asignaturas": 51,
+  "total_uv": 211,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-101",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "LSO-0102",
+          "nombre": "Introducción a la Teoría Sociológica",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "LSO-0202",
+          "nombre": "Fundamentos para la Investigación Social",
+          "uv": 4,
+          "requisitos": [
+            "EG-011"
+          ]
+        },
+        {
+          "codigo": "LSO-0302",
+          "nombre": "Bases Sociolingüísticas y Culturales de Análisis Social",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "LSO-0402",
+          "nombre": "Bases Psicosociales del Análisis Social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "LSO-0502",
+          "nombre": "Sociología del Origen y Desarrollo del Capitalismo",
+          "uv": 4,
+          "requisitos": [
+            "SC-101",
+            "HH-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "LSO-0603",
+          "nombre": "Teoría Sociológica: Clásicos",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0102",
+            "LSO-0302",
+            "LSO-0402"
+          ]
+        },
+        {
+          "codigo": "LSO-0703",
+          "nombre": "Introducción a la Sociología del Desarrollo",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0502"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Lenguas Extranjeras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Humanidades",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "LSO-0804",
+          "nombre": "Teoría Sociológica: Marxismos",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0603"
+          ]
+        },
+        {
+          "codigo": "LSO-0904",
+          "nombre": "Estructura Social y Clases",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0603"
+          ]
+        },
+        {
+          "codigo": "LSO-1004",
+          "nombre": "Sociología del Cambio y la Dinámica Social",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0603"
+          ]
+        },
+        {
+          "codigo": "LSO-1104",
+          "nombre": "Sociología Política",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0603"
+          ]
+        },
+        {
+          "codigo": "LSO-1204",
+          "nombre": "Sociología del Desarrollo de América Latina",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0603",
+            "LSO-0703"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "LSO-1305",
+          "nombre": "Teoría Sociológica: Estructural-Funcionalismo y Sistemas",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0603"
+          ]
+        },
+        {
+          "codigo": "LSO-1405",
+          "nombre": "Sociología del Género",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0904"
+          ]
+        },
+        {
+          "codigo": "LSO-1505",
+          "nombre": "Sociología de los Movimientos Sociales",
+          "uv": 4,
+          "requisitos": [
+            "LSO-1004"
+          ]
+        },
+        {
+          "codigo": "LSO-1605",
+          "nombre": "Seminario de Estructura Política de América Latina y Honduras",
+          "uv": 4,
+          "requisitos": [
+            "LSO-1104"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "LSO-1706",
+          "nombre": "Teoría Sociológica: Sociología de la Acción",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0603"
+          ]
+        },
+        {
+          "codigo": "LSO-1806",
+          "nombre": "Lógica de la Investigación en Sociología",
+          "uv": 4,
+          "requisitos": [
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "LSO-1906",
+          "nombre": "Seminario de la Desigualdad en Honduras",
+          "uv": 4,
+          "requisitos": [
+            "LSO-1405"
+          ]
+        },
+        {
+          "codigo": "LSO-2006",
+          "nombre": "Sociología de las Organizaciones",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0804",
+            "LSO-1305"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "LSO-2107",
+          "nombre": "Teoría Sociológica: Desarrollos recientes",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0804"
+          ]
+        },
+        {
+          "codigo": "LSO-2207",
+          "nombre": "Epistemología de la Sociología",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0804",
+            "LSO-1806"
+          ]
+        },
+        {
+          "codigo": "LSO-2307",
+          "nombre": "Sistemas Informáticos aplicados en la Investigación Social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "LSO-2407",
+          "nombre": "Sociología Rural",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0804",
+            "LSO-1204",
+            "LSO-130."
+          ]
+        },
+        {
+          "codigo": "LSO-2507",
+          "nombre": "Planificación y Gerencia del Desarrollo Social",
+          "uv": 4,
+          "requisitos": [
+            "LSO-1204",
+            "LSO-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "LSO-2608",
+          "nombre": "Sociología de la Decolonialidad en América Latina",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0603"
+          ]
+        },
+        {
+          "codigo": "LSO-2708",
+          "nombre": "Metodología de la Investigación Social",
+          "uv": 4,
+          "requisitos": [
+            "LSO-2207"
+          ]
+        },
+        {
+          "codigo": "LSO-2808",
+          "nombre": "Fundamentos de Estadística Social",
+          "uv": 4,
+          "requisitos": [
+            "LSO-2307"
+          ]
+        },
+        {
+          "codigo": "LSO-2908",
+          "nombre": "Sociología Urbana",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0804",
+            "LSO-1204",
+            "LSO-1305"
+          ]
+        },
+        {
+          "codigo": "LSO-3008",
+          "nombre": "Taller de Planificación Social",
+          "uv": 4,
+          "requisitos": [
+            "LSO-2507"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "LSO-3109",
+          "nombre": "Técnicas Cuantitativas de la Investigación Social",
+          "uv": 4,
+          "requisitos": [
+            "LSO-2708",
+            "LSO-2808"
+          ]
+        },
+        {
+          "codigo": "LSO-3209",
+          "nombre": "Estadística para la Sociología",
+          "uv": 4,
+          "requisitos": [
+            "LSO-2808"
+          ]
+        },
+        {
+          "codigo": "LSO-3309",
+          "nombre": "Seminario de Sociología",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0804",
+            "LSO-1305"
+          ]
+        },
+        {
+          "codigo": "LSO-3409",
+          "nombre": "Demografía y Desarrollo",
+          "uv": 4,
+          "requisitos": [
+            "LSO-2808"
+          ]
+        },
+        {
+          "codigo": "LSO-3509",
+          "nombre": "Taller de Diseño y Gestión de Planes y Políticas",
+          "uv": 4,
+          "requisitos": [
+            "LSO-3008"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "LSO-3610",
+          "nombre": "Técnicas Cualitativas de la Investigación Social",
+          "uv": 4,
+          "requisitos": [
+            "LSO-2708"
+          ]
+        },
+        {
+          "codigo": "LSO-3710",
+          "nombre": "Sociología de la Cultura y de la Comunicación",
+          "uv": 4,
+          "requisitos": [
+            "LSO-0804",
+            "LSO-1305",
+            "LSO-1706"
+          ]
+        },
+        {
+          "codigo": "LSO-3810",
+          "nombre": "Taller de Evaluación y Sistematización de Planes y Políticas",
+          "uv": 4,
+          "requisitos": [
+            "LSO-3509"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "LSO-3911",
+          "nombre": "Taller de Teoría Sociológica",
+          "uv": 4,
+          "requisitos": [
+            "LSO-3109",
+            "LSO-3610",
+            "LSO-0603",
+            "LSO-0804",
+            "LSO-1305",
+            "LSO-1706",
+            "LSO-2107"
+          ]
+        },
+        {
+          "codigo": "LSO-4011",
+          "nombre": "Taller de Investigación Social I",
+          "uv": 4,
+          "requisitos": [
+            "LSO-3109",
+            "LSO-2708",
+            "LSO-3209"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "LSO-4112",
+          "nombre": "Taller de Investigación Social II",
+          "uv": 4,
+          "requisitos": [
+            "LSO-4011",
+            "LSO-3911"
+          ]
+        },
+        {
+          "codigo": "LSO-4212",
+          "nombre": "Práctica Profesional Supervisada I",
+          "uv": 8,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo tercer período",
+      "asignaturas": [
+        {
+          "codigo": "LSO-4313",
+          "nombre": "Práctica Profesional Supervisada II",
+          "uv": 10,
+          "requisitos": [
+            "LSO-4212"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Documento VOAE de 2 páginas; la tabla del plan está en la página 2 y la página 1 indica duración de 4 años y medio, grado de Licenciatura, título de Licenciado en Sociología y disponibilidad en Ciudad Universitaria y UNAH-VS. El PDF imprime 'UV = 211' y la suma de la tabla transcrita cuadra exactamente: 51 asignaturas y 211 UV (19+20+18+20+16+16+20+20+20+12+8+12+10). Optativas sin código (en el PDF aparecen como '***', registradas con codigo=\"\"): Optativa de Ciencias Naturales (3 UV, primer período), Optativa de Arte o Deporte (3 UV), Optativa de Lenguas Extranjeras (4 UV) y Optativa de Humanidades (3 UV), estas tres del tercer período. Práctica Profesional Supervisada I (LSO-4212, 8 UV, décimo segundo período) tiene requisito textual 'Haber aprobado 48 asignaturas' (en el PDF el 48 se parte por el ancho de columna: 'aprobado 4 / 8 asignaturas'), por lo que requisitos=[]; Práctica Profesional Supervisada II (LSO-4313, 10 UV, décimo tercer período) requiere LSO-4212. La página 1 indica además práctica profesional de 800 horas e informe de investigación de los talleres o tesis como requisitos de graduación. Anomalías del PDF conservadas tal como se imprimen, sin corregir en silencio: (1) LSO-0202 exige 'EG-011', código que no existe en la tabla (la asignatura de Español del primer período es EG-101); (2) LSO-2407 Sociología Rural exige 'LSO-130.' truncado con punto final, código inexistente en la tabla (probablemente LSO-1305, pero se conserva literal); (3) LSO-2507 exige 'LSO-2026', código inexistente en la tabla (en el plan existe LSO-2006 Sociología de las Organizaciones, sexto período; se conserva literal). Todos los demás requisitos citados existen como código en el plan. Otros detalles de imprenta: el encabezado de créditos del quinto período dice 'C' en vez de 'UV'; algunos requisitos se imprimen con espacio tras el guion ('LSO- 2107', 'LSO- 2808', 'LSO- 1305') y se normalizaron sin espacio; los nombres LSO-1605 y LSO-1806 llevan punto final en el PDF y se registraron sin él. Sin orientaciones ni énfasis en este plan."
+}

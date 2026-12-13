@@ -1,0 +1,679 @@
+{
+  "carrera": "Ingeniería Industrial",
+  "facultad": "Ingeniería",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Ingenieria-Industrial-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "De 4 años y medio a 5 años",
+  "total_asignaturas": 62,
+  "total_uv": 209,
+  "periodos": [
+    {
+      "nombre": "Primer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110"
+          ]
+        },
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "QQ-206",
+          "nombre": "Química I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110"
+          ]
+        },
+        {
+          "codigo": "II-111",
+          "nombre": "Introducción a la Ingeniería Industrial",
+          "uv": 2,
+          "requisitos": [
+            "MM-111"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "MM-202",
+          "nombre": "Cálculo II",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "FS-100",
+          "nombre": "Física General",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "MM-411",
+          "nombre": "Ecuaciones Diferenciales",
+          "uv": 3,
+          "requisitos": [
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "II-211",
+          "nombre": "Estadística I",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "DQ-101",
+          "nombre": "Dibujo I",
+          "uv": 2,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Ingles II",
+          "uv": 4,
+          "requisitos": [
+            "II-111"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "FS-200",
+          "nombre": "Física II",
+          "uv": 5,
+          "requisitos": [
+            "FS-100"
+          ]
+        },
+        {
+          "codigo": "IM-224",
+          "nombre": "Mecánica para Ingenieros I",
+          "uv": 4,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "II-221",
+          "nombre": "Programación y Computación",
+          "uv": 3,
+          "requisitos": [
+            "FS-100"
+          ]
+        },
+        {
+          "codigo": "II-222",
+          "nombre": "Estadística Aplicada",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "DQ-105",
+          "nombre": "Dibujo Técnico Industrial",
+          "uv": 2,
+          "requisitos": [
+            "MM-202"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-103",
+          "nombre": "Ingles III",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva (Humanidades)",
+          "uv": 0,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva (Ciencias Naturales)",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "II-311",
+          "nombre": "Instalaciones Eléctricas",
+          "uv": 5,
+          "requisitos": [
+            "FS-200"
+          ]
+        },
+        {
+          "codigo": "IM-234",
+          "nombre": "Mecánica para Ingenieros II",
+          "uv": 3,
+          "requisitos": [
+            "IM-224"
+          ]
+        },
+        {
+          "codigo": "IM-315",
+          "nombre": "Mecánica de Fluidos",
+          "uv": 3,
+          "requisitos": [
+            "FS-200"
+          ]
+        },
+        {
+          "codigo": "II-231",
+          "nombre": "Programación Aplicada",
+          "uv": 3,
+          "requisitos": [
+            "II-221"
+          ]
+        },
+        {
+          "codigo": "II-232",
+          "nombre": "Ingeniería de Métodos I",
+          "uv": 4,
+          "requisitos": [
+            "II-222"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "IM-313",
+          "nombre": "Mecánica de Materiales I",
+          "uv": 5,
+          "requisitos": [
+            "IM-224"
+          ]
+        },
+        {
+          "codigo": "II-321",
+          "nombre": "Investigación de Operaciones I",
+          "uv": 4,
+          "requisitos": [
+            "II-231"
+          ]
+        },
+        {
+          "codigo": "IM-328",
+          "nombre": "Termodinámica I",
+          "uv": 3,
+          "requisitos": [
+            "IM-315"
+          ]
+        },
+        {
+          "codigo": "II-312",
+          "nombre": "Ingeniería de Métodos II",
+          "uv": 3,
+          "requisitos": [
+            "II-232"
+          ]
+        },
+        {
+          "codigo": "II-313",
+          "nombre": "Contabilidad Ind. I",
+          "uv": 4,
+          "requisitos": [
+            "II-222",
+            "II-231"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Electiva I (Arte, Deporte)",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "II-322",
+          "nombre": "Administración General",
+          "uv": 4,
+          "requisitos": [
+            "II-312"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "II-333",
+          "nombre": "Investigación de Operaciones II",
+          "uv": 4,
+          "requisitos": [
+            "II-321"
+          ]
+        },
+        {
+          "codigo": "II-332",
+          "nombre": "Proceso de Fabricación I",
+          "uv": 3,
+          "requisitos": [
+            "IM-328"
+          ]
+        },
+        {
+          "codigo": "II-334",
+          "nombre": "Diseño de Producción",
+          "uv": 3,
+          "requisitos": [
+            "II-312",
+            "DQ-105"
+          ]
+        },
+        {
+          "codigo": "DD-740",
+          "nombre": "Derecho Laboral",
+          "uv": 3,
+          "requisitos": [
+            "II-322"
+          ]
+        },
+        {
+          "codigo": "II-323",
+          "nombre": "Contabilidad Industrial II",
+          "uv": 4,
+          "requisitos": [
+            "II-313"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "II-413",
+          "nombre": "Ingeniería de Sistemas",
+          "uv": 3,
+          "requisitos": [
+            "II-333"
+          ]
+        },
+        {
+          "codigo": "II-415",
+          "nombre": "Procesos de Fabricación II",
+          "uv": 3,
+          "requisitos": [
+            "II-332"
+          ]
+        },
+        {
+          "codigo": "II-414",
+          "nombre": "Ingeniería de Producción Industrial I",
+          "uv": 3,
+          "requisitos": [
+            "II-334"
+          ]
+        },
+        {
+          "codigo": "II-331",
+          "nombre": "Relaciones Industriales",
+          "uv": 3,
+          "requisitos": [
+            "DD-740"
+          ]
+        },
+        {
+          "codigo": "II-335",
+          "nombre": "Finanzas",
+          "uv": 4,
+          "requisitos": [
+            "II-323"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "II-412",
+          "nombre": "Ing. Económica",
+          "uv": 4,
+          "requisitos": [
+            "II-335"
+          ]
+        },
+        {
+          "codigo": "PS-940",
+          "nombre": "Psicología Industrial",
+          "uv": 3,
+          "requisitos": [
+            "II-331"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Quinto año",
+      "asignaturas": [
+        {
+          "codigo": "II-424",
+          "nombre": "Mercadotecnia Ind.",
+          "uv": 3,
+          "requisitos": [
+            "II-412"
+          ]
+        },
+        {
+          "codigo": "II-423",
+          "nombre": "Ing. Ambiental Ind.",
+          "uv": 4,
+          "requisitos": [
+            "II-414"
+          ]
+        },
+        {
+          "codigo": "II-425",
+          "nombre": "Ing. De Producción Industrial II",
+          "uv": 3,
+          "requisitos": [
+            "II-414"
+          ]
+        },
+        {
+          "codigo": "II-422",
+          "nombre": "Seguridad e Higiene Ind.",
+          "uv": 3,
+          "requisitos": [
+            "PS-940"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa I",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Quinto año",
+      "asignaturas": [
+        {
+          "codigo": "II-432",
+          "nombre": "Preparación y Evaluación de Proyecto",
+          "uv": 4,
+          "requisitos": [
+            "II-424",
+            "II-423"
+          ]
+        },
+        {
+          "codigo": "II-512",
+          "nombre": "Diagnostico y Estrategia Empresarial",
+          "uv": 3,
+          "requisitos": [
+            "II-425"
+          ]
+        },
+        {
+          "codigo": "II-433",
+          "nombre": "Control de Calidad",
+          "uv": 4,
+          "requisitos": [
+            "II-425"
+          ]
+        },
+        {
+          "codigo": "II-434",
+          "nombre": "Ingeniería de Plantas",
+          "uv": 3,
+          "requisitos": [
+            "II-422"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Quinto año",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Optativa II",
+          "uv": 3,
+          "requisitos": [
+            "II-412"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa III",
+          "uv": 3,
+          "requisitos": [
+            "II-414"
+          ]
+        },
+        {
+          "codigo": "II-048",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": [],
+          "requisito_texto": "Las 2 últimas Asignaturas del plan"
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto año",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional Supervisada",
+          "uv": 0,
+          "requisitos": [],
+          "requisito_texto": "100% Asignaturas Aprobadas"
+        }
+      ]
+    }
+  ],
+  "optativas_ofrecidas": [
+    {
+      "codigo": "II-427",
+      "nombre": "Contabilidad Avanzada",
+      "uv": 3,
+      "requisitos": [
+        "II-323"
+      ]
+    },
+    {
+      "codigo": "II-428",
+      "nombre": "Investigación de Operaciones III",
+      "uv": 3,
+      "requisitos": [
+        "II-333"
+      ]
+    },
+    {
+      "codigo": "II-429",
+      "nombre": "Ingeniería Financiera",
+      "uv": 3,
+      "requisitos": [
+        "II-335"
+      ]
+    },
+    {
+      "codigo": "II-435",
+      "nombre": "Investigación de Mercado",
+      "uv": 3,
+      "requisitos": [
+        "II-424"
+      ]
+    },
+    {
+      "codigo": "II-436",
+      "nombre": "Temas Selectos de Ingeniería Industrial",
+      "uv": 3,
+      "requisitos": [
+        "II-512"
+      ]
+    },
+    {
+      "codigo": "II-437",
+      "nombre": "Automatización Industrial",
+      "uv": 3,
+      "requisitos": [
+        "II-425"
+      ]
+    },
+    {
+      "codigo": "II-438",
+      "nombre": "Ecología Avanzada",
+      "uv": 3,
+      "requisitos": [
+        "II-423"
+      ]
+    },
+    {
+      "codigo": "II-514",
+      "nombre": "Evaluación de Proyectos Avanzados",
+      "uv": 3,
+      "requisitos": [
+        "II-432"
+      ]
+    },
+    {
+      "codigo": "II-515",
+      "nombre": "Administración de la Producción",
+      "uv": 3,
+      "requisitos": [
+        "II-425"
+      ]
+    },
+    {
+      "codigo": "II-516",
+      "nombre": "Recursos Naturales y Energéticos",
+      "uv": 3,
+      "requisitos": [
+        "II-423",
+        "II-434"
+      ]
+    },
+    {
+      "codigo": "II-518",
+      "nombre": "Administración de la Seguridad",
+      "uv": 3,
+      "requisitos": [
+        "II-434"
+      ]
+    },
+    {
+      "codigo": "II-519",
+      "nombre": "Presupuestos de Empresas",
+      "uv": 3,
+      "requisitos": [
+        "II-412",
+        "II-512"
+      ]
+    }
+  ],
+  "notas": [
+    "Documento VOAE de 2 páginas; la tabla del plan está en la página 2. Enlace 'Descargar Plan de estudios' de la oferta académica oficial de Ingeniería Industrial (unah.edu.hn/oferta-academica/carrera/19).",
+    "Normalización: 'II– 048' (guion largo con espacio en el PDF) se normalizó a 'II-048'. Se conservaron grafías del documento como 'Ingles II/III', 'Diagnostico' e 'Ing. De Producción Industrial II'.",
+    "Sin código impreso (codigo=\"\"): Electiva (Humanidades), Electiva (Ciencias Naturales), Electiva I (Arte, Deporte), Optativa I, Optativa II, Optativa III y Práctica Profesional Supervisada.",
+    "Sin UV ni requisito impresos, registrados con uv=0 y requisitos=[] sin inventar valores: Electiva (Humanidades), Electiva (Ciencias Naturales) y Optativa I. Por tanto total_uv=209 suma solo las UV impresas y excluye esas tres asignaturas; el documento no imprime totales de asignaturas ni de UV para contrastar.",
+    "Práctica Profesional Supervisada: aparece bajo 'SEXTO AÑO' sin código ni UV (uv=0), con requisito textual '100% Asignaturas Aprobadas' (campo requisito_texto, requisitos=[]). Aunque la duración impresa es 'De 4 años y medio a 5 años', el plan lista además ese sexto año para la práctica.",
+    "II-048 Seminario de Investigación: requisito textual 'Las 2 últimas Asignaturas del plan' (campo requisito_texto, requisitos=[]), no códigos.",
+    "Requisitos truncados con coma final en el PDF, donde un segundo requisito parece omitido/cortado; se registró solo el código visible: FS-100 'MM-201,', DQ-101 'MM-202,', FS-200 'FS-100,' e II-221 'FS-100,'.",
+    "IN-102 Ingles II: el requisito impreso es II-111 (no IN-101); se transcribe tal cual.",
+    "Optativas I, II y III: el documento ofrece 12 asignaturas optativas (todas de 3 UV), transcritas en el campo optativas_ofrecidas; no se cuentan en total_asignaturas ni en total_uv porque son opciones para cubrir Optativa I/II/III. Optativa II exige II-412 y Optativa III exige II-414 según la tabla; Optativa I no trae UV ni requisito impresos.",
+    "No hay orientaciones en este plan; solo electivas (Humanidades, Ciencias Naturales, Arte/Deporte) y las optativas listadas.",
+    "total_asignaturas=62 cuenta las asignaturas de los 15 períodos de los cinco años más la Práctica Profesional Supervisada del sexto año, incluyendo electivas y Optativa I/II/III como asignaturas."
+  ]
+}

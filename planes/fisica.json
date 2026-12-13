@@ -1,0 +1,413 @@
+{
+  "carrera": "Licenciatura en Física",
+  "facultad": "Ciencias",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Fisica-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "5 años (según el PDF; la oferta académica dice 4.0 años)",
+  "total_asignaturas": 45,
+  "total_uv": 184,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Ingles I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "QQ-100",
+          "nombre": "Química Fundamental",
+          "uv": 4,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Ingles II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "Variable",
+          "nombre": "Camp. Humanidades",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-314",
+          "nombre": "Programación",
+          "uv": 3,
+          "requisitos": [
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "MM-202",
+          "nombre": "Cálculo II",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "IN-103",
+          "nombre": "Ingles III",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        },
+        {
+          "codigo": "FS-100",
+          "nombre": "Física I",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "FF-201",
+          "nombre": "Lógica",
+          "uv": 3,
+          "requisitos": [
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "MM-411",
+          "nombre": "Ecuaciones Diferenciales",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "MM-408",
+          "nombre": "Calculo III",
+          "uv": 5,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "FS-200",
+          "nombre": "Física II",
+          "uv": 5,
+          "requisitos": [
+            "FS-100",
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "MM-502",
+          "nombre": "Variable Compleja",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "FS-381",
+          "nombre": "Mecánica I",
+          "uv": 4,
+          "requisitos": [
+            "FS-200",
+            "MM-411"
+          ]
+        },
+        {
+          "codigo": "FS-321",
+          "nombre": "Elect. y Magnetismo I",
+          "uv": 5,
+          "requisitos": [
+            "FS-200",
+            "MM-411"
+          ]
+        },
+        {
+          "codigo": "MM-412",
+          "nombre": "Análisis Numérico",
+          "uv": 3,
+          "requisitos": [
+            "MM-411",
+            "MM-314"
+          ]
+        },
+        {
+          "codigo": "MM-401",
+          "nombre": "Estadística",
+          "uv": 3,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "FS-382",
+          "nombre": "Mecánica II",
+          "uv": 4,
+          "requisitos": [
+            "FS-381"
+          ]
+        },
+        {
+          "codigo": "FS-351",
+          "nombre": "Met. Físico-Matemático",
+          "uv": 5,
+          "requisitos": [
+            "MM-411",
+            "FS-200"
+          ]
+        },
+        {
+          "codigo": "FS-371",
+          "nombre": "Física Moderna",
+          "uv": 5,
+          "requisitos": [
+            "FS-381"
+          ]
+        },
+        {
+          "codigo": "FS-415",
+          "nombre": "Elect. y Magnetismo II",
+          "uv": 5,
+          "requisitos": [
+            "FS-321"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Hist. de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "FS-481",
+          "nombre": "Term. y Mec. Est. I",
+          "uv": 4,
+          "requisitos": [
+            "FS-351"
+          ]
+        },
+        {
+          "codigo": "FS-472",
+          "nombre": "Mecánica Cuántica I",
+          "uv": 4,
+          "requisitos": [
+            "FS-351",
+            "FS-371"
+          ]
+        },
+        {
+          "codigo": "FS-492",
+          "nombre": "Lab. Avanzado I",
+          "uv": 4,
+          "requisitos": [
+            "FS-371",
+            "FS-321"
+          ]
+        },
+        {
+          "codigo": "FS-425",
+          "nombre": "Óptica",
+          "uv": 4,
+          "requisitos": [
+            "FS-415"
+          ]
+        },
+        {
+          "codigo": "Variable",
+          "nombre": "Cult. Física y Deportes",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "FS-482",
+          "nombre": "Term. y Mec. Est. II",
+          "uv": 4,
+          "requisitos": [
+            "FS-481",
+            "FS-472"
+          ]
+        },
+        {
+          "codigo": "FS-473",
+          "nombre": "Mecánica Cuántica II",
+          "uv": 4,
+          "requisitos": [
+            "FS-472"
+          ]
+        },
+        {
+          "codigo": "FS-611",
+          "nombre": "Elem de Fis. Nuclear",
+          "uv": 4,
+          "requisitos": [
+            "FS-472"
+          ]
+        },
+        {
+          "codigo": "FS-601",
+          "nombre": "Proc. de Señ. y Com.",
+          "uv": 4,
+          "requisitos": [
+            "FS-425",
+            "FS-351"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa I",
+          "uv": 5,
+          "requisitos": [
+            "FS-481"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "FS-517",
+          "nombre": "Fis. del Est. Sólido",
+          "uv": 4,
+          "requisitos": [
+            "FS-482"
+          ]
+        },
+        {
+          "codigo": "FS-493",
+          "nombre": "Lab. Avanzado II",
+          "uv": 4,
+          "requisitos": [
+            "FS-492"
+          ]
+        },
+        {
+          "codigo": "FS-363",
+          "nombre": "Mec. del Med. Continuo",
+          "uv": 4,
+          "requisitos": [
+            "FS-382"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa II",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "FS-700",
+          "nombre": "Seminario de Investigación",
+          "uv": 10,
+          "requisitos": [
+            "FS-611",
+            "FS-517"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "El último bloque viene rotulado 'NOVENO PERIODO' por segunda vez en el PDF (error de imprenta); corresponde al décimo período y así se registró, con la anomalía anotada aquí. El PDF no imprime totales de asignaturas ni de UV: 45 asignaturas es el conteo de la tabla (incluidas las 2 optativas sin código y los 2 campos 'Variable') y 184 UV es la suma de las UV impresas, sin incluir Optativa II, cuya casilla UV y de requisito vienen en blanco (uv=null). Si Optativa II valiera 5 UV como Optativa I, el total sería 189 UV, pero no se asumió. UV por período: 21, 19, 21, 19, 19, 23, 19, 21, 12 (+Optativa II sin UV), 10. Optativa I (octavo, 5 UV, requisito FS-481) y Optativa II (noveno, sin UV ni requisito impresos) se eligen de las 'Asignatura Optativas por Orientación' (así impreso), 2 por orientación, todas de 5 UV: Geofísica: FS-626 Geofísica I (FS-472), FS-627 Geofísica II (FS-626). Metalurgia: FS-636 Física de Metales I (FS-472), FS-637 Física de Metales II (FS-636). Radiaciones: FS-646 Física de Radiaciones I (FS-472), FS-647 Física de Radiaciones II (FS-646). Física Teórica: FS-635 Teoría Electromagnética I (FS-472), FS-650 Tópicos de Física Teórica (FS-635). Astrofísica: FS-620 Astronomía Clásica y Mecánica Celeste (FS-472), FS-621 Introducción a la Astrofísica (FS-620). Energía: FS-622 Energías Renovables (FS-472), FS-624 Energía Solar (FS-622). Duración: el PDF dice 5 años; la oferta académica dice 4.0 años. Se registró la del PDF y se anota la discrepancia. Requisitos de graduación según pág. 1: aprobar todas las asignaturas, práctica profesional y trabajo comunitario (la práctica no aparece como asignatura en la tabla). Todo requisito codificado existe en el plan. El PDF advierte que es una síntesis informativa y su versión oficial está en la Secretaría General, última revisión marzo 2026."
+}

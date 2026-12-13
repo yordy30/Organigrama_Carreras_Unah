@@ -1,0 +1,258 @@
+{
+  "carrera": "Técnico Universitario en Calidad de Café",
+  "facultad": "Facultad de Ingeniería",
+  "fuente_url": "https://daft.unah.edu.hn/dmsdocument/20196-20-calidad-de-cafe-2025-pdf",
+  "revision": "última revisión agosto, 2025",
+  "duracion": "2 años y 1 periodo académico, equivalente a 7 periodos académicos",
+  "total_asignaturas": 27,
+  "total_uv": 106,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Introducción a la estadística Social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TCC-041",
+          "nombre": "Introducción a la caficultura",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TCC-051",
+          "nombre": "Computación",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "TAC-051",
+          "nombre": "Inglés Técnico",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TCC-072",
+          "nombre": "Manejo Agronómico del Café",
+          "uv": 4,
+          "requisitos": [
+            "TCC-041"
+          ]
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "TCC-092",
+          "nombre": "Métodos de Investigación Aplicada",
+          "uv": 5,
+          "requisitos": [
+            "MM-100"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "QQ-110",
+          "nombre": "Química General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "FS-106",
+          "nombre": "Física Básica",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "TCC-123",
+          "nombre": "Calidad de Café",
+          "uv": 3,
+          "requisitos": [
+            "TCC-072"
+          ]
+        },
+        {
+          "codigo": "TCC-133",
+          "nombre": "Beneficiado Húmedo",
+          "uv": 4,
+          "requisitos": [
+            "TCC-072"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TCC-154",
+          "nombre": "Propiedades Fisicoquímicas del café",
+          "uv": 5,
+          "requisitos": [
+            "QQ-110",
+            "FS-106"
+          ]
+        },
+        {
+          "codigo": "TCC-164",
+          "nombre": "Análisis organoléptico y Sensorial del Café",
+          "uv": 3,
+          "requisitos": [
+            "TCC-123",
+            "TCC-133"
+          ]
+        },
+        {
+          "codigo": "TCC-174",
+          "nombre": "Gestión de la Calidad",
+          "uv": 4,
+          "requisitos": [
+            "TCC-123"
+          ]
+        },
+        {
+          "codigo": "TCC-184",
+          "nombre": "Beneficiado Seco",
+          "uv": 4,
+          "requisitos": [
+            "TCC-133"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TCC-215",
+          "nombre": "Taller de Analítica Aplicada al Café",
+          "uv": 5,
+          "requisitos": [
+            "TCC-154",
+            "TCC-164"
+          ]
+        },
+        {
+          "codigo": "TCC-225",
+          "nombre": "Innovación de Tecnologías en Café",
+          "uv": 3,
+          "requisitos": [
+            "TCC-174"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TCC-236",
+          "nombre": "Normativa y Certificaciones de Café",
+          "uv": 5,
+          "requisitos": [
+            "TCC-225"
+          ]
+        },
+        {
+          "codigo": "TCC-246",
+          "nombre": "Taller de Catación",
+          "uv": 5,
+          "requisitos": [
+            "TCC-215",
+            "TCC-225"
+          ]
+        },
+        {
+          "codigo": "TCC-256",
+          "nombre": "Emprendimientos en Café",
+          "uv": 4,
+          "requisitos": [
+            "TCC-225"
+          ]
+        },
+        {
+          "codigo": "TCC-266",
+          "nombre": "Taller de Barismo",
+          "uv": 3,
+          "requisitos": [
+            "TCC-225"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": null,
+          "nombre": "Práctica Profesional Supervisada de 400 horas",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "DUPLICADO ANOTADO / MISMO PLAN RENOMBRADO: este JSON (slug tecnico-calidad-cafe) contiene el mismo plan que tecnico-control-calidad-cafe.json; no son dos planes distintos. Evidencia: la descarga fresca de https://daft.unah.edu.hn/dmsdocument/20196-20-calidad-de-cafe-2025-pdf es byte-idéntica a fuentes/tecnico-control-calidad-cafe.pdf (576178 bytes, md5 6545cb947932c75871a21f26fa22fdde en ambos; cmp sin diferencias), y esa ya era la fuente_url del JSON anterior. Se creó esta copia solo porque la oferta lista la carrera con el nombre nuevo, con esta anotación para no duplicar sin aviso; el sistema debería quedarse con un solo plan canónico.",
+    "Evidencia oficial del renombre/rediseño: Acta CTC No. 392 (des.unah.edu.hn/dmsdocument/18797-acta-ctc-392-pdf, 29-nov-2024) y Acta CES 396 (des.unah.edu.hn/dmsdocument/18296-acta-ces-396-pdf) tratan la 'aprobación del rediseño del plan de estudios de la carrera de Técnico Universitario en Control de Calidad de Café, con cambio de su denominación a Técnico Universitario de Calidad de Café... en UNAH-Campus Copán y la ampliación de oferta al Campus El Paraíso'. La página DAFT conserva el slug viejo (daft.unah.edu.hn/carreras-tecnicas/tecnico-universitario-en-control-de-calidad-de-cafe) pero titula 'Técnico Universitario en Calidad del Café', centros CUROC y UNAH Tec Danlí, y enlaza el mismo documento '20.-Calidad-de-Cafe-2025.pdf' (27/11/2025).",
+    "El PDF (revisión agosto 2025) dice 'DISPONIBLE EN EL CAMPUS: UNAH Campus Copán; UNAH CAMPUS El Paraíso' — no Ciudad Universitaria; el 'Control de Calidad del Café (CU, No Disponible)' y este 'Calidad de Café (Copán/El Paraíso)' son la misma carrera antes/después del rediseño, no dos planes vigentes distintos. La introducción del PDF aún dice 'La carrera de Control de Calidad del Café tiene como objetivo principal...'.",
+    "Revisión más nueva localizada: agosto 2025, posterior a los candidatos de marzo 2024 (tecdanli.unah.edu.hn/dmsdocument/18966-control-de-calidad-del-cafe-2024-pdf) y marzo 2023 (unah.edu.hn/assets/Admisiones/plan-de-estudios/Control-de-Calidad-del-Cafe-2023.pdf); se usó la de 2025.",
+    "Renombre/rediseño: la revisión 2025 titula la carrera 'Técnico Universitario en Calidad del Café' (antes 'Control de Calidad del Café'), con plan y códigos nuevos (TCC-041 en adelante), grado 'Tecnólogo' y título por obtener 'Técnico Universitario en Calidad de Café' según la página 1; la introducción aún menciona 'la carrera de Control de Calidad del Café'.",
+    "Total: 26 asignaturas con código y UV (106 UV) + Práctica Profesional Supervisada = 27 registros en total_asignaturas; total_uv=106 excluye la PPS porque el PDF no le asigna UV ni código (codigo y uv en null).",
+    "UV por período: I=18, II=18, III=17, IV=20, V=16, VI=17, VII=PPS 400 horas sin UV impreso; suma 106 UV.",
+    "PPS (séptimo período): requisito impreso 'Haber aprobado todos los espacios de aprendizaje del plan de estudios'; no es un código, por lo que requisitos queda [] y el requisito se registra en esta nota. Requisitos de graduación (pág. 1): aprobar todos los espacios del plan, realizar 400 horas de práctica profesional supervisada y otros de las Normas Académicas Universitarias.",
+    "Sin co-requisitos impresos en el plan.",
+    "Verificación: todos los códigos citados como requisito existen en el plan y pertenecen a períodos anteriores; sin requisitos huérfanos ni duplicados de código.",
+    "Disponible en UNAH Campus Copán y UNAH Campus El Paraíso según el PDF (logo UNAH-CUROC en la página del plan).",
+    "El PDF advierte: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General'.",
+    "Capitalización de nombres transcrita como se imprime (p. ej. 'Introducción a la estadística Social', 'Propiedades Fisicoquímicas del café')."
+  ]
+}

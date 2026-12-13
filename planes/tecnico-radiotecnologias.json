@@ -1,0 +1,217 @@
+{
+  "carrera": "Técnico Universitario en Radiotecnologías (Radiología e Imágenes)",
+  "facultad": "Ciencias Médicas",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Radiotecnologia-Radiologia-e-Imagenes-2025.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "2 años y medio, más Práctica Hospitalaria de 1 año (PDF); la oferta indica 2.5 años.",
+  "total_asignaturas": 21,
+  "total_uv": 117,
+  "periodos": [
+    {
+      "nombre": "Primer período Primer año",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español Gral.",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-112",
+          "nombre": "Matemática",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-111",
+          "nombre": "Física General",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AH-221",
+          "nombre": "Anatomía Macroscópica",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "FRC-101",
+          "nombre": "Introducción a la Radiología",
+          "uv": 5,
+          "requisitos": [
+            "FS-104",
+            "MM-112"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "FRC-102",
+          "nombre": "Introducción a la Imagenología",
+          "uv": 4,
+          "requisitos": [
+            "FRC-101"
+          ]
+        },
+        {
+          "codigo": "FTR-101",
+          "nombre": "Téc. Radiográfica I",
+          "uv": 6,
+          "requisitos": [
+            "AH-221",
+            "FRC-101"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FRP-101",
+          "nombre": "Radioprotección",
+          "uv": 3,
+          "requisitos": [
+            "FS-104"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "FTO-101",
+          "nombre": "Tomografía y RMN",
+          "uv": 5,
+          "requisitos": [
+            "FRC-102",
+            "AH-221"
+          ]
+        },
+        {
+          "codigo": "FTC-100",
+          "nombre": "Recons. de Imágenes",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FMO-101",
+          "nombre": "Mamogr US y MN",
+          "uv": 5,
+          "requisitos": [
+            "FRC-102",
+            "AH-221"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "FEM-100",
+          "nombre": "Ética Médica",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "FPE-100",
+          "nombre": "Proc. Enfermer. RD.",
+          "uv": 2,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "FCC-100",
+          "nombre": "Control de Calidad",
+          "uv": 3,
+          "requisitos": [
+            "FRC-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "FTR-102",
+          "nombre": "Tec. Radiografía",
+          "uv": 6,
+          "requisitos": [
+            "FTR-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Práctica Hospitalaria (1 año)",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Práctica Hospitalaria supervisada en diagnóstico convencional y fluoroscopia (7 meses)",
+          "uv": 18,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Práctica hospitalaria en mamografía (2 meses)",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Continuación de la práctica hospitalaria en tomografía, resonancia magnética y/o medicina nuclear (3 meses)",
+          "uv": 7,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Oferta: presencial, solo CU, 'No Disponible'. Archivo 2025 enlazado en la oferta, revisión impresa marzo 2026. Verificación: 21 asignaturas con código que suman 87 UV; el PDF imprime '21 asignaturas y 117 Unidades Valorativas': la diferencia de 30 UV es la Práctica Hospitalaria descrita en texto lateral (18 UV diagnóstico convencional/fluoroscopia 7 meses, requisito haber aprobado FTR-101 y FTR-102; 5 UV mamografía 2 meses, requisito práctica de diagnóstico convencional y fluoroscopia; 7 UV tomografía/resonancia/medicina nuclear 3 meses, requisito FTO-101 y práctica de técnicas radiográficas convencionales y fluoroscopia), registrada como último período con 3 registros sin código y requisitos textuales (requisitos=[]); periodos contiene 24 registros y total_uv=117 incluye la práctica. Anomalías tal cual: QQ-111 rotulada 'Física General' pero los requisitos citan FS-104 (huérfano, no existe en el plan); requisito de FTO-101 impreso 'FRC-102-AH-221' con guion; título a obtener impreso 'Técnico Universitario en tecnología en Imágenes Biomédicas'."
+}

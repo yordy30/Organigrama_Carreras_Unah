@@ -1,0 +1,237 @@
+{
+  "carrera": "Técnico Universitario en Administración de Empresas Cafetaleras",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Adminstracion-de-Empresas-Cafetaleras-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "2 años (oferta académica; 6 períodos)",
+  "total_asignaturas": 25,
+  "total_uv": 96,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AGE-194",
+          "nombre": "Análisis Cuantitativo I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TAC-041",
+          "nombre": "Legislación Empresarial Cafetalera",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TAC-051",
+          "nombre": "Ingles Técnico",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-102",
+          "nombre": "Administración",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "CF-014",
+          "nombre": "Contabilidad I",
+          "uv": 4,
+          "requisitos": [
+            "TAC-041"
+          ]
+        },
+        {
+          "codigo": "CF-030",
+          "nombre": "Métodos Cuantitativos en Finanzas",
+          "uv": 4,
+          "requisitos": [
+            "AGE-194"
+          ]
+        },
+        {
+          "codigo": "TAC-092",
+          "nombre": "Fundamentos de Economía",
+          "uv": 4,
+          "requisitos": [
+            "TAC-041"
+          ]
+        },
+        {
+          "codigo": "TAC-101",
+          "nombre": "Manejo Agronómico del Café",
+          "uv": 4,
+          "requisitos": [
+            "TAC-041",
+            "TAC-051"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AGE-174",
+          "nombre": "Contabilidad Administrativa I",
+          "uv": 4,
+          "requisitos": [
+            "CF-014"
+          ]
+        },
+        {
+          "codigo": "TAC-133",
+          "nombre": "Control Estadístico de la Calidad",
+          "uv": 4,
+          "requisitos": [
+            "CF-030"
+          ]
+        },
+        {
+          "codigo": "AGE-204",
+          "nombre": "Mercadotecnia",
+          "uv": 4,
+          "requisitos": [
+            "AGE-194",
+            "TAC-092"
+          ]
+        },
+        {
+          "codigo": "TAC-100",
+          "nombre": "Catación I",
+          "uv": 4,
+          "requisitos": [
+            "TCC-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-215",
+          "nombre": "Desarrollo del Capital Humano",
+          "uv": 4,
+          "requisitos": [
+            "AGE-102"
+          ]
+        },
+        {
+          "codigo": "TAC-174",
+          "nombre": "Gestión Financiera",
+          "uv": 4,
+          "requisitos": [
+            "AGE-174",
+            "CF-030"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TAC-194",
+          "nombre": "Comercialización del Café",
+          "uv": 4,
+          "requisitos": [
+            "AGE-204",
+            "AGE-102"
+          ]
+        },
+        {
+          "codigo": "TAC-204",
+          "nombre": "Beneficio Húmedo del Café",
+          "uv": 4,
+          "requisitos": [
+            "TCC-100"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "TAC-215",
+          "nombre": "Finanzas Internacionales",
+          "uv": 4,
+          "requisitos": [
+            "TAC-174"
+          ]
+        },
+        {
+          "codigo": "AGE-368",
+          "nombre": "Negociación y Habilidades Directivas",
+          "uv": 4,
+          "requisitos": [
+            "AGE-215",
+            "TAC-194"
+          ]
+        },
+        {
+          "codigo": "TAC-235",
+          "nombre": "Administración de la Producción y Productividad",
+          "uv": 4,
+          "requisitos": [
+            "TAC-133",
+            "TAC-194",
+            "TAC-204"
+          ]
+        },
+        {
+          "codigo": "TAC-245",
+          "nombre": "Beneficiado Seco del Café",
+          "uv": 4,
+          "requisitos": [
+            "TAC-204"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TAC-256",
+          "nombre": "Formulación y Evaluación de Proyectos",
+          "uv": 4,
+          "requisitos": [
+            "TAC-215",
+            "AGE-368",
+            "TAC-235",
+            "TAC-245",
+            "TAC-194"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "En la oferta académica aparece duplicada (presencial y virtual); es la misma carrera con un solo plan. La URL oficial contiene la grafía 'Adminstracion' [sic]. Sin totales impresos; conteo de tabla 25 asignaturas. TAC-051 Ingles Técnico no imprime UV (verificado visualmente, uv=null). Requisitos huérfanos literales: TCC-101 (de TAC-100 Catación I; existe TAC-101) y TCC-100 (de TAC-204; existe TAC-100). Sexto período con una sola asignatura (TAC-256, 5 requisitos). Práctica profesional supervisada de 400 horas solo requisito de graduación."
+}

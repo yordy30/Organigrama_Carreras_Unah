@@ -1,0 +1,434 @@
+{
+  "carrera": "Licenciatura en Lenguas Extranjeras con Orientación en Inglés y Francés",
+  "facultad": "Humanidades y Artes",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Lenguas-Extranjeras-Ingles-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "5 años y medio, más 800 horas de Práctica Profesional Supervisada (11 períodos).",
+  "total_asignaturas": 46,
+  "total_uv": 211,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "LB-100",
+          "nombre": "Lengua Básica Inglesa",
+          "uv": 8,
+          "requisitos": []
+        },
+        {
+          "codigo": "TLB-100",
+          "nombre": "Taller de Lengua Básica Inglesa",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "IG-101",
+          "nombre": "Inglés I",
+          "uv": 8,
+          "requisitos": [
+            "LB-100",
+            "TLB-100"
+          ]
+        },
+        {
+          "codigo": "TL-101",
+          "nombre": "Taller de Lengua Inglesa I",
+          "uv": 4,
+          "requisitos": [
+            "LB-100",
+            "TLB-100"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "RR-150-159/RR-171-190",
+          "nombre": "Educación Artística o Cultura Física y Deportes",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Electiva de Ciencias Naturales / Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "IG-102",
+          "nombre": "Inglés II",
+          "uv": 8,
+          "requisitos": [
+            "IG-101",
+            "TL-101"
+          ]
+        },
+        {
+          "codigo": "TL-102",
+          "nombre": "Taller de Lengua Inglesa II",
+          "uv": 4,
+          "requisitos": [
+            "IG-101",
+            "TL-101"
+          ]
+        },
+        {
+          "codigo": "PA-101",
+          "nombre": "Pedagogía General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "PS-101",
+          "nombre": "Psicología General",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "IG-103",
+          "nombre": "Inglés III",
+          "uv": 8,
+          "requisitos": [
+            "IG-102",
+            "TL-102"
+          ]
+        },
+        {
+          "codigo": "TL-103",
+          "nombre": "Taller de Lengua Inglesa III",
+          "uv": 4,
+          "requisitos": [
+            "IG-102",
+            "TL-102"
+          ]
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Introducción a la Estadística Social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "LN-100",
+          "nombre": "Lingüística Románica-Germánica",
+          "uv": 4,
+          "requisitos": [
+            "IG-102",
+            "TL-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "IG-104",
+          "nombre": "Inglés IV",
+          "uv": 8,
+          "requisitos": [
+            "IG-103",
+            "TL-103"
+          ]
+        },
+        {
+          "codigo": "TL-104",
+          "nombre": "Taller de Lengua Inglesa IV",
+          "uv": 4,
+          "requisitos": [
+            "IG-103",
+            "TL-103"
+          ]
+        },
+        {
+          "codigo": "CC-101",
+          "nombre": "Cultura y Civilización Inglesa",
+          "uv": 3,
+          "requisitos": [
+            "IG-103",
+            "TL-103"
+          ]
+        },
+        {
+          "codigo": "LN-101",
+          "nombre": "Introducción a la Lingüística Inglesa",
+          "uv": 4,
+          "requisitos": [
+            "IG-103",
+            "TL-103"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "IG-105",
+          "nombre": "Inglés V",
+          "uv": 8,
+          "requisitos": [
+            "IG-104",
+            "TL-104"
+          ]
+        },
+        {
+          "codigo": "TL-105",
+          "nombre": "Taller de Lengua Inglesa V",
+          "uv": 4,
+          "requisitos": [
+            "IG-104",
+            "TL-104"
+          ]
+        },
+        {
+          "codigo": "GC-101",
+          "nombre": "Gramática Contrastiva Inglesa",
+          "uv": 4,
+          "requisitos": [
+            "LN-101"
+          ]
+        },
+        {
+          "codigo": "LU-101",
+          "nombre": "Introducción a la Literatura Inglesa",
+          "uv": 3,
+          "requisitos": [
+            "IG-104",
+            "TL-104"
+          ]
+        },
+        {
+          "codigo": "FL-303",
+          "nombre": "Fonética y Fonología Inglesa",
+          "uv": 3,
+          "requisitos": [
+            "IG-104",
+            "TL-104",
+            "LN-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "TC-100",
+          "nombre": "Seminario de Lectura Inglesa",
+          "uv": 4,
+          "requisitos": [
+            "IG-104",
+            "TL-104"
+          ]
+        },
+        {
+          "codigo": "LU-102",
+          "nombre": "Literatura Inglesa II",
+          "uv": 3,
+          "requisitos": [
+            "LU-101"
+          ]
+        },
+        {
+          "codigo": "ML-800",
+          "nombre": "Psicopedagogía Aplicada Inglesa",
+          "uv": 4,
+          "requisitos": [
+            "PA-101",
+            "PS-101",
+            "IG-105",
+            "TL-105"
+          ]
+        },
+        {
+          "codigo": "MS-101",
+          "nombre": "Morfosintaxis Inglesa",
+          "uv": 3,
+          "requisitos": [
+            "GC-101"
+          ]
+        },
+        {
+          "codigo": "LB-200",
+          "nombre": "Lengua Básica Francesa (Lengua Optativa)",
+          "uv": 8,
+          "requisitos": []
+        },
+        {
+          "codigo": "TLB-200",
+          "nombre": "Taller de Lengua Básica Inglesa (OPTATIVA)",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "CO-100",
+          "nombre": "Composición Inglesa",
+          "uv": 4,
+          "requisitos": [
+            "IG-105",
+            "TL-105"
+          ]
+        },
+        {
+          "codigo": "LU-103",
+          "nombre": "Literatura Inglesa III",
+          "uv": 3,
+          "requisitos": [
+            "LU-102"
+          ]
+        },
+        {
+          "codigo": "ML-804",
+          "nombre": "Metodología Inglesa",
+          "uv": 4,
+          "requisitos": [
+            "ML-800"
+          ]
+        },
+        {
+          "codigo": "LN-102",
+          "nombre": "Introducción a la Traducción Inglesa",
+          "uv": 3,
+          "requisitos": [
+            "MS-101"
+          ]
+        },
+        {
+          "codigo": "FN-201",
+          "nombre": "Francés I (Optativa)",
+          "uv": 8,
+          "requisitos": [
+            "LB-200",
+            "TLB-200"
+          ]
+        },
+        {
+          "codigo": "TL-201",
+          "nombre": "Taller de Lengua Francesa I",
+          "uv": 4,
+          "requisitos": [
+            "LB-200",
+            "TLB-200"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "TP-351",
+          "nombre": "Taller de Didáctica Inglesa I",
+          "uv": 5,
+          "requisitos": [
+            "ML-804"
+          ]
+        },
+        {
+          "codigo": "SO-101",
+          "nombre": "Seminario de Orientación Inglesa I",
+          "uv": 4,
+          "requisitos": [
+            "ML-804",
+            "LN-102"
+          ]
+        },
+        {
+          "codigo": "LC-404",
+          "nombre": "Literatura Comparada Inglesa",
+          "uv": 3,
+          "requisitos": [
+            "LU-103"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "TP-352",
+          "nombre": "Taller de Didáctica inglesa II",
+          "uv": 5,
+          "requisitos": [
+            "TP-351"
+          ]
+        },
+        {
+          "codigo": "SO-102",
+          "nombre": "Seminario de Orientación Inglesa II",
+          "uv": 4,
+          "requisitos": [
+            "SO-101"
+          ]
+        },
+        {
+          "codigo": "SI-073",
+          "nombre": "Seminario de Tesis",
+          "uv": 4,
+          "requisitos": [
+            "MM-100",
+            "TP-351"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "TE-306",
+          "nombre": "Práctica Docente Inglesa",
+          "uv": 5,
+          "requisitos": [
+            "TP-352"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "La oferta lista la carrera «con Orientación en Inglés y Francés», pero el PDF VOAE enlazado en su ficha es solo el de la Orientación en la Enseñanza del Inglés; no se localizó un PDF VOAE 2026 equivalente para Francés en dominios unah.edu.hn, así que periodos trae el recorrido de Inglés completo. Lengua optativa: en periodos va la vía Francés (LB-200/TLB-200 en 7.º, FN-201/TL-201 en 8.º); la alternativa impresa es Italiano o Japonés en 3 niveles: 7.º IO-101 ó JJ101 Italiano ó Japonés 8 UV Ninguno, 8.º IO-102 ó JJ102 Italiano II ó Japonés II 8 UV req. IO-101 ó JJ101, 9.º IO-103 ó JJ103 Italiano III ó Japonés III 8 UV req. IO-102 ó JJ102 (nota del PDF: un nivel por período). Con la vía Francés la suma es 211 UV, el total impreso; con Italiano/Japonés sería 203 UV. El bloque de TE-306 no trae encabezado de período impreso (solo Código/Asignatura/UV/Requisito); se rotula «Décimo primer período» por secuencia, sin que el PDF lo imprima. Anomalías tal cual: TLB-200 se llama «Taller de Lengua Básica Inglesa (OPTATIVA)» aunque acompaña a Lengua Básica Francesa; códigos IO-101/JJ101 sin guion en JJ; RR-150-159/RR-171-190 es un rango de códigos optativos. Práctica de 800 h como requisito de graduación además de TE-306."
+}

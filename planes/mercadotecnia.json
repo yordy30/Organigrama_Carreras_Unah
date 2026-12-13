@@ -1,0 +1,458 @@
+{
+  "carrera": "Licenciatura en Mercadotecnia",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Mercadotecnia-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "de 4 a 5 años",
+  "total_asignaturas": 50,
+  "total_uv": 199,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "DET-175",
+          "nombre": "Métodos Cuantitativos I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "***",
+          "nombre": "Campo de las Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Ingles I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "***",
+          "nombre": "Campo de las Humanidades",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DET-280",
+          "nombre": "Métodos Cuantitativos II",
+          "uv": 5,
+          "requisitos": [
+            "DET-175",
+            "MM-114"
+          ]
+        },
+        {
+          "codigo": "CE-020",
+          "nombre": "Principios de Economía",
+          "uv": 4,
+          "requisitos": [
+            "DET-175",
+            "MM-114"
+          ]
+        },
+        {
+          "codigo": "AGE-102",
+          "nombre": "Administración I",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "CPE-0304",
+          "nombre": "Contabilidad Financiera I",
+          "uv": 4,
+          "requisitos": [
+            "DET-175",
+            "MM-114"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "DMC-010",
+          "nombre": "Mercadotecnia I",
+          "uv": 4,
+          "requisitos": [
+            "AGE-102"
+          ]
+        },
+        {
+          "codigo": "AGE-113",
+          "nombre": "Desarrollo Gerencial",
+          "uv": 4,
+          "requisitos": [
+            "AGE-102"
+          ]
+        },
+        {
+          "codigo": "CPE-0505",
+          "nombre": "Contabilidad Financiera II",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0304"
+          ]
+        },
+        {
+          "codigo": "CE-040",
+          "nombre": "Microeconomía",
+          "uv": 4,
+          "requisitos": [
+            "CE-020",
+            "DET-280",
+            "MM-214"
+          ]
+        },
+        {
+          "codigo": "AGE-245",
+          "nombre": "Empresa y Derecho",
+          "uv": 4,
+          "requisitos": [
+            "AGE-102"
+          ]
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Ingles II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-194",
+          "nombre": "Análisis Cuantitativo I",
+          "uv": 4,
+          "requisitos": [
+            "DET-280",
+            "MM-214"
+          ]
+        },
+        {
+          "codigo": "DAE-510",
+          "nombre": "Fundamento de Calidad Total",
+          "uv": 4,
+          "requisitos": [
+            "AGE-113",
+            "AGE-245"
+          ]
+        },
+        {
+          "codigo": "DMC-015",
+          "nombre": "Mercadotecnia II",
+          "uv": 4,
+          "requisitos": [
+            "DMC-010"
+          ]
+        },
+        {
+          "codigo": "DMC-035",
+          "nombre": "Comportamiento Humano en las Organizaciones",
+          "uv": 4,
+          "requisitos": [
+            "AGE-113"
+          ]
+        },
+        {
+          "codigo": "CE-075",
+          "nombre": "Macroeconomía",
+          "uv": 4,
+          "requisitos": [
+            "CE-040"
+          ]
+        },
+        {
+          "codigo": "DAE-205",
+          "nombre": "Computación I",
+          "uv": 4,
+          "requisitos": [
+            "DET-175",
+            "MM-114"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "DMC-025",
+          "nombre": "Estadística I",
+          "uv": 4,
+          "requisitos": [
+            "AGE-194"
+          ]
+        },
+        {
+          "codigo": "DMC-125",
+          "nombre": "Comunicación Empresarial",
+          "uv": 4,
+          "requisitos": [
+            "EG-011"
+          ]
+        },
+        {
+          "codigo": "DMC-020",
+          "nombre": "Mercadotecnia III",
+          "uv": 4,
+          "requisitos": [
+            "DMC-015"
+          ]
+        },
+        {
+          "codigo": "DMC-030",
+          "nombre": "Métodos y Técnicas de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "AGE-194"
+          ]
+        },
+        {
+          "codigo": "AGE-286",
+          "nombre": "Creatividad e Innovación Empresarial",
+          "uv": 4,
+          "requisitos": [
+            "T:IV periodo"
+          ]
+        },
+        {
+          "codigo": "AGE-164",
+          "nombre": "Comportamiento Individual y Organizacional",
+          "uv": 4,
+          "requisitos": [
+            "AGE-113"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-215",
+          "nombre": "Desarrollo de Capital Humana",
+          "uv": 4,
+          "requisitos": [
+            "AGE-245",
+            "AGE-164"
+          ]
+        },
+        {
+          "codigo": "DMC-040",
+          "nombre": "Investigar de Mercados I",
+          "uv": 4,
+          "requisitos": [
+            "DMC-020",
+            "DMC-025",
+            "DMC-030"
+          ]
+        },
+        {
+          "codigo": "DMC-045",
+          "nombre": "Publicidad y Promoción de Ventas",
+          "uv": 4,
+          "requisitos": [
+            "DMC-020",
+            "DMC-030"
+          ]
+        },
+        {
+          "codigo": "DAE-935",
+          "nombre": "Comercio Electrónico",
+          "uv": 4,
+          "requisitos": [
+            "DMC-020",
+            "DAE 205"
+          ]
+        },
+        {
+          "codigo": "DAE-305",
+          "nombre": "Computación II",
+          "uv": 4,
+          "requisitos": [
+            "DAE-205"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "RR-171-191",
+          "nombre": "Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "DMC-055",
+          "nombre": "Ética e Imagen Empresarial",
+          "uv": 4,
+          "requisitos": [
+            "DMC-035"
+          ]
+        },
+        {
+          "codigo": "DMC-060",
+          "nombre": "Mercados Financieros",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0505"
+          ]
+        },
+        {
+          "codigo": "DMC-050",
+          "nombre": "Comportamiento del Consumidor",
+          "uv": 4,
+          "requisitos": [
+            "DMC-020"
+          ]
+        },
+        {
+          "codigo": "DMC-070",
+          "nombre": "Administración de Ventas",
+          "uv": 4,
+          "requisitos": [
+            "DMC-020"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "DMC-075",
+          "nombre": "Desarrollo de Productos",
+          "uv": 4,
+          "requisitos": [
+            "DMC-020"
+          ]
+        },
+        {
+          "codigo": "DMC-080",
+          "nombre": "Distribución Fisica",
+          "uv": 4,
+          "requisitos": [
+            "DMC-020",
+            "DAE-935"
+          ]
+        },
+        {
+          "codigo": "DMC-065",
+          "nombre": "Investigación de Mercados II",
+          "uv": 4,
+          "requisitos": [
+            "DMC-040"
+          ]
+        },
+        {
+          "codigo": "AGE-276",
+          "nombre": "Administración Financiera I",
+          "uv": 4,
+          "requisitos": [
+            "DMC-060"
+          ]
+        },
+        {
+          "codigo": "DMC-085",
+          "nombre": "Mercadotecnia Internacional",
+          "uv": 4,
+          "requisitos": [
+            "DMC-020"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-419",
+          "nombre": "Gerencia Estratégica",
+          "uv": 4,
+          "requisitos": [
+            "AGE-276"
+          ]
+        },
+        {
+          "codigo": "DMC-090",
+          "nombre": "Formulación y Evaluación de Proyectos",
+          "uv": 4,
+          "requisitos": [
+            "AGE-276"
+          ]
+        },
+        {
+          "codigo": "DAE-820",
+          "nombre": "Admón. de la Productividad",
+          "uv": 4,
+          "requisitos": [
+            "AGE-276"
+          ]
+        },
+        {
+          "codigo": "DMC-095",
+          "nombre": "Electiva de Formación Especifica",
+          "uv": 4,
+          "requisitos": [
+            "DMC-085"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "DMC-005",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "T:* (reglas por índice académico; ver notas)"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Sin totales impresos en la tabla; la nota de práctica indica 50 asignaturas en total y el conteo da 50. Campos Ciencias Naturales/Humanidades con código impreso '***'. Opciones Ciencias Naturales: BL-130 Educación Ambiental (sic, BL), AN-111, FS-001, AQA-111, CET-111, CET-112, CTE-113, AN-112, AN-113, AQA-112, FS-102; Humanidades: AN-101, CP-101, CP-015, SC-099, EO-021, EO-022, EO-025, EO-023, EO-026, EO-027. DMC-095 electivas: Desarrollo de campañas publicitarias, Mercadotecnia Turísticas, Mercadotecnia Social y de Servicios, Bloques Económicos y Tratados de Libre Comercio. Requisitos alternativos impresos con 'ó' (DET-175 ó MM-114; nota: 'MM-114 Cuenta de los años 80 Y 90') registrados como ambos códigos. Requisito huérfano MM-214 (de CE-040 y AGE-194). AGE-286 requisito textual 'IV periodo'. DMC-005 requisito '*' con reglas por índice académico (40-60%: faltando 3 asignaturas incl. seminario; 61-70%: 4; 71%+: 5; solo último período). Práctica profesional: cursando últimas 2 asignaturas incl. seminario o preferencia todas completadas; sin período propio. Un 'CPE-0304' fantasma impreso sobre la línea del encabezado del segundo período (verificado visualmente) duplica la fila real de Contabilidad Financiera I y no se contó como asignatura. Grafía literal 'Investigar de Mercados I' (DMC-040) y 'DAE 205' sin guion en requisito de DAE-935."
+}

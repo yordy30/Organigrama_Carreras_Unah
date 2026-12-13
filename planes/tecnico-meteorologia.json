@@ -1,0 +1,246 @@
+{
+  "carrera": "Técnico Universitario en Meteorología",
+  "facultad": "Ciencias",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Meteorologia-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "Dos (2) años un trimestre (7 períodos)",
+  "total_asignaturas": 25,
+  "total_uv": 106,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemáticas I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TUMT-031",
+          "nombre": "Introducción a la Meteorología",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "QQ-100",
+          "nombre": "Química Fundamental",
+          "uv": 4,
+          "requisitos": [
+            "MM-111",
+            "MM-110"
+          ]
+        },
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-111",
+            "MM-110"
+          ]
+        },
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-111",
+            "MM-110"
+          ]
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TUMT-102",
+          "nombre": "Seminario de Informática",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "MM-202",
+          "nombre": "Cálculo II",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "FS-100",
+          "nombre": "Física General I",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "TUMT-143",
+          "nombre": "Meteorología Física",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "FS-200",
+          "nombre": "Física General II",
+          "uv": 5,
+          "requisitos": [
+            "FS-100",
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "TUMT-174",
+          "nombre": "Meteorología Tropical y Sinóptica I",
+          "uv": 5,
+          "requisitos": [
+            "TUMT-143"
+          ]
+        },
+        {
+          "codigo": "TUMT-184",
+          "nombre": "Dinámica de la Atmósfera",
+          "uv": 5,
+          "requisitos": [
+            "TUMT-143"
+          ]
+        },
+        {
+          "codigo": "MM-401",
+          "nombre": "Estadística I",
+          "uv": 3,
+          "requisitos": [
+            "MM-201"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "TUMT-205",
+          "nombre": "Meteorología Tropical/Sinóptica II",
+          "uv": 5,
+          "requisitos": [
+            "TUMT-174"
+          ]
+        },
+        {
+          "codigo": "TUMT-225",
+          "nombre": "Climatología",
+          "uv": 5,
+          "requisitos": [
+            "MM-401",
+            "TUMT-174"
+          ]
+        },
+        {
+          "codigo": "TUMT-215",
+          "nombre": "Instrumentos Meteorológicos y Métodos de Observación",
+          "uv": 4,
+          "requisitos": [
+            "TUMT-143"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TUMT-246",
+          "nombre": "Meteorología Aeronáutica",
+          "uv": 4,
+          "requisitos": [
+            "TUMT-205"
+          ]
+        },
+        {
+          "codigo": "TUMT-236",
+          "nombre": "Hidrometeorología",
+          "uv": 4,
+          "requisitos": [
+            "TUMT-225"
+          ]
+        },
+        {
+          "codigo": "TUMT-256",
+          "nombre": "Agrometeorología",
+          "uv": 4,
+          "requisitos": [
+            "TUMT-225"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional 150 horas",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional 250 horas",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Totales impresos: 25 asignaturas / 106 UV, que cuadran con las 25 asignaturas codificadas (UV por período: 20, 19, 19, 18, 18, 12). La Práctica Profesional viene en dos tramos sin código ni UV (150 horas en sexto período y 250 horas en séptimo, 400 horas en total) y va como registro extra en cada período, fuera del total de asignaturas impreso. La oferta académica marca la carrera como 'No Disponible' pero enlaza este PDF. Todo requisito codificado existe en el plan. El PDF advierte que es una síntesis informativa y su versión oficial está en la Secretaría General, última revisión marzo 2026."
+}

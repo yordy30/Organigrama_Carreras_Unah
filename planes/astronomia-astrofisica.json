@@ -1,0 +1,455 @@
+{
+  "carrera": "Licenciatura en Astronomía y Astrofísica",
+  "facultad": "Ciencias Espaciales",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Astronomia-y-Astrofisica-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "5 años",
+  "total_asignaturas": 48,
+  "total_uv": 180,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AAF-111",
+          "nombre": "Introducción a la Astronomía",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemáticas I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-100",
+          "nombre": "Química Fundamental",
+          "uv": 4,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-202",
+          "nombre": "Cálculo II",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "IN-103",
+          "nombre": "Inglés III",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        },
+        {
+          "codigo": "FS-100",
+          "nombre": "Física General I",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "AFF-211",
+          "nombre": "Geología",
+          "uv": 4,
+          "requisitos": [
+            "QQ-100"
+          ]
+        },
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Cultura Física y deportes o Artes",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "FS-200",
+          "nombre": "Física General II",
+          "uv": 5,
+          "requisitos": [
+            "FS-100",
+            "MM-202"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "AAF-231",
+          "nombre": "Fundamentos de Astronomía y Astrofísica",
+          "uv": 4,
+          "requisitos": [
+            "AAF-111",
+            "IN-103"
+          ]
+        },
+        {
+          "codigo": "MM-401",
+          "nombre": "Estadística",
+          "uv": 3,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "MM-411",
+          "nombre": "Ecuaciones diferenciales",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "AAF-311",
+          "nombre": "Instrumentación Astrofísica",
+          "uv": 3,
+          "requisitos": [
+            "AAF-231"
+          ]
+        },
+        {
+          "codigo": "EO-025",
+          "nombre": "Redacción General",
+          "uv": 4,
+          "requisitos": [
+            "EG-011"
+          ]
+        },
+        {
+          "codigo": "FS-321",
+          "nombre": "Electricidad y Magnetismo II",
+          "uv": 5,
+          "requisitos": [
+            "FS-200",
+            "MM-411"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "AFF-321",
+          "nombre": "Historia de la Astronomía",
+          "uv": 3,
+          "requisitos": [
+            "HH-101",
+            "SC-101",
+            "EG-025",
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "FS-415",
+          "nombre": "Electricidad y Magnetismo",
+          "uv": 5,
+          "requisitos": [
+            "FS321"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "AAF-331",
+          "nombre": "Física Atómica y Molecular",
+          "uv": 3,
+          "requisitos": [
+            "FS-415"
+          ]
+        },
+        {
+          "codigo": "FS-371",
+          "nombre": "Física Moderna",
+          "uv": 4,
+          "requisitos": [
+            "FS-415"
+          ]
+        },
+        {
+          "codigo": "FS-381",
+          "nombre": "Mecánica I",
+          "uv": 4,
+          "requisitos": [
+            "FS-200",
+            "MM-411"
+          ]
+        },
+        {
+          "codigo": "FS-481",
+          "nombre": "Termodinámica y Mecánica Estadística",
+          "uv": 4,
+          "requisitos": [
+            "MM-401",
+            "MM-411",
+            "FS-321"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "AAF-411",
+          "nombre": "Física de Fluidos",
+          "uv": 4,
+          "requisitos": [
+            "FS-200",
+            "MM-411"
+          ]
+        },
+        {
+          "codigo": "AAF-412",
+          "nombre": "Análisis Espectral de Datos",
+          "uv": 3,
+          "requisitos": [
+            "AAF-311"
+          ]
+        },
+        {
+          "codigo": "FS-425",
+          "nombre": "Óptica",
+          "uv": 4,
+          "requisitos": [
+            "FS-415"
+          ]
+        },
+        {
+          "codigo": "MM-502",
+          "nombre": "Variable Compleja",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "AAF-421",
+          "nombre": "Astronomía Clásica",
+          "uv": 4,
+          "requisitos": [
+            "AAF-231"
+          ]
+        },
+        {
+          "codigo": "FS-472",
+          "nombre": "Mecánica Cuántica",
+          "uv": 4,
+          "requisitos": [
+            "FS-371",
+            "FS-421"
+          ]
+        },
+        {
+          "codigo": "MM-314",
+          "nombre": "Programación",
+          "uv": 3,
+          "requisitos": [
+            "MM-211"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "AAF-431",
+          "nombre": "Materia interestelar",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AAF-432",
+          "nombre": "Astronomía y Astrofísica del Sistema Solar",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AAF-433",
+          "nombre": "Física Nuclear y de Partículas",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AAF-434",
+          "nombre": "Procesos radiativos y Fenómenos de Transporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo tercer período",
+      "asignaturas": [
+        {
+          "codigo": "AAF-511",
+          "nombre": "Vía Láctea",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AAF-512",
+          "nombre": "Interiores y Evolución Estelar",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AAF-513",
+          "nombre": "Atmósferas Estelares",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AAF-514",
+          "nombre": "Espectroscopia",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "AAF-521",
+          "nombre": "Técnicas Fotométricas (electiva)",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AAF-522",
+          "nombre": "Técnicas Espectrométricas (electiva)",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AAF-523",
+          "nombre": "Astrofísica extragaláctica (electiva)",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AAF-524",
+          "nombre": "Cosmología (electiva)",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo quinto período",
+      "asignaturas": [
+        {
+          "codigo": "AAF-551",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "PDF VOAE de 2 páginas; tabla en pág. 2, disponible en UNAH Ciudad Universitaria según oferta académica y pág. 1. Totales impresos pág. 1: 48 asignaturas, 180 UV. La tabla lista 50 registros que suman 186 UV porque el décimo cuarto período ofrece 4 electivas (AAF-521 a AAF-524, 3 UV c/u) de las que se eligen 2 ('elegir 2 de las 4'); recorrido real 48 asignaturas / 180 UV, coincide con lo impreso. Sumas por período (registros): 17, 9, 17, 16, 8, 14, 16, 8, 15, 14, 11, 13, 12, 12, 4. La optativa del quinto período trae código impreso 'Variable' (registrada con codigo vacío). Requisitos textuales sin código (requisitos=[] en lo textual): IN-102 'Inglés I'; AAF-231 'Deporte o Arte' además de AAF-111 e IN-103; todo el décimo segundo período 'Todas las asignaturas de los períodos anteriores'; todo el décimo tercer período 'Todas las asignaturas de período XII'; electivas del décimo cuarto 'Todas las asignaturas de período XIII (elegir 2 de las 4)'; AAF-551 'Todas las asignaturas de período XIV'. Anomalías tal cual impresas: códigos AFF-211 y AFF-321 (con FF, no AAF); requisito huérfano EG-025 en AFF-321 (en la tabla la Redacción General es EO-025) y FS-421 en FS-472 (no existe en el plan); requisito 'FS321' sin guion en FS-415. En el séptimo período la columna UV está desplazada hacia arriba respecto a las filas; por orden de la columna se asignó AAF-311=3, EO-025=4, FS-321=5, FF-101=4 (suma 16). Práctica Profesional Supervisada de 800 horas: requisito de graduación pág. 1, no viene como asignatura en la tabla. La oferta académica la lista en CU, duración 5.0 años."
+}

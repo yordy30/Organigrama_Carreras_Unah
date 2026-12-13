@@ -1,0 +1,200 @@
+{
+  "carrera": "Técnico Universitario en Educación Básica para la Enseñanza del Español",
+  "facultad": "Humanidades y Artes",
+  "fuente_url": "https://www.unah.edu.hn/assets/UNAH/plan-de-estudios/Plan-de-Estudios-Ensenanza-del-Espanol.pdf",
+  "revision": "sin revisión impresa",
+  "duracion": "2 años y medio (5 períodos en la tabla; el texto dice estructurado en cuatro períodos de cuatro meses).",
+  "total_asignaturas": 22,
+  "total_uv": 95,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "LT-106",
+          "nombre": "Introducción a la Literatura",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "PA-101",
+          "nombre": "Pedagogía General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "LG-106",
+          "nombre": "Introducción a la Lingüística",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "PA-104",
+          "nombre": "Filosofía del a Educación",
+          "uv": 3,
+          "requisitos": [
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "PA-102",
+          "nombre": "Didáctica General",
+          "uv": 4,
+          "requisitos": [
+            "PA-101"
+          ]
+        },
+        {
+          "codigo": "LG-115",
+          "nombre": "Fonética y Fonología",
+          "uv": 4,
+          "requisitos": [
+            "LG-106"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "LT-165",
+          "nombre": "Análisis de Textos Literarios",
+          "uv": 4,
+          "requisitos": [
+            "LT-106"
+          ]
+        },
+        {
+          "codigo": "PA-113",
+          "nombre": "Evaluación Educativa",
+          "uv": 4,
+          "requisitos": [
+            "PA-102"
+          ]
+        },
+        {
+          "codigo": "PA-120",
+          "nombre": "Tecnología Educativa I",
+          "uv": 4,
+          "requisitos": [
+            "PA-102"
+          ]
+        },
+        {
+          "codigo": "LG-125",
+          "nombre": "Morfosintaxis I",
+          "uv": 4,
+          "requisitos": [
+            "LG-115"
+          ]
+        },
+        {
+          "codigo": "LG-135",
+          "nombre": "Semántica",
+          "uv": 4,
+          "requisitos": [
+            "LG-106"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "LG-107",
+          "nombre": "Redacción de Trabajos Académicos",
+          "uv": 4,
+          "requisitos": [
+            "LT-165"
+          ]
+        },
+        {
+          "codigo": "PA-215",
+          "nombre": "Diseño y Administración de Currículo",
+          "uv": 5,
+          "requisitos": [
+            "PA-113"
+          ]
+        },
+        {
+          "codigo": "PA-600",
+          "nombre": "Didáctica Especial",
+          "uv": 4,
+          "requisitos": [
+            "PA-120"
+          ]
+        },
+        {
+          "codigo": "LT-205",
+          "nombre": "Literatura Universal I",
+          "uv": 4,
+          "requisitos": [
+            "LT-106",
+            "LT-165"
+          ]
+        },
+        {
+          "codigo": "PA-509",
+          "nombre": "Didáctica Especial para la Lecto-Escritura I",
+          "uv": 4,
+          "requisitos": [
+            "PA-120"
+          ]
+        },
+        {
+          "codigo": "PA-601",
+          "nombre": "Práctica Profesional",
+          "uv": 4,
+          "requisitos": [
+            "Haber cursado todas las asignaturas"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "DM-300",
+          "nombre": "Practica Profesional",
+          "uv": 10,
+          "requisitos": [
+            "Cuatro Períodos"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "En la oferta académica figura como «No Disponible» (CU). El PDF no trae fecha de revisión impresa; es el enlazado en «Descargar Plan de estudios» de la ficha de la carrera. Imprime «Total Asignaturas: 20 / Total Unidades Valorativas: 81», pero la tabla lista 22 filas que suman 95 UV: la diferencia exacta son las dos prácticas (PA-601, 4 UV, en cuarto período, y DM-300, 10 UV, en quinto), excluidas de los totales impresos. total_asignaturas/total_uv de este JSON cuentan todas las filas de la tabla (22/95). Requisitos textuales tal cual: PA-601 «Haber cursado todas las asignaturas», DM-300 «Cuatro Períodos». «Filosofía del a Educación» y «Practica» tal cual en el PDF. DM-300 no aparece en ningún otro plan de la facultad (posible código heredado)."
+}

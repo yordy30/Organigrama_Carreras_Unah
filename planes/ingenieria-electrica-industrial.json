@@ -1,0 +1,522 @@
+{
+  "carrera": "Ingeniería Eléctrica Industrial",
+  "facultad": "Ingeniería",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Ingenieria-Electrica-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "5 años o menos dependiendo de los avances en los períodos intensivos",
+  "total_asignaturas": 56,
+  "total_uv": 175,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "MM-201",
+          "nombre": "Calculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Ingles I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "MM-202",
+          "nombre": "Cálculo II",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "QQ-100",
+          "nombre": "Química Fundamental (L)",
+          "uv": 4,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "DQ-101",
+          "nombre": "Dibujo I",
+          "uv": 2,
+          "requisitos": [
+            "MM-110"
+          ]
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "FS-100",
+          "nombre": "Física General I (L)",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "MM-314",
+          "nombre": "Programación",
+          "uv": 3,
+          "requisitos": [
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "IE-210",
+          "nombre": "Introducción a la Ingeniería Eléctrica",
+          "uv": 2,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "IN-103",
+          "nombre": "Inglés III",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "---",
+          "nombre": "Optativa: Campo humanidades",
+          "uv": 3,
+          "requisitos": [
+            "EG-011"
+          ]
+        },
+        {
+          "codigo": "MM-411",
+          "nombre": "Ecuaciones diferenciales",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FS-200",
+          "nombre": "Física general II (L)",
+          "uv": 5,
+          "requisitos": [
+            "FS-100"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "IE-221",
+          "nombre": "Circuitos eléctricos I (L)",
+          "uv": 5,
+          "requisitos": [
+            "FS-100",
+            "IE-210",
+            "MM-411"
+          ]
+        },
+        {
+          "codigo": "MM-401",
+          "nombre": "Estadística I",
+          "uv": 3,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "---",
+          "nombre": "Optativa: Campo arte o deporte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "FS-321",
+          "nombre": "Electricidad y magnetismo I (L)",
+          "uv": 5,
+          "requisitos": [
+            "FS-200",
+            "MM-411"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "FS-415",
+          "nombre": "Electricidad y magnetismo II (L)",
+          "uv": 5,
+          "requisitos": [
+            "FS-321"
+          ]
+        },
+        {
+          "codigo": "MM-412",
+          "nombre": "Análisis numérico",
+          "uv": 3,
+          "requisitos": [
+            "MM-411",
+            "MM-314"
+          ]
+        },
+        {
+          "codigo": "IE-313",
+          "nombre": "Métodos matemáticos para ingeniería",
+          "uv": 3,
+          "requisitos": [
+            "MM-411"
+          ]
+        },
+        {
+          "codigo": "IE-311",
+          "nombre": "Circuitos eléctricos II (L)",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "IE-416",
+          "nombre": "Electromagnetismo I",
+          "uv": 4,
+          "requisitos": [
+            "FS-415",
+            "IE-313"
+          ]
+        },
+        {
+          "codigo": "IE-314",
+          "nombre": "Electrónica I (L)",
+          "uv": 4,
+          "requisitos": [
+            "IE-311"
+          ]
+        },
+        {
+          "codigo": "IM-324",
+          "nombre": "Termodinámica I (L)",
+          "uv": 3,
+          "requisitos": [
+            "FS-200"
+          ]
+        },
+        {
+          "codigo": "IE-423",
+          "nombre": "Teoría de la probabilidad",
+          "uv": 3,
+          "requisitos": [
+            "MM-401"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "IE-421",
+          "nombre": "Máquinas eléctricas I (L)",
+          "uv": 4,
+          "requisitos": [
+            "IE-311",
+            "IE-313",
+            "IE-416"
+          ]
+        },
+        {
+          "codigo": "MM-502",
+          "nombre": "Variable compleja I",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "IE-414",
+          "nombre": "Electrónica II (L)",
+          "uv": 4,
+          "requisitos": [
+            "IE-314"
+          ]
+        },
+        {
+          "codigo": "---",
+          "nombre": "Optativa: Campo CC.NN.",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "IE-511",
+          "nombre": "Máquinas eléctricas II (L)",
+          "uv": 4,
+          "requisitos": [
+            "IE-421",
+            "IE-416"
+          ]
+        },
+        {
+          "codigo": "II-411",
+          "nombre": "Organización y métodos",
+          "uv": 4,
+          "requisitos": [
+            "MM-401"
+          ]
+        },
+        {
+          "codigo": "IE-415",
+          "nombre": "Teoría de la estabilidad (L)",
+          "uv": 3,
+          "requisitos": [
+            "IE-311",
+            "IE-313",
+            "MM-502"
+          ]
+        },
+        {
+          "codigo": "FF-201",
+          "nombre": "Lógica matemática",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "FF-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primero período",
+      "asignaturas": [
+        {
+          "codigo": "II-421",
+          "nombre": "Ingeniería de métodos",
+          "uv": 4,
+          "requisitos": [
+            "II-411"
+          ]
+        },
+        {
+          "codigo": "IE-515",
+          "nombre": "Teoría de sistemas lineales",
+          "uv": 3,
+          "requisitos": [
+            "IE-415"
+          ]
+        },
+        {
+          "codigo": "IE-425",
+          "nombre": "Comunicaciones I (L)",
+          "uv": 3,
+          "requisitos": [
+            "IE-414"
+          ]
+        },
+        {
+          "codigo": "---",
+          "nombre": "Optativa de Orientación I",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "II-511",
+          "nombre": "Investigación de operaciones",
+          "uv": 3,
+          "requisitos": [
+            "II-421"
+          ]
+        },
+        {
+          "codigo": "---",
+          "nombre": "Optativa de Orientación II",
+          "uv": 0,
+          "requisitos": []
+        },
+        {
+          "codigo": "---",
+          "nombre": "Optativa de Orientación III",
+          "uv": 0,
+          "requisitos": []
+        },
+        {
+          "codigo": "---",
+          "nombre": "Optativa de Orientación IV",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo tercer período",
+      "asignaturas": [
+        {
+          "codigo": "II-521",
+          "nombre": "Ingeniería económica",
+          "uv": 3,
+          "requisitos": [
+            "II-511"
+          ]
+        },
+        {
+          "codigo": "---",
+          "nombre": "Optativa de Orientación V",
+          "uv": 0,
+          "requisitos": []
+        },
+        {
+          "codigo": "---",
+          "nombre": "Optativa de Orientación VI",
+          "uv": 0,
+          "requisitos": []
+        },
+        {
+          "codigo": "---",
+          "nombre": "Optativa de Orientación VII",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "---",
+          "nombre": "Optativa de Orientación VIII",
+          "uv": 0,
+          "requisitos": []
+        },
+        {
+          "codigo": "IE-524",
+          "nombre": "Proyecto",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "IE-900",
+          "nombre": "Seminario de investigación",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Práctica Profesional Supervisada",
+      "asignaturas": [
+        {
+          "codigo": "---",
+          "nombre": "Práctica Profesional Supervisada",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "Códigos normalizados con guion: el PDF imprime sin guion MM110, MM111, FF101, SC101 (primer período), MM411, HH101 y FS200 (quinto período); se registran como MM-110, MM-111, FF-101, SC-101, MM-411, HH-101 y FS-200. También 'Geometría y TrigonometríaI' se transcribe 'Geometría y Trigonometría I'.",
+    "El documento no imprime totales de asignaturas ni de UV por período o de carrera. total_asignaturas (56) es el conteo de filas extraídas en 'periodos' (55 del tronco común incluyendo los 8 espacios Optativa de Orientación I-VIII, más Práctica Profesional Supervisada) y total_uv (175) es la suma de UV impresas en esas filas, con uv 0 en los espacios de orientación y en la práctica porque el documento no les asigna UV en la tabla de períodos.",
+    "Optativas de orientación: el estudiante debe escoger una de las cuatro orientaciones y aprobar de 7 a 8 asignaturas de orientación completando no menos de 23 UV. Por tanto el tronco común real es de 54 a 55 asignaturas y no menos de 198 UV (175 + 23), sin contar UV de práctica profesional.",
+    "Práctica Profesional Supervisada: no aparece como asignatura en la tabla de períodos, sin código ni UV impresos (uv 0); la página 1 la exige como requisito de graduación: 'Realizar 800 horas de practica profesional'. Otros requisitos de graduación impresos: haber completado el plan de estudios, 60 horas del Art. 140 inciso b) de las Normas Académicas (o 40 horas de trabajo comunitario según antigüedad de número de cuenta) y otros de ley.",
+    "Código duplicado impreso: IN-102 figura tanto para 'Ingles I' (segundo período) como para 'Inglés II' (tercer período); se conservan ambos tal como están impresos. El requisito impreso de Inglés II es IN-101, código que no existe como asignatura en el plan (Ingles I figura como IN-102), por lo que no se incluye en 'requisitos' y queda registrado aquí.",
+    "Requisitos partidos en dos líneas en el tercer período (columna Requisito: 'MM-110,' / 'MM-111' / 'MM-110' / 'IN-101' para QQ-100, DQ-101 e IN-102): se interpretó por la coma de continuación que QQ-100 requiere MM-110 y MM-111, DQ-101 requiere MM-110 e IN-102 (Inglés II) requiere IN-101. La alineación por filas admitiría otra lectura (QQ-100: MM-110; DQ-101: MM-111; Inglés II: MM-110 e IN-101); el documento no lo resuelve.",
+    "Requisitos partidos en dos líneas en el séptimo período ('MM-411/' / 'MM-314' / 'MM-411' para MM-412 e IE-313): se interpretó por la barra de continuación que MM-412 requiere MM-411 y MM-314, e IE-313 requiere MM-411. La alineación por filas admitiría otra lectura (IE-313: MM-314 y MM-411).",
+    "IE-311 Circuitos eléctricos II (L): la celda de requisito está en blanco en el documento; se registra sin requisitos, sin asumir ninguno.",
+    "IE-423 Teoría de la probabilidad: requisito impreso 'MM-401/MM-41', con el segundo código truncado (MM-41 no existe en el plan); solo se incluye MM-401 en 'requisitos' y el código truncado queda registrado aquí, sin corregirlo en silencio.",
+    "IE-524 Proyecto e IE-900 Seminario de investigación: requisito no-código impreso 'Cursar último período' (texto partido entre ambas filas); no se incluye en 'requisitos'. Nota impresa: 'Seminario de Investigación se matricula según la resolución VA-001-09'.",
+    "Orientación en Potencia (código, asignatura, UV, requisito): IE-422 Circuitos Electromagnéticos estáticos, 4, IE-311/IE-313; IE-512 Análisis de Sistema de Potencia, 3, IE-421; IE-626 Líneas de Transmisión de Potencia, 3, IE-421/IE-512; IE-618 Instalaciones Eléctricas I, 3, IE-421; IE-625 Plantas y subestaciones, 3, IE-421; IE-930 Plantas Eléctricas, 3, IE-625/IE-512; IE-812 Control de Máquinas, 3, IE-511; IE-623 Protección de sistemas de potencia, 3, IE-512/IE-511; IE-832 Sistemas de Distribución de potencia, 3, IE-512; IE-624 Estabilidad de Sistemas de Potencia, 3, IE-512; IE-526 Planificación de Sistemas de Potencia, 3, IE-512.",
+    "Orientación en Electrónica: IE-531 Electrónica III, 4, IE-414; IE-533 Electrónica Industrial, 4, IE-414; IE-612 Diseño Digital, 3, IE-414/FF201 (FF-201 normalizado); IE-628 Estructura y Organización de Computadores, 3, IE-612; IE-633 Diseño Electrónico, 4, IE-414; IE-622 Procesamiento Digital de Señales, 3, IE-612; IE-732 Redes de Computadoras, 3, IE-425; IE-631 Microprocesadores, 3, IE-612/IE-628; IE-820 Controladores Lógicos Programables, 3, IE-533/IE-628.",
+    "Orientación en Comunicaciones: IE-516 Comunicaciones II, 3, IE-423/IE-425; IE-429 Electromagnetismo II, 3, IE-416; IE-612 Diseño Digital, 3, IE-414/FF-201; IE-635 Redes de Microonda, 3, IE-425/IE-429; IE-640 Telefonía, 3, IE-425/IE-516; IE-630 Antenas, 3, IE-429 y Co-Req. IE-516; IE-510 Propagación, 3, IE-429 y Co-Req. IE-516; IE-430 Líneas de Transmisión de Señales y Datos, 3, IE-425/IE-429; IE-622 Procesamiento Digital de Señales, 3, IE-612; IE-732 Redes de Computadoras, 3, IE-425.",
+    "Orientación en Electromecánica: IM-414 Transferencia de Calor, 3, IM-334; IM-529 Motores de Combustión Interna, 3, IM-334; IM-334 Termodinámica II, 3, IM-324; IM-315 Mecánica de Fluidos, 3, FS-200; IE-812 Control de Máquinas, 3, IE-511; IE-625 Plantas y Subestaciones, 3, IE-511 (en Potencia figura con requisito IE-421); IM-545 Plantas de Vapor, 3, IM-334; IM-418 Turbomáquinas, 3, IM-315; IM-519 Aire Acondicionado, 3, IM-334; IE-512 Análisis de Sist. de Potencia, 3, IE-421; IE-930 Plantas Eléctricas, 3, IE-625/IE-512; IE-623 Protección de Sist. de potencia, 3, IE-512/IE-511. Varios requisitos de orientación (p. ej. IM-334, IE-612, IE-516, IE-429) son a su vez asignaturas optativas de orientación, no del tronco común.",
+    "Otras optativas para cualquier orientación según contenido del espacio de aprendizaje: IE-931 Tópicos Especiales, 3 UV; IE-932 Tópicos Especiales II, 3 UV (sin requisito impreso).",
+    "El propio documento advierte: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General'. Grado académico: Licenciatura; título a obtener: Ingeniero electricista Industrial. Disponible en UNAH Ciudad Universitaria y UNAH Cortes (así impreso)."
+  ]
+}

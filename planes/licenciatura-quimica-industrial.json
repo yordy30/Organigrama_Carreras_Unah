@@ -1,0 +1,434 @@
+{
+  "carrera": "Licenciatura en Química Industrial",
+  "facultad": "Facultad de Ingeniería",
+  "fuente_url": "https://cas.unah.edu.hn/assets/UNAH/plan-de-estudios/UNAH-VS-Quimica-Industrial-2024.pdf",
+  "revision": "última revisión marzo, 2024",
+  "duracion": "5 años",
+  "total_asignaturas": 46,
+  "total_uv": 193,
+  "periodos": [
+    {
+      "nombre": "Primer Período / Primer Año",
+      "asignaturas": [
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "QI-111",
+          "nombre": "Introducción a la Química",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo Período",
+      "asignaturas": [
+        {
+          "codigo": "QI-112",
+          "nombre": "Química General I",
+          "uv": 4,
+          "requisitos": [
+            "QI-111",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer Período",
+      "asignaturas": [
+        {
+          "codigo": "QI-113",
+          "nombre": "Química Genera II",
+          "uv": 4,
+          "requisitos": [
+            "QI-112"
+          ]
+        },
+        {
+          "codigo": "MM-314",
+          "nombre": "Programación",
+          "uv": 3,
+          "requisitos": [
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "MM-202",
+          "nombre": "Cálculo II",
+          "uv": 5,
+          "requisitos": [
+            "MM-201",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto Período / Segundo Año",
+      "asignaturas": [
+        {
+          "codigo": "QI-221",
+          "nombre": "Química inorgánica I",
+          "uv": 4,
+          "requisitos": [
+            "QI-113"
+          ]
+        },
+        {
+          "codigo": "QI-231",
+          "nombre": "Química Orgánica I",
+          "uv": 4,
+          "requisitos": [
+            "QI-113"
+          ]
+        },
+        {
+          "codigo": "MM-412",
+          "nombre": "Análisis Numérico",
+          "uv": 3,
+          "requisitos": [
+            "MM-314"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto Período",
+      "asignaturas": [
+        {
+          "codigo": "QI-222",
+          "nombre": "Química inorgánica II",
+          "uv": 4,
+          "requisitos": [
+            "QI-221"
+          ]
+        },
+        {
+          "codigo": "QI-232",
+          "nombre": "Química Orgánica II",
+          "uv": 4,
+          "requisitos": [
+            "QI-231"
+          ]
+        },
+        {
+          "codigo": "MM-411",
+          "nombre": "Ecuaciones Diferenciales",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "MM-401",
+          "nombre": "Estadística",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto Período",
+      "asignaturas": [
+        {
+          "codigo": "QI-233",
+          "nombre": "Química Orgánica III",
+          "uv": 4,
+          "requisitos": [
+            "QI-232"
+          ]
+        },
+        {
+          "codigo": "QI-241",
+          "nombre": "Química Analítica I",
+          "uv": 4,
+          "requisitos": [
+            "QI-222"
+          ]
+        },
+        {
+          "codigo": "FS-236",
+          "nombre": "Física I",
+          "uv": 4,
+          "requisitos": [
+            "MM-411"
+          ]
+        },
+        {
+          "codigo": "QI-261",
+          "nombre": "Físico Química I",
+          "uv": 4,
+          "requisitos": [
+            "QI-222",
+            "MM-411"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo Período / Tercer Año",
+      "asignaturas": [
+        {
+          "codigo": "QI-334",
+          "nombre": "Análisis Orgánico",
+          "uv": 3,
+          "requisitos": [
+            "QI-233"
+          ]
+        },
+        {
+          "codigo": "QI-342",
+          "nombre": "Química Analítica II",
+          "uv": 4,
+          "requisitos": [
+            "QI-241",
+            "MM-401"
+          ]
+        },
+        {
+          "codigo": "FS-277",
+          "nombre": "Física II",
+          "uv": 4,
+          "requisitos": [
+            "FS-236"
+          ]
+        },
+        {
+          "codigo": "QI-362",
+          "nombre": "Físico Química II",
+          "uv": 4,
+          "requisitos": [
+            "QI-261"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo Período",
+      "asignaturas": [
+        {
+          "codigo": "QI-343",
+          "nombre": "Análisis Instrumental",
+          "uv": 4,
+          "requisitos": [
+            "QI-342",
+            "FS-277"
+          ]
+        },
+        {
+          "codigo": "QI-351",
+          "nombre": "Química Industrial I",
+          "uv": 4,
+          "requisitos": [
+            "QI-362"
+          ]
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biologia",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "Electiva I",
+          "nombre": "(Ciencias Naturales)",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno Período",
+      "asignaturas": [
+        {
+          "codigo": "QI-371",
+          "nombre": "Técnicas de Investigación",
+          "uv": 3,
+          "requisitos": [
+            "QI-343"
+          ]
+        },
+        {
+          "codigo": "QI-352",
+          "nombre": "Química Industrial II",
+          "uv": 4,
+          "requisitos": [
+            "QI-351"
+          ]
+        },
+        {
+          "codigo": "QI-335",
+          "nombre": "Bioquímica",
+          "uv": 4,
+          "requisitos": [
+            "BI-121",
+            "QI-334"
+          ]
+        },
+        {
+          "codigo": "Electiva II",
+          "nombre": "(Arte o Deporte)",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo Período / Cuarto Año",
+      "asignaturas": [
+        {
+          "codigo": "QI-481",
+          "nombre": "Procesos en la Industria Química",
+          "uv": 8,
+          "requisitos": [],
+          "requisito_texto": "APB IX Período"
+        },
+        {
+          "codigo": "QI-482",
+          "nombre": "Metalurgia Aplicada",
+          "uv": 8,
+          "requisitos": [],
+          "requisito_texto": "APB IX Período"
+        },
+        {
+          "codigo": "Electiva III",
+          "nombre": "(Lenguas Extranjeras)",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Undécimo Período",
+      "asignaturas": [
+        {
+          "codigo": "QI-483",
+          "nombre": "Bioquímica Industrial",
+          "uv": 8,
+          "requisitos": [],
+          "requisito_texto": "APB IX Período"
+        },
+        {
+          "codigo": "QI-485",
+          "nombre": "Conservación de Alimentos",
+          "uv": 8,
+          "requisitos": [],
+          "requisito_texto": "APB IX Período"
+        }
+      ]
+    },
+    {
+      "nombre": "Duodécimo Período",
+      "asignaturas": [
+        {
+          "codigo": "QI-484",
+          "nombre": "Administración de la Producción",
+          "uv": 8,
+          "requisitos": [],
+          "requisito_texto": "APB IX Período"
+        },
+        {
+          "codigo": "QI-472",
+          "nombre": "Proyectos",
+          "uv": 4,
+          "requisitos": [],
+          "requisito_texto": "APB IX Período"
+        },
+        {
+          "codigo": "Optativa IV",
+          "nombre": "(Humanidades)",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo Tercer Período / Quinto Año",
+      "asignaturas": [
+        {
+          "codigo": "QI-071",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": [],
+          "requisito_texto": "Estar en el último Período de la carrera"
+        }
+      ]
+    },
+    {
+      "nombre": "Práctica Profesional Supervisada",
+      "asignaturas": [
+        {
+          "codigo": "PPS",
+          "nombre": "Práctica Profesional Supervisada",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "PDF VOAE oficial más reciente localizado en dominios unah.edu.hn (búsqueda 2026-12-12 en cas.unah.edu.hn/unah.edu.hn/vallesula.unah.edu.hn: no apareció revisión 2025 ni 2026 de esta carrera; el candidato 2024 es el vigente localizado). Carrera de UNAH-VS (Edificio 3 de UNAH-VS, San Pedro Sula, Cortés), distinta de Ingeniería Química Industrial (Ciudad Universitaria, título Ingeniero Químico Industrial). Grado: Licenciatura; título para obtener: Licenciado(a) en Química Industrial. Texto impreso: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General'.",
+    "Totales: el PDF no imprime total general, solo Total por período. total_uv=193 es la suma verificada de los 13 períodos de la tabla (17+16+16+15+14+16+15+15+14+20+16+15+4), y cada suma por período coincide con su Total impreso. total_asignaturas=46 = 45 asignaturas de la tabla (incluidas Electiva I, II y III y Optativa IV) + Práctica Profesional Supervisada.",
+    "Práctica Profesional Supervisada (PPS): no aparece como fila en la tabla de períodos ni con código, UV u horas; la página 1 la exige como requisito de graduación b) 'Realizar Práctica Profesional Supervisada' (junto con aprobar todas las asignaturas, 60 horas de trabajo comunitario y trámites administrativos). Se incluyó como último período con codigo PPS, uv 0 y requisitos [] sin inventar horas ni UV; no suma UV al total.",
+    "Requisitos textuales (no códigos) guardados en requisito_texto con requisitos=[]: QI-481, QI-482, QI-483, QI-485, QI-484 y QI-472 exigen 'APB IX Período' (interpretación literal: aprobado el IX período; el PDF no lo desarrolla); QI-071 Seminario de Investigación exige 'Estar en el último Período de la carrera'. En el Duodécimo Período las dos líneas 'APB IX Período' van alineadas con QI-484 (nombre en dos líneas) y QI-472 respectivamente.",
+    "Anomalías de impresión normalizadas para enlazar requisitos (verificadas visualmente con pdftoppm): requisito de QI-342 impreso 'QI-241, MM-40' -> MM-401 (MM-40 no existe en el plan; MM-401 Estadística, quinto período, es el único código MM-40x); requisito de QI-343 impreso 'QI-342;FS-27' -> FS-277 (FS-27 no existe; FS-277 Física II es del período anterior); requisito de MM-202 impreso 'MM-201MM-111' sin separador -> MM-201 y MM-111; requisito de QI-261 impreso 'QI-222-MM-411' con guion separador -> QI-222 y MM-411.",
+    "Electiva I (Ciencias Naturales, 3 UV), Electiva II (Arte o Deporte, 3 UV), Electiva III (Lenguas Extranjeras, 4 UV) y Optativa IV (Humanidades, 3 UV) no traen código ni requisito impresos: se registró en codigo el rótulo impreso en la columna Código y en nombre el campo entre paréntesis, con requisitos=[] por ausencia de requisito impreso (el PDF no dice 'Ninguno' en esas filas). Nótese que la cuarta se rotula 'Optativa IV' y no 'Electiva IV'. No hay lista de orientaciones/optativas ofrecidas en el PDF.",
+    "Ortografía de nombres como impresa: 'Química Genera II' (QI-113, sin la l de General), 'Química inorgánica I/II' (minúscula), 'Biologia' (sin tilde). Encabezados de período impresos sin tilde en SEPTIMO, DECIMO, UNDECIMO, DUODECIMO y DECIMO TERCER; se normalizaron con tilde en el JSON. 'Ninguno' se registró como requisitos=[].",
+    "Verificación: 45 asignaturas en 13 períodos + PPS; sin códigos duplicados entre asignaturas con código formal; todos los requisitos-código (tras las normalizaciones señaladas) existen en el plan y pertenecen a períodos anteriores; sin requisitos huérfanos."
+  ]
+}

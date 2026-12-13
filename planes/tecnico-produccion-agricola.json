@@ -1,0 +1,273 @@
+{
+  "carrera": "Técnico Universitario en Producción Agrícola",
+  "facultad": "Ingeniería",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/CUROC-CURC-Produccion-Agricola-2023.pdf",
+  "revision": "última Revisión marzo 2023",
+  "duracion": "Cinco períodos largos y medio año de servicio social (2 años y medio más el servicio social)",
+  "total_asignaturas": 28,
+  "total_uv": 100,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "MM-100",
+          "nombre": "Introducción a la Estadística",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-110",
+          "nombre": "Química General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "BI-221",
+          "nombre": "Botánica General",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "TAR-201",
+          "nombre": "Fisiología Vegetal",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TAR-301",
+          "nombre": "Edafología",
+          "uv": 4,
+          "requisitos": [
+            "QQ-110"
+          ]
+        },
+        {
+          "codigo": "TPR-302",
+          "nombre": "Apicultura",
+          "uv": 3,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "TPR-300",
+          "nombre": "Genética General",
+          "uv": 4,
+          "requisitos": [
+            "MM-100",
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "TAR-302",
+          "nombre": "Fitopatología",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "TPR-400",
+          "nombre": "Introducción a la Computación",
+          "uv": 3,
+          "requisitos": [
+            "MM-100"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "TTAR-303",
+          "nombre": "Conservaciones de Suelos",
+          "uv": 4,
+          "requisitos": [
+            "TAR-301"
+          ]
+        },
+        {
+          "codigo": "TAR-304",
+          "nombre": "Horticultura",
+          "uv": 4,
+          "requisitos": [
+            "TAR-301",
+            "TAR-302"
+          ]
+        },
+        {
+          "codigo": "TAR-305",
+          "nombre": "Propagación de Plantas",
+          "uv": 3,
+          "requisitos": [
+            "BI-221",
+            "TAR-201"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TAR-400",
+          "nombre": "Manejo y Control de Maleza",
+          "uv": 3,
+          "requisitos": [
+            "BI-221"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "TAR-500",
+          "nombre": "Frutales",
+          "uv": 4,
+          "requisitos": [
+            "TAR-305",
+            "TAR-302",
+            "TAR-301"
+          ]
+        },
+        {
+          "codigo": "TAR-501",
+          "nombre": "Cultivos Agroindustriales",
+          "uv": 4,
+          "requisitos": [
+            "TAR-302",
+            "TAR-301"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TAR-600",
+          "nombre": "Entomología Aplicada",
+          "uv": 3,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "TAR-601",
+          "nombre": "Granos Básicos",
+          "uv": 4,
+          "requisitos": [
+            "TAR-302",
+            "TAR-301"
+          ]
+        },
+        {
+          "codigo": "TPR-602",
+          "nombre": "Administración Agropecuaria",
+          "uv": 3,
+          "requisitos": [
+            "TAR-500",
+            "TAR-501"
+          ]
+        },
+        {
+          "codigo": "TPR-601",
+          "nombre": "Formulación y Evaluación de Proyectos Agropecuarios",
+          "uv": 3,
+          "requisitos": [
+            "TAR-304",
+            "TAR-500",
+            "TAR-601",
+            "TAR-501"
+          ]
+        },
+        {
+          "codigo": "TPR-604",
+          "nombre": "Extensión Agropecuaria",
+          "uv": 3,
+          "requisitos": [
+            "TAR-601",
+            "TAR-304"
+          ]
+        },
+        {
+          "codigo": "TPR-605",
+          "nombre": "Mecanización Agrícola",
+          "uv": 3,
+          "requisitos": [
+            "TAR-601",
+            "TAR-501"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Práctica Profesional Supervisada",
+      "asignaturas": [
+        {
+          "codigo": null,
+          "nombre": "Práctica Profesional Supervisada de 400 horas",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "PDF VOAE oficial más reciente localizado en dominios unah.edu.hn; disponible en CUROC y CURC según la página 1. Texto impreso: 'este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General' última Revisión marzo 2023.",
+    "Totales impresos en la tabla: Número de asignaturas: 28; Unidades valorativas: 103. La tabla lista 27 asignaturas con código cuyas UV suman 100 (22+8+22+21+8+19); la diferencia es 1 asignatura y 3 UV no identificadas en la tabla.",
+    "Práctica Profesional Supervisada: no aparece como fila/período en la tabla ni con código/UV; la página 1 exige 'Cumplir 400 horas de práctica profesional supervisada' como requisito de graduación, además de presentar un proyecto de Producción Agrícola. Se incluyó como último período con codigo y uv en null, con lo que el conteo de filas llega a 28, pero total_uv=100 es la suma de UV impresas y no los 103 impresos (no se asume que la práctica valga las 3 UV faltantes).",
+    "Anomalía de código conservada literal: 'TTAR-303' Conservaciones de Suelos (doble T inicial, a diferencia del resto de códigos TAR-). Ninguna otra asignatura la cita como requisito.",
+    "Verificación de requisitos: todos los códigos citados como requisito existen como asignatura en la tabla. Segundo y quinto período traen solo 2 asignaturas cada uno, tal como impreso.",
+    "Erratas de la página 1 conservadas en notas, no en la tabla: 'Técnico Univessitario', 'Cetnro Universitario Regional del Centro' y la introducción dice 'área de producción pecuaria' pese a ser Producción Agrícola; varias secciones de la página 1 quedaron con viñetas vacías."
+  ]
+}

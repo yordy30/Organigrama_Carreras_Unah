@@ -1,0 +1,576 @@
+{
+  "carrera": "Ingeniería Mecánica Industrial",
+  "facultad": "Ingeniería",
+  "fuente_url": "https://ingenieriamecanica.unah.edu.hn/dmsdocument/10357-trifolio-del-plan-de-estudios-ingenieria-mecanica-industrial",
+  "revision": "marzo de 2026",
+  "duracion": "5 años (15 períodos académicos)",
+  "total_asignaturas": 61,
+  "total_uv": 213,
+  "periodos": [
+    {
+      "nombre": "Primer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-101",
+          "nombre": "Español general",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "MM-202",
+          "nombre": "Cálculo II",
+          "uv": 5,
+          "requisitos": [
+            "MM-201",
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "QQ-100",
+          "nombre": "Química Fundamental (L)",
+          "uv": 4,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés general I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "---",
+          "nombre": "Electiva I (Humanidades)",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "FS-100",
+          "nombre": "Física General I (L)",
+          "uv": 5,
+          "requisitos": [
+            "MM-201",
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "MM-411",
+          "nombre": "Ecuaciones Diferenciales",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "IM-135",
+          "nombre": "Introducción a la Ingeniería Mecánica",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "---",
+          "nombre": "Electiva II (Arte o Deporte)",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "FS-200",
+          "nombre": "Física General II (L)",
+          "uv": 5,
+          "requisitos": [
+            "FS-100",
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "IM-224",
+          "nombre": "Mecánica para Ingenieros I",
+          "uv": 4,
+          "requisitos": [
+            "FS-100",
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "---",
+          "nombre": "Electiva III (Ciencias Naturales)",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "IM-212",
+          "nombre": "Metalurgia (L)",
+          "uv": 4,
+          "requisitos": [
+            "IM-224",
+            "QQ-100",
+            "IM-135"
+          ]
+        },
+        {
+          "codigo": "MM-314",
+          "nombre": "Programación (L)",
+          "uv": 3,
+          "requisitos": [
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "DQ-101",
+          "nombre": "Dibujo I",
+          "uv": 2,
+          "requisitos": [
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "IN-103",
+          "nombre": "Inglés general III",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "IM-233",
+          "nombre": "Métodos Matemáticos en Ingeniería",
+          "uv": 3,
+          "requisitos": [
+            "MM-411"
+          ]
+        },
+        {
+          "codigo": "IM-234",
+          "nombre": "Mecánica para Ingenieros II",
+          "uv": 3,
+          "requisitos": [
+            "IM-224"
+          ]
+        },
+        {
+          "codigo": "IM-315",
+          "nombre": "Mecánica de Fluidos (L)",
+          "uv": 3,
+          "requisitos": [
+            "FS-200"
+          ]
+        },
+        {
+          "codigo": "DQ-102",
+          "nombre": "Dibujo II",
+          "uv": 2,
+          "requisitos": [
+            "DQ-101"
+          ]
+        },
+        {
+          "codigo": "MM-412",
+          "nombre": "Análisis Numérico",
+          "uv": 3,
+          "requisitos": [
+            "MM-314",
+            "MM-411"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "IM-313",
+          "nombre": "Mecánica de Materiales I",
+          "uv": 5,
+          "requisitos": [
+            "IM-224"
+          ]
+        },
+        {
+          "codigo": "IM-328",
+          "nombre": "Termodinámica I (L)",
+          "uv": 3,
+          "requisitos": [
+            "IM-315"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "IM-327",
+          "nombre": "Mecánica de Materiales II",
+          "uv": 4,
+          "requisitos": [
+            "IM-313"
+          ]
+        },
+        {
+          "codigo": "IM-225",
+          "nombre": "Metrología",
+          "uv": 3,
+          "requisitos": [
+            "FS-200"
+          ]
+        },
+        {
+          "codigo": "MM-401",
+          "nombre": "Estadística",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "DQ-103",
+          "nombre": "Dibujo Técnico",
+          "uv": 2,
+          "requisitos": [
+            "DQ-102"
+          ]
+        },
+        {
+          "codigo": "IE-265",
+          "nombre": "Electrotecnia I (L)",
+          "uv": 3,
+          "requisitos": [
+            "FS-200"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "IM-331",
+          "nombre": "Elementos de Máquinas I",
+          "uv": 4,
+          "requisitos": [
+            "IM-327"
+          ]
+        },
+        {
+          "codigo": "IM-323",
+          "nombre": "Procesos de Manufactura I",
+          "uv": 4,
+          "requisitos": [
+            "IM-212",
+            "IM-225"
+          ]
+        },
+        {
+          "codigo": "IM-334",
+          "nombre": "Termodinámica II",
+          "uv": 3,
+          "requisitos": [
+            "IM-328"
+          ]
+        },
+        {
+          "codigo": "IM-326",
+          "nombre": "Cinemática de Máquinas",
+          "uv": 3,
+          "requisitos": [
+            "DQ-102",
+            "IM-234"
+          ]
+        },
+        {
+          "codigo": "IE-315",
+          "nombre": "Electrotecnia II (L)",
+          "uv": 3,
+          "requisitos": [
+            "IE-265"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "IM-419",
+          "nombre": "Elementos de Máquinas II",
+          "uv": 3,
+          "requisitos": [
+            "IM-331"
+          ]
+        },
+        {
+          "codigo": "II-336",
+          "nombre": "Planeación y Control de Proyectos",
+          "uv": 3,
+          "requisitos": [
+            "MM-401"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "II-418",
+          "nombre": "Ingeniería Económica",
+          "uv": 3,
+          "requisitos": [
+            "II-336"
+          ]
+        },
+        {
+          "codigo": "IM-418",
+          "nombre": "Turbomáquinas",
+          "uv": 4,
+          "requisitos": [
+            "IM-328"
+          ]
+        },
+        {
+          "codigo": "IM-414",
+          "nombre": "Transferencia de Calor (L)",
+          "uv": 3,
+          "requisitos": [
+            "IM-334"
+          ]
+        },
+        {
+          "codigo": "IM-333",
+          "nombre": "Procesos de Manufactura II (L)",
+          "uv": 4,
+          "requisitos": [
+            "IM-323"
+          ]
+        },
+        {
+          "codigo": "IM-332",
+          "nombre": "Dinámica de Máquinas",
+          "uv": 3,
+          "requisitos": [
+            "IM-326"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Quinto año",
+      "asignaturas": [
+        {
+          "codigo": "IM-521",
+          "nombre": "Elementos de Máquinas III",
+          "uv": 3,
+          "requisitos": [
+            "IM-333",
+            "IM-419",
+            "DQ-103"
+          ]
+        },
+        {
+          "codigo": "IM-529",
+          "nombre": "Motores de Combustión Interna (L)",
+          "uv": 3,
+          "requisitos": [
+            "IM-334"
+          ]
+        },
+        {
+          "codigo": "IM-640",
+          "nombre": "Ingeniería Ambiental",
+          "uv": 3,
+          "requisitos": [
+            "II-336",
+            "IM-414"
+          ]
+        },
+        {
+          "codigo": "IM-545",
+          "nombre": "Plantas de Vapor (L)",
+          "uv": 4,
+          "requisitos": [
+            "IM-414"
+          ]
+        },
+        {
+          "codigo": "II-416",
+          "nombre": "Ing. de Producción I",
+          "uv": 3,
+          "requisitos": [
+            "II-336"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Quinto año",
+      "asignaturas": [
+        {
+          "codigo": "IM-533",
+          "nombre": "Ing. de Mantenimiento",
+          "uv": 3,
+          "requisitos": [
+            "IM-419",
+            "II-336"
+          ]
+        },
+        {
+          "codigo": "II-426",
+          "nombre": "Ing. de Producción II",
+          "uv": 3,
+          "requisitos": [
+            "II-416"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Quinto año",
+      "asignaturas": [
+        {
+          "codigo": "---",
+          "nombre": "Optativa I",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "---",
+          "nombre": "Optativa II",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "IM-531",
+          "nombre": "Proyecto de Ingeniería Mecánica",
+          "uv": 3,
+          "requisitos": [
+            "II-418",
+            "IM-521",
+            "IM-640"
+          ]
+        },
+        {
+          "codigo": "IM-519",
+          "nombre": "Aire Acondicionado (L)",
+          "uv": 4,
+          "requisitos": [
+            "IM-414"
+          ]
+        },
+        {
+          "codigo": "IM-532",
+          "nombre": "Instalaciones Electromecánicas (L)",
+          "uv": 3,
+          "requisitos": [
+            "IE-315"
+          ]
+        },
+        {
+          "codigo": "IM-650",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "Fuente: trifolio/perfil VOAE de la carrera (Facultad de Ingeniería); el PDF indica: 'Este plan de estudios es una síntesis informativa, proporcionada por el Coordinador de la Carrera. Su versión oficial se encuentra en la Secretaría General. Última revisión: marzo de 2026.' Grado académico: Licenciatura. Título a obtener: Ingeniero Mecánico Industrial. Disponible en Ciudad Universitaria y UNAH-VS.",
+    "Los nombres de período incluyen el año para desambiguar; en el PDF el año solo se imprime en el primer período de cada año (p. ej. 'PRIMER PERÍODO / PRIMER AÑO') y los siguientes solo dicen 'SEGUNDO PERÍODO'/'TERCER PERÍODO'.",
+    "Códigos impresos como '— — —' (Electiva I, II y III; Optativa I y II) se normalizaron a '---'; por eso ese código se repite 5 veces y no es un código único.",
+    "UV en blanco en el PDF para Electiva I (Humanidades), Electiva II (Arte o Deporte) y Electiva III (Ciencias Naturales): se registraron como null, sin inventar valores. La suma de UV explícitas en los 15 períodos es 202; el total impreso es 213, diferencia de 11 UV atribuible a esas 3 electivas sin UV impresa (no se asignó por electiva).",
+    "Requisito en blanco en el PDF para Electiva I, II y III y para Optativa I y II: se registró requisitos=[] por ausencia de código impreso, no porque el PDF diga 'Ninguno'.",
+    "IM-650 Seminario de Investigación: el requisito impreso es textual, no un código: 'Haber aprobado todas las asignaturas previas al último período académico'; por eso requisitos=[] en la tabla.",
+    "No hay Práctica Profesional Supervisada (PPS) como asignatura/período en la tabla del plan; la PPS solo aparece en requisitos de graduación: 'Realizar la práctica profesional supervisada', junto con aprobar el plan de estudios, 40 horas de trabajo comunitario, estar solvente con la UNAH, aprobar el examen del Himno Nacional y aprobar el Seminario de Investigación.",
+    "Lista de asignaturas optativas impresa en el PDF (para cubrir Optativa I y II; no sumadas aparte a los totales de 61 asignaturas/213 UV): IM-534 Bombas y Compresores, 3 UV, requisito IM-418; IM-527 Vibraciones Mecánicas, 3 UV, requisito IM-332; II-636 Relaciones Industriales, 3 UV, requisito II-416; IM-536 Refrigeración, 3 UV, requisito IM-414; IM-537 Diseño por Computadora, 3 UV, requisito IM-521; IM-538 Sistemas Hidroneumáticos, 3 UV, requisito IM-418; IE-325 Instalaciones Eléctricas, 3 UV, requisito IE-315.",
+    "Verificación: 61 asignaturas contadas en los 15 períodos (coincide con el total impreso); todos los códigos de requisito citados existen como asignatura en el plan (incluidos los de la lista de optativas).",
+    "Existe una versión anterior en unah.edu.hn (Ingenieria-Mecanica-Industrial-2019.pdf, revisión marzo 2019, también 61 asignaturas/213 UV); se usó la de marzo de 2026 por ser la más reciente localizada en dominios unah.edu.hn."
+  ]
+}

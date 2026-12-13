@@ -1,0 +1,519 @@
+{
+  "carrera": "Licenciatura en Ecoturismo",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://cas.unah.edu.hn/assets/UNAH/plan-de-estudios/CURLA-ECOTURISMO-2024.pdf",
+  "revision": "última revisión marzo 2024",
+  "duracion": "5 años (4.5 años de asignaturas + 800 horas de práctica profesional)",
+  "total_asignaturas": 57,
+  "total_uv": 218,
+  "periodos": [
+    {
+      "nombre": "Primer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-114",
+          "nombre": "Matemáticas I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "RR-197",
+          "nombre": "Ecodeportes Ecoturismo",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "ECT-207",
+          "nombre": "Ética Ecoturismo",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "ECT-011",
+          "nombre": "Ecología",
+          "uv": 4,
+          "requisitos": [
+            "BI-121",
+            "BI-130"
+          ]
+        },
+        {
+          "codigo": "ECT-015",
+          "nombre": "Fund. De Química Ambiental",
+          "uv": 4,
+          "requisitos": [
+            "BI-121",
+            "BI-130"
+          ]
+        },
+        {
+          "codigo": "ECT-045",
+          "nombre": "Historia Natural de Honduras",
+          "uv": 4,
+          "requisitos": [
+            "BI-121",
+            "BI-130"
+          ]
+        },
+        {
+          "codigo": "ECT-358",
+          "nombre": "S. de Relaciones Humanas",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "ECT-064",
+          "nombre": "Estadística",
+          "uv": 4,
+          "requisitos": [
+            "MM-114"
+          ]
+        },
+        {
+          "codigo": "ECT-013",
+          "nombre": "Flora",
+          "uv": 4,
+          "requisitos": [
+            "ECT-011",
+            "ECT-015"
+          ]
+        },
+        {
+          "codigo": "ECT-014",
+          "nombre": "Fauna",
+          "uv": 4,
+          "requisitos": [
+            "ECT-011",
+            "ECT-015"
+          ]
+        },
+        {
+          "codigo": "ECT-134",
+          "nombre": "Computación I",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "ECT-101",
+          "nombre": "Psicosociología del Turismo",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "ECT-511",
+          "nombre": "Seminario Calidad Total Ecoturismo",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "ECT-032",
+          "nombre": "Inglés Técnico I Ecoturismo",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "ECT-106",
+          "nombre": "Geografía Turística",
+          "uv": 4,
+          "requisitos": [
+            "ECT-045"
+          ]
+        },
+        {
+          "codigo": "ECT-143",
+          "nombre": "Legislación Ambiental y Turística",
+          "uv": 4,
+          "requisitos": [
+            "HH-101",
+            "SC-101",
+            "ECT-013",
+            "ECT-014",
+            "ECT-015"
+          ]
+        },
+        {
+          "codigo": "ECT-156",
+          "nombre": "Gestión de Protección y Conservación",
+          "uv": 4,
+          "requisitos": [
+            "ECT-011",
+            "ECT-013",
+            "ECT-014"
+          ]
+        },
+        {
+          "codigo": "ECT-195",
+          "nombre": "Teoría Turística",
+          "uv": 4,
+          "requisitos": [
+            "ECT-101"
+          ]
+        },
+        {
+          "codigo": "ECT-197",
+          "nombre": "Métodos y Técnicas de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "ECT-101",
+            "ECT-064"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "ECT-073",
+          "nombre": "Inglés Técnico II",
+          "uv": 4,
+          "requisitos": [
+            "ECT-032"
+          ]
+        },
+        {
+          "codigo": "ECT-214",
+          "nombre": "Contabilidad",
+          "uv": 4,
+          "requisitos": [
+            "MM-114"
+          ]
+        },
+        {
+          "codigo": "ECT-229",
+          "nombre": "Impacto Ambiental del Turismo",
+          "uv": 4,
+          "requisitos": [
+            "ECT-011",
+            "ECT-015",
+            "ECT-143"
+          ]
+        },
+        {
+          "codigo": "ECT-228",
+          "nombre": "Ecoturismo I",
+          "uv": 4,
+          "requisitos": [
+            "ECT-143",
+            "ECT-156",
+            "ECT-195"
+          ]
+        },
+        {
+          "codigo": "ECT-237",
+          "nombre": "Agroecología",
+          "uv": 4,
+          "requisitos": [
+            "ECT-011"
+          ]
+        },
+        {
+          "codigo": "ECT-247",
+          "nombre": "Planificación Turística I",
+          "uv": 4,
+          "requisitos": [
+            "ECT-197"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "ECT-125",
+          "nombre": "Administración General",
+          "uv": 4,
+          "requisitos": [
+            "ECT-207"
+          ]
+        },
+        {
+          "codigo": "ECT-174",
+          "nombre": "Economía",
+          "uv": 4,
+          "requisitos": [
+            "MM-114"
+          ]
+        },
+        {
+          "codigo": "ECT-185",
+          "nombre": "Inglés Técnico III",
+          "uv": 4,
+          "requisitos": [
+            "ECT-073"
+          ]
+        },
+        {
+          "codigo": "ECT-298",
+          "nombre": "Finanzas Turísticas",
+          "uv": 4,
+          "requisitos": [
+            "ECT-214"
+          ]
+        },
+        {
+          "codigo": "ECT-347",
+          "nombre": "Planificación Turística II",
+          "uv": 4,
+          "requisitos": [
+            "ECT-228",
+            "ECT-247"
+          ]
+        },
+        {
+          "codigo": "ECT-380",
+          "nombre": "Turismo Rural",
+          "uv": 4,
+          "requisitos": [
+            "ECT-228",
+            "ECT-237"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "ECT-236",
+          "nombre": "Inglés Técnico IV",
+          "uv": 4,
+          "requisitos": [
+            "ECT-185"
+          ]
+        },
+        {
+          "codigo": "ECT-337",
+          "nombre": "Gestión de Montaña",
+          "uv": 4,
+          "requisitos": [
+            "ECT-156"
+          ]
+        },
+        {
+          "codigo": "ECT-350",
+          "nombre": "Admón. de Empresas Turísticas",
+          "uv": 4,
+          "requisitos": [
+            "ECT-125"
+          ]
+        },
+        {
+          "codigo": "ECT-382",
+          "nombre": "Gestión Marino Costero",
+          "uv": 4,
+          "requisitos": [
+            "ECT-011",
+            "ECT-015",
+            "ECT-156"
+          ]
+        },
+        {
+          "codigo": "ECT-390",
+          "nombre": "Ecoturismo II",
+          "uv": 4,
+          "requisitos": [
+            "ECT-228",
+            "ECT-347",
+            "ECT-380"
+          ]
+        },
+        {
+          "codigo": "ECT-399",
+          "nombre": "Admón. de Recursos Humanos",
+          "uv": 3,
+          "requisitos": [
+            "ECT-101",
+            "ECT-125"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "ECT-409",
+          "nombre": "Mercadotecnia Turística Ecoturismo",
+          "uv": 4,
+          "requisitos": [
+            "ECT-347"
+          ]
+        },
+        {
+          "codigo": "ECT-432",
+          "nombre": "Técnicas de Hospedaje",
+          "uv": 4,
+          "requisitos": [
+            "ECT-350",
+            "ECT-399"
+          ]
+        },
+        {
+          "codigo": "ECT-433",
+          "nombre": "Técnicas de Alimentos y Bebidas",
+          "uv": 4,
+          "requisitos": [
+            "ECT-350",
+            "ECT-399"
+          ]
+        },
+        {
+          "codigo": "ECT-461",
+          "nombre": "Inglés Técnico V",
+          "uv": 4,
+          "requisitos": [
+            "ECT-236"
+          ]
+        },
+        {
+          "codigo": "ECT-472",
+          "nombre": "Técnicas de Soporte de Vida",
+          "uv": 4,
+          "requisitos": [
+            "RR-197",
+            "ECT-195"
+          ]
+        },
+        {
+          "codigo": "ECT-485",
+          "nombre": "Agencias de Viajes, Doc. y Transportación",
+          "uv": 4,
+          "requisitos": [
+            "ECT-350",
+            "ECT-399"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Quinto año",
+      "asignaturas": [
+        {
+          "codigo": "ECT-284",
+          "nombre": "Antropología y Etnología",
+          "uv": 4,
+          "requisitos": [
+            "HH-101",
+            "SC-101",
+            "T:Estar en último ciclo"
+          ]
+        },
+        {
+          "codigo": "ECT-420",
+          "nombre": "S. Relaciones Públicas y Comunicación",
+          "uv": 2,
+          "requisitos": [
+            "ECT-409"
+          ]
+        },
+        {
+          "codigo": "ECT-500",
+          "nombre": "Planificación de Eventos",
+          "uv": 4,
+          "requisitos": [
+            "ECT-432",
+            "ECT-433"
+          ]
+        },
+        {
+          "codigo": "ECT-507",
+          "nombre": "Publicidad",
+          "uv": 4,
+          "requisitos": [
+            "ECT-409"
+          ]
+        },
+        {
+          "codigo": "ECT-520",
+          "nombre": "Formul. y Certif. de Proy. Turíst.",
+          "uv": 4,
+          "requisitos": [
+            "ECT-347",
+            "ECT-380",
+            "ECT-409"
+          ]
+        },
+        {
+          "codigo": "ECT-531",
+          "nombre": "S. de Mantenimiento y Seguridad Ect.",
+          "uv": 2,
+          "requisitos": [
+            "ECT-432"
+          ]
+        },
+        {
+          "codigo": "ECT-600",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "T:Estar en último ciclo"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Solo se imparte en UNAH Campus Atlántida (CURLA) según la oferta; el título del trifolio imprime 'LICENCIATURA EN ECOURISMO' [sic]. Períodos nombrados por año como impresos (el octavo período se titula así tras 'Primer período/ Cuarto año'). Sin total UV impreso; el texto de graduación indica 57 asignaturas y el conteo de la tabla da 57. ECT-284 y ECT-600 requisito textual 'Estar en último ciclo'. Trabajo comunitario 40 h y práctica profesional supervisada 800 h solo requisitos de graduación."
+}

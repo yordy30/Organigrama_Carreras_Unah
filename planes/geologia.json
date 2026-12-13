@@ -1,0 +1,510 @@
+{
+  "carrera": "Licenciatura en Geología",
+  "facultad": "Ciencias",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Geologia-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "4 años (12 períodos; la oferta académica dice 5.0 años)",
+  "total_asignaturas": 57,
+  "total_uv": 230,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "GEO-281",
+          "nombre": "Geología Física",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-100",
+          "nombre": "Química Fundamental",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-101",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "GEO-292",
+          "nombre": "Mineralogía",
+          "uv": 5,
+          "requisitos": [
+            "QQ-100",
+            "GEO-281"
+          ]
+        },
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-110"
+          ]
+        },
+        {
+          "codigo": "Varios",
+          "nombre": "Optativa de Ciencias",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "GEO-303",
+          "nombre": "Mineralogía óptica",
+          "uv": 5,
+          "requisitos": [
+            "GEO-292"
+          ]
+        },
+        {
+          "codigo": "DTG-223",
+          "nombre": "Dibujo Técnico para Geología",
+          "uv": 4,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "FS-100",
+          "nombre": "Física General I",
+          "uv": 5,
+          "requisitos": [
+            "MM-201",
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "MM-202",
+          "nombre": "Cálculo II",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "MM-401",
+          "nombre": "Estadística I",
+          "uv": 3,
+          "requisitos": [
+            "MM-201"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "GEO-324",
+          "nombre": "Petrología Ignea",
+          "uv": 5,
+          "requisitos": [
+            "GEO-303"
+          ]
+        },
+        {
+          "codigo": "FS-200",
+          "nombre": "Física General II",
+          "uv": 4,
+          "requisitos": [
+            "FS-100",
+            "QQ-100",
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "QQG-204",
+          "nombre": "Química Analítica General",
+          "uv": 5,
+          "requisitos": [
+            "QQ-100",
+            "MM-110",
+            "MM-401"
+          ]
+        },
+        {
+          "codigo": "MM-411",
+          "nombre": "Ecuaciones Diferenciales",
+          "uv": 5,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "GEO-364",
+          "nombre": "Paleontología",
+          "uv": 3,
+          "requisitos": [
+            "BI-211"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "MMG-235",
+          "nombre": "Geometría Descriptiva",
+          "uv": 4,
+          "requisitos": [
+            "MM-110"
+          ]
+        },
+        {
+          "codigo": "GEO-335",
+          "nombre": "Petrología Sedimentaria",
+          "uv": 5,
+          "requisitos": [
+            "GEO-324"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQG-215",
+          "nombre": "Química Orgánica",
+          "uv": 5,
+          "requisitos": [
+            "QQ-100"
+          ]
+        },
+        {
+          "codigo": "FS-300",
+          "nombre": "Física General III",
+          "uv": 5,
+          "requisitos": [
+            "FS-200",
+            "MM-211"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "GEO-346",
+          "nombre": "Sedimentología",
+          "uv": 4,
+          "requisitos": [
+            "GEO-335"
+          ]
+        },
+        {
+          "codigo": "GEO-446",
+          "nombre": "Exploración Geofísica",
+          "uv": 5,
+          "requisitos": [
+            "FS-300",
+            "MM-411"
+          ]
+        },
+        {
+          "codigo": "GEO-496",
+          "nombre": "Recursos y Necesidades de Honduras",
+          "uv": 4,
+          "requisitos": [
+            "GEO-335",
+            "HH-101"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "GEO-246",
+          "nombre": "Geomática",
+          "uv": null,
+          "requisitos": [
+            "DTG-223"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "GEO-357",
+          "nombre": "Estratigrafía",
+          "uv": 4,
+          "requisitos": [
+            "GEO-346"
+          ]
+        },
+        {
+          "codigo": "Variado",
+          "nombre": "Lenguas Extranjeras",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "GEO-437",
+          "nombre": "Topografía General y Geodesia",
+          "uv": 5,
+          "requisitos": [
+            "GEO-246"
+          ]
+        },
+        {
+          "codigo": "GEO-377",
+          "nombre": "Petrología Metamórfica",
+          "uv": 5,
+          "requisitos": [
+            "GEO-335"
+          ]
+        },
+        {
+          "codigo": "FGE-257",
+          "nombre": "Ética Profesional",
+          "uv": 3,
+          "requisitos": [
+            "FF-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "GEO-428",
+          "nombre": "Geoquímica General",
+          "uv": 5,
+          "requisitos": [
+            "GEO-377",
+            "QQG-215"
+          ]
+        },
+        {
+          "codigo": "GEO-388",
+          "nombre": "Geología Estructural",
+          "uv": 4,
+          "requisitos": [
+            "GEO-357",
+            "GEO-377"
+          ]
+        },
+        {
+          "codigo": "GEO-418",
+          "nombre": "Geomorfología",
+          "uv": 4,
+          "requisitos": [
+            "GEO-346",
+            "GEO-377"
+          ]
+        },
+        {
+          "codigo": "GEO-408",
+          "nombre": "Geología Histórica",
+          "uv": 4,
+          "requisitos": [
+            "GEO-364",
+            "GEO-357"
+          ]
+        },
+        {
+          "codigo": "GEO-398",
+          "nombre": "Geotectónica Global",
+          "uv": 4,
+          "requisitos": [
+            "GEO-446"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "EGE-269",
+          "nombre": "Introducción a la Economía",
+          "uv": 4,
+          "requisitos": [
+            "MM-401"
+          ]
+        },
+        {
+          "codigo": "Varios",
+          "nombre": "Campo del Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "GEO-469",
+          "nombre": "Geología de Subsuelo",
+          "uv": 4,
+          "requisitos": [
+            "GEO-388"
+          ]
+        },
+        {
+          "codigo": "GEO-459",
+          "nombre": "Cartografía Geológica, fotogeología, Senseo Remoto y SIG",
+          "uv": 4,
+          "requisitos": [
+            "GEO-255",
+            "GEO-281",
+            "GEO-408"
+          ]
+        },
+        {
+          "codigo": "GEO-479",
+          "nombre": "Geohidrología",
+          "uv": 5,
+          "requisitos": [
+            "FS-200",
+            "GEO-418"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "GEO-5510",
+          "nombre": "Geología Ambiental",
+          "uv": 4,
+          "requisitos": [
+            "GEO-479"
+          ]
+        },
+        {
+          "codigo": "AGE-2710",
+          "nombre": "Introducción a los Proyectos de Inversión",
+          "uv": 4,
+          "requisitos": [
+            "EGE-269"
+          ]
+        },
+        {
+          "codigo": "GEO-5010",
+          "nombre": "Geología de Campo",
+          "uv": 5,
+          "requisitos": [
+            "GEO-469",
+            "GEO-459"
+          ]
+        },
+        {
+          "codigo": "GEO-4810",
+          "nombre": "Geología de Honduras y Centroamérica",
+          "uv": 5,
+          "requisitos": [
+            "GEO-496",
+            "GEO-459"
+          ]
+        },
+        {
+          "codigo": "GEO-3110",
+          "nombre": "Geodinámica interna",
+          "uv": 3,
+          "requisitos": [
+            "GEO-469"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "GEO-XX11",
+          "nombre": "Optativa Formación Específica",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "GEO-XX11",
+          "nombre": "Optativa Formación Específica",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "Varios",
+          "nombre": "Campo de las Humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Seminario de Tesis",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "GEO-XX12",
+          "nombre": "Optativa Formación Específica",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "GEO-XX12",
+          "nombre": "Optativa Formación Específica",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "El bloque entre el décimo y el décimo segundo período viene rotulado 'DÉCIMO PERÍODO' por segunda vez en el PDF (error de imprenta); corresponde al décimo primer período y así se registró. El PDF no imprime totales: 57 asignaturas es el conteo de filas (incluidas las 4 optativas GEO-XX11/GEO-XX12 repetidas, el Seminario de Tesis sin código ni UV y la Práctica Profesional de 0 UV) y 230 UV es la suma de las UV impresas, sin GEO-246 Geomática ni Seminario de Tesis, cuyas casillas UV vienen en blanco (uv=null). UV por período: 21, 20, 22, 22, 23, 17 (+GEO-246 sin UV), 20, 21, 20, 21, 13 (+Seminario sin UV), 10. Duración impresa 4 años (12 períodos); la oferta académica dice 5.0 años. Requisitos con asterisco (requisitos=[], nota al pie impresa): las 4 optativas de formación específica, el Seminario de Tesis y la Práctica Profesional traen '*' en la columna Requisito; la nota dice '*Los estudiantes podrán seleccionar entre las siguientes orientaciones: Geología de Petróleo, Geología de Minas, Geología Aplicada a la Ingeniería Civil y Geotermia'. El PDF no detalla las asignaturas de cada orientación. Requisitos huérfanos: BI-211 (requisito de GEO-364 Paleontología; en el plan la biología es BI-121) y GEO-255 (requisito de GEO-459; no existe en el plan). Códigos tal como impresos: 'Varios' (optativas de campo), 'Variado' (Lenguas Extranjeras), GEO-XX11/GEO-XX12 repetidos, y códigos de 4 dígitos GEO-5510, AGE-2710, GEO-5010, GEO-4810, GEO-3110 en décimo período. GEO-292 cita el requisito como 'Geo-281' con mayúscula inicial; se registró GEO-281. DTG-223 trae la UV (4) impresa sobrepuesta al nombre. Requisitos de graduación según pág. 1: aprobar la totalidad de créditos, práctica profesional y trabajo comunitario, y realizar y aprobar una tesis de investigación. Requisito adicional según la oferta: Taller de Inducción. El PDF advierte que es una síntesis informativa y su versión oficial está en la Secretaría General, última revisión marzo 2026."
+}

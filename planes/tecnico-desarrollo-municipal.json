@@ -1,0 +1,221 @@
+{
+  "carrera": "Técnico Universitario en Desarrollo Municipal",
+  "facultad": "Ciencias Sociales",
+  "fuente_url": "https://www.unah.edu.hn/assets/UNAH/plan-de-estudios/PLAN-DE-ESTUDIO-TECNICO-DESARROLLO-MUNICIPAL.pdf",
+  "revision": "sin revisión impresa",
+  "duracion": "2 años y medio",
+  "total_asignaturas": 25,
+  "total_uv": 106,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-101",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "LM-101",
+          "nombre": "Legislación Municipal",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "IM-101",
+          "nombre": "Instituciones Municipales de Honduras",
+          "uv": 4,
+          "requisitos": [
+            "HH-101"
+          ]
+        },
+        {
+          "codigo": "LM-102",
+          "nombre": "Legislación Municipal",
+          "uv": 4,
+          "requisitos": [
+            "HH-101"
+          ]
+        },
+        {
+          "codigo": "SC-210",
+          "nombre": "Sociología Urbana-Rural",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "DM-104",
+          "nombre": "Técnicas Cuantitativas",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DS-201",
+          "nombre": "Promoción Social",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "AC-101",
+          "nombre": "Antropología Cultural",
+          "uv": 4,
+          "requisitos": [
+            "FF-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "DM-202",
+          "nombre": "Participación Ciudadana",
+          "uv": 4,
+          "requisitos": [
+            "SC-210"
+          ]
+        },
+        {
+          "codigo": "SS-103",
+          "nombre": "Técnicas de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "DM-104"
+          ]
+        },
+        {
+          "codigo": "DS-101",
+          "nombre": "Desarrollo Social",
+          "uv": 4,
+          "requisitos": [
+            "AC-101"
+          ]
+        },
+        {
+          "codigo": "DM-204",
+          "nombre": "Planificación del Desarrollo Municipal",
+          "uv": 4,
+          "requisitos": [
+            "DS-201"
+          ]
+        },
+        {
+          "codigo": "DM-205",
+          "nombre": "Seminario I",
+          "uv": 4,
+          "requisitos": [
+            "IM-101"
+          ]
+        },
+        {
+          "codigo": "DM-209",
+          "nombre": "Administración y Gestión De Recursos",
+          "uv": 4,
+          "requisitos": [
+            "LM-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "DM-206",
+          "nombre": "Desarrollo Local",
+          "uv": 4,
+          "requisitos": [
+            "DM-204"
+          ]
+        },
+        {
+          "codigo": "DM-207",
+          "nombre": "Técnicas de Organización",
+          "uv": 4,
+          "requisitos": [
+            "DM-202"
+          ]
+        },
+        {
+          "codigo": "DM-208",
+          "nombre": "Formulación de Proyectos",
+          "uv": 4,
+          "requisitos": [
+            "DM-204"
+          ]
+        },
+        {
+          "codigo": "DM-210",
+          "nombre": "Administración Municipal",
+          "uv": 4,
+          "requisitos": [
+            "DM-209"
+          ]
+        },
+        {
+          "codigo": "DM-203",
+          "nombre": "Educación Familiar",
+          "uv": 4,
+          "requisitos": [
+            "AC-101"
+          ]
+        },
+        {
+          "codigo": "DM-211",
+          "nombre": "Seminario II",
+          "uv": 4,
+          "requisitos": [
+            "DM-105"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "DM-300",
+          "nombre": "Practica Profesional",
+          "uv": 10,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "En la oferta académica de la UNAH esta carrera aparece marcada como 'No Disponible', pero el PDF oficial del plan sigue enlazado desde esa oferta. Documento VOAE de 2 páginas (formato horizontal): la pág. 1 es el perfil profesional y la pág. 2 trae la tabla completa del plan de estudios (5 períodos). Sin fecha ni revisión impresa en ninguna página (los metadatos del archivo PDF datan de 2012, pero eso no se imprime en el documento). Duración impresa: 2 años y medio; grado y título: Grado Asociado, Técnico en Desarrollo Municipal; requisitos de graduación impresos: haber finalizado el plan de estudios y presentar una monografía. Totales: el PDF no imprime total general de asignaturas ni de UV; total_asignaturas=25 (6+6+6+6+1) y total_uv=106 (24+24+24+24+10) son la suma verificada de la tabla. Totales UV impresos por período: Primer=24, Segundo=24 y Cuarto=24, que coinciden con la suma de sus filas; el Tercer período no imprime total (suma 24) y el Quinto tampoco (una sola asignatura de 10 UV). ANOMALÍAS (transcritas tal como se imprimen, sin corregir): (1) DM-211 Seminario II exige 'DM-105', código que no existe en el plan (Seminario I es DM-205, tercer período); se guardó DM-105 tal cual en requisitos. (2) DM-104 Técnicas Cuantitativas trae la celda de requisito en blanco (no dice 'Ninguno'); se registró requisitos=[]. (3) LM-101 (primer período) y LM-102 (segundo período) se imprimen ambas con el mismo nombre 'Legislación Municipal', sin numeral que las distinga, y LM-102 exige HH-101, no LM-101. (4) DM-300 Practica Profesional [sic, sin tilde] tiene requisito textual impreso 'Cuatro Períodos' (no es código de asignatura), por lo que requisitos=[] y el requisito queda anotado aquí; el PDF no indica horas de práctica. (5) Grafías conservadas: 'Administración y Gestión De Recursos' con 'De' en mayúscula y encabezado 'QUINTO PERIODO' sin tilde. Verificación: salvo el requisito huérfano DM-105 y el textual 'Cuatro Períodos', todos los códigos citados como requisito existen en el plan y pertenecen a períodos anteriores; sin códigos de asignatura duplicados."
+}

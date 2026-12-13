@@ -1,0 +1,519 @@
+{
+  "carrera": "Licenciatura en Economía Agrícola",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://www.unah.edu.hn/assets/UNAH/plan-de-estudios/CURLA-ECONOMIA-AGRICOLA-2024.pdf",
+  "revision": "última revisión marzo 2024",
+  "duracion": "4 años y medio, más 800 horas de práctica profesional",
+  "total_asignaturas": 58,
+  "total_uv": 180,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-200",
+          "nombre": "Química",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EA-102",
+          "nombre": "Introducción Economía Agrícola",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "CP-101",
+          "nombre": "Ciencias Políticas",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-114",
+          "nombre": "Matemáticas",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-214",
+          "nombre": "Pre Calculo",
+          "uv": 5,
+          "requisitos": [
+            "MM-114"
+          ]
+        },
+        {
+          "codigo": "EA-103",
+          "nombre": "Historia del pensamiento Económico",
+          "uv": 3,
+          "requisitos": [
+            "EA-102",
+            "CP-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "BT-210",
+          "nombre": "Botánica General",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "SU-301",
+          "nombre": "Edafología",
+          "uv": 4,
+          "requisitos": [
+            "QQ-200"
+          ]
+        },
+        {
+          "codigo": "MM-315",
+          "nombre": "Calculo",
+          "uv": 5,
+          "requisitos": [
+            "MM-214"
+          ]
+        },
+        {
+          "codigo": "EA-104",
+          "nombre": "Teoría Económica",
+          "uv": 3,
+          "requisitos": [
+            "EA-103"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa General",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EA-205",
+          "nombre": "Agrotecnía",
+          "uv": 4,
+          "requisitos": [
+            "BT-210",
+            "SU-301"
+          ]
+        },
+        {
+          "codigo": "EA-203",
+          "nombre": "Macroeconomía",
+          "uv": 4,
+          "requisitos": [
+            "EA-104",
+            "MM-315"
+          ]
+        },
+        {
+          "codigo": "EA-202",
+          "nombre": "Microeconomía",
+          "uv": 4,
+          "requisitos": [
+            "EA-104",
+            "MM-315"
+          ]
+        },
+        {
+          "codigo": "EA-204",
+          "nombre": "Computación I",
+          "uv": null,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa General",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "EA-206",
+          "nombre": "Sociología Rural",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "EA-214",
+          "nombre": "Producción Agrícola",
+          "uv": 5,
+          "requisitos": [
+            "EA-205"
+          ]
+        },
+        {
+          "codigo": "EA-210",
+          "nombre": "Economía Matemática",
+          "uv": 4,
+          "requisitos": [
+            "EA-202",
+            "EA-203"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "EA-207",
+          "nombre": "Production Pecuaria",
+          "uv": 5,
+          "requisitos": [
+            "EA-214"
+          ]
+        },
+        {
+          "codigo": "EA-305",
+          "nombre": "Contabilidad General",
+          "uv": 4,
+          "requisitos": [
+            "EA-210"
+          ]
+        },
+        {
+          "codigo": "EA-213",
+          "nombre": "Economía Produccion I",
+          "uv": 3,
+          "requisitos": [
+            "EA-210"
+          ]
+        },
+        {
+          "codigo": "EA-212",
+          "nombre": "Programación Lineal",
+          "uv": 2,
+          "requisitos": [
+            "EA-210"
+          ]
+        },
+        {
+          "codigo": "EA-209",
+          "nombre": "Computación II",
+          "uv": 3,
+          "requisitos": [
+            "EA-204"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa General",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "EA-215",
+          "nombre": "Desarrollo Agrícola",
+          "uv": 4,
+          "requisitos": [
+            "EA-206",
+            "EA-207"
+          ]
+        },
+        {
+          "codigo": "EA-309",
+          "nombre": "Contabilidad Agrícola",
+          "uv": 3,
+          "requisitos": [
+            "EA-305"
+          ]
+        },
+        {
+          "codigo": "EA-306",
+          "nombre": "Economía Regional",
+          "uv": 3,
+          "requisitos": [
+            "EA-203"
+          ]
+        },
+        {
+          "codigo": "EA-304",
+          "nombre": "Economía Produccion II",
+          "uv": 3,
+          "requisitos": [
+            "EA-213"
+          ]
+        },
+        {
+          "codigo": "EA-303",
+          "nombre": "Método estadísticos I",
+          "uv": 4,
+          "requisitos": [
+            "EA-212"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "EA-302",
+          "nombre": "Desarrollo Rural",
+          "uv": 3,
+          "requisitos": [
+            "EA-215"
+          ]
+        },
+        {
+          "codigo": "EA-308",
+          "nombre": "Administración Rural",
+          "uv": 4,
+          "requisitos": [
+            "EA-309"
+          ]
+        },
+        {
+          "codigo": "EA-307",
+          "nombre": "Método Estadísticos II",
+          "uv": 4,
+          "requisitos": [
+            "EA-303"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "EA-310",
+          "nombre": "Crédito Agrícola",
+          "uv": 3,
+          "requisitos": [
+            "EA-309"
+          ]
+        },
+        {
+          "codigo": "EA-315",
+          "nombre": "Formas Org. Agrícola",
+          "uv": 4,
+          "requisitos": [
+            "EA-308"
+          ]
+        },
+        {
+          "codigo": "EA-313",
+          "nombre": "Análisis y Costos E.A.",
+          "uv": 3,
+          "requisitos": [
+            "EA-309"
+          ]
+        },
+        {
+          "codigo": "EA-312",
+          "nombre": "Política Agr{cola",
+          "uv": 4,
+          "requisitos": [
+            "EA-304"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa General",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "EA-408",
+          "nombre": "Extensión Agrícola",
+          "uv": 4,
+          "requisitos": [
+            "EA-215",
+            "EA-315"
+          ]
+        },
+        {
+          "codigo": "EA-404",
+          "nombre": "Mercadeo Agrícola",
+          "uv": 3,
+          "requisitos": [
+            "EA-313"
+          ]
+        },
+        {
+          "codigo": "EA-314",
+          "nombre": "Planificación Agrícola",
+          "uv": 3,
+          "requisitos": [
+            "EA-312"
+          ]
+        },
+        {
+          "codigo": "EA-402",
+          "nombre": "Econometría",
+          "uv": 3,
+          "requisitos": [
+            "EA-307"
+          ]
+        },
+        {
+          "codigo": "EA-403",
+          "nombre": "Métodos y Tec. Invest.",
+          "uv": 3,
+          "requisitos": [
+            "EA-307"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Profesional",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "EA-409",
+          "nombre": "Mercadeo Agrícola II",
+          "uv": 3,
+          "requisitos": [
+            "EA-404"
+          ]
+        },
+        {
+          "codigo": "EA-414",
+          "nombre": "Agroindustrias",
+          "uv": 4,
+          "requisitos": [
+            "EA-314",
+            "EA-408"
+          ]
+        },
+        {
+          "codigo": "EA-405",
+          "nombre": "Análisis Pol. Precios",
+          "uv": 3,
+          "requisitos": [
+            "EA-314"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "EA-413",
+          "nombre": "Administración de RR. HH",
+          "uv": 3,
+          "requisitos": [
+            "EA-408"
+          ]
+        },
+        {
+          "codigo": "EA-410",
+          "nombre": "Evaluación de Proyectos",
+          "uv": 5,
+          "requisitos": [
+            "EA-414",
+            "EA-409",
+            "EA-405"
+          ]
+        },
+        {
+          "codigo": "EA-407",
+          "nombre": "Seminario",
+          "uv": 3,
+          "requisitos": [
+            "EA-403"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Profesional",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo tercer período",
+      "asignaturas": [
+        {
+          "codigo": "EA-412",
+          "nombre": "Practica Profesional Supervisada",
+          "uv": null,
+          "requisitos": [
+            "T:Haber finalizado el Pensum"
+          ]
+        },
+        {
+          "codigo": "EA-051",
+          "nombre": "Seminario Investigación",
+          "uv": 2,
+          "requisitos": [
+            "EA-407"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Solo se imparte en UNAH Campus Atlántida (CURLA) según la oferta. Es el PDF enlazado en la oferta académica; existe una versión '2025' indexada en feriavocacional-api.unah.edu.hn que devolvió 404 al descargarla (2026-12-13), por lo que se usó esta 2024. Sin totales impresos. UV en blanco en la tabla (uv=null): MM-114 Matemáticas, EA-204 Computación I, las Optativa General (3.º, 4.º, 6.º y 9.º período) y Optativa Profesional (10.º y 12.º), sin código ni requisito impresos. EA-412 Practica Profesional Supervisada sin UV, requisito textual 'Haber finalizado el Pensum'. Código duplicado EA-414: Agroindustrias (11.º) y Moneda y Banca (electiva). Electivas de formación profesional: EA-406 Cooperativas Agrícolas 3 (EA-315), EA-411 Economía de los Recursos 3 (EA-203), EA-415 Comercio internacional de la Produccion Agropecuaria 3 (EA-405, EA-409), EA-414 Moneda y Banca 3 (EA-310). Grafías literales: 'Production Pecuaria', 'Política Agr{cola'."
+}

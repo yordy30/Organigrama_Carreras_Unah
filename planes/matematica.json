@@ -1,0 +1,298 @@
+{
+  "carrera": "Licenciatura en Matemática",
+  "facultad": "Ciencias",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Matematica-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "4 años",
+  "total_asignaturas": 44,
+  "total_uv": 170,
+  "periodos": [
+    {
+      "nombre": "Asignaturas obligatorias",
+      "asignaturas": [
+        {
+          "codigo": "EG-101",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Asignaturas optativas",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Educación Artística o Cultura Física",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Idioma Extranjero",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Asignaturas de formación básica",
+      "asignaturas": [
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-116",
+          "nombre": "Intro. a la Computación",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-314",
+          "nombre": "Programación",
+          "uv": 3,
+          "requisitos": [
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "MM-202",
+          "nombre": "Cálculo II",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "MM-401",
+          "nombre": "Estadística",
+          "uv": 3,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "MM-411",
+          "nombre": "Ecuaciones Diferenciales",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "MM-502",
+          "nombre": "Variable Compleja",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "MM-412",
+          "nombre": "Análisis Numérico",
+          "uv": 3,
+          "requisitos": [
+            "MM-411",
+            "MM-314"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Asignaturas de formación avanzada",
+      "asignaturas": [
+        {
+          "codigo": "MM-430",
+          "nombre": "Geometría Analit. Vect.",
+          "uv": 5,
+          "requisitos": [
+            "MM-211",
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "MM-408",
+          "nombre": "Cálculo III",
+          "uv": 5,
+          "requisitos": [
+            "MM-202",
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "MM-418",
+          "nombre": "Programación II",
+          "uv": 4,
+          "requisitos": [
+            "MM-314"
+          ]
+        },
+        {
+          "codigo": "MM-420",
+          "nombre": "Matemática Discreta",
+          "uv": 4,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-415",
+          "nombre": "Ecuac. Dif. Parc.",
+          "uv": 4,
+          "requisitos": [
+            "MM-411"
+          ]
+        },
+        {
+          "codigo": "MM-435",
+          "nombre": "Procesos Estocast.",
+          "uv": 3,
+          "requisitos": [
+            "MM-401"
+          ]
+        },
+        {
+          "codigo": "MM-421",
+          "nombre": "Estruct. Alg. I",
+          "uv": 4,
+          "requisitos": [
+            "MM-211",
+            "MM-420"
+          ]
+        },
+        {
+          "codigo": "MM-423",
+          "nombre": "Algebra Lin. Num.",
+          "uv": 4,
+          "requisitos": [
+            "MM-412"
+          ]
+        },
+        {
+          "codigo": "MM-424",
+          "nombre": "Estruct. De Datos",
+          "uv": 4,
+          "requisitos": [
+            "MM-420",
+            "MM-314"
+          ]
+        },
+        {
+          "codigo": "MM-422",
+          "nombre": "Estruct. Alg. II",
+          "uv": 4,
+          "requisitos": [
+            "MM-421"
+          ]
+        },
+        {
+          "codigo": "MM-425",
+          "nombre": "Topología",
+          "uv": 4,
+          "requisitos": [
+            "MM-422"
+          ]
+        },
+        {
+          "codigo": "MM-426",
+          "nombre": "Geometría I",
+          "uv": 4,
+          "requisitos": [
+            "MM-425"
+          ]
+        },
+        {
+          "codigo": "MM-427",
+          "nombre": "Prog. Matemática",
+          "uv": 4,
+          "requisitos": [
+            "MM-423"
+          ]
+        },
+        {
+          "codigo": "MM-428",
+          "nombre": "Análisis Matem. I",
+          "uv": 4,
+          "requisitos": [
+            "MM-425"
+          ]
+        },
+        {
+          "codigo": "MM-517",
+          "nombre": "Historia de la Matemática",
+          "uv": 4,
+          "requisitos": [
+            "MM-428"
+          ]
+        },
+        {
+          "codigo": "MM-700",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "MM-517"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "El PDF no organiza el plan por períodos: lo divide en Asignaturas Obligatorias, Optativas, de Formación Básica, de Formación Avanzada y de Formación Orientada (4 orientaciones); los bloques del tronco común van en 'periodos' tal como vienen impresos. Totales impresos (pág. 1 y 2): 44 asignaturas con 170 UV. El tronco transcrito suma 35 asignaturas / 134 UV (obligatorias 4/16, optativas 4/12 sin código, básica 11/41, avanzada 16/65); cada orientación lista 9 asignaturas de 4 UV (36 UV), y 35+9=44, 134+36=170, con lo que el total impreso cuadra si se cursan las 9 de una orientación. Anomalía: el requisito impreso de MM-700 Seminario de Investigación es 'MM-517 más 8 asignaturas de la orientación respectiva' (requisito textual parcial, anotado aquí; en requisitos solo va el código MM-517), lo que sugiere 8 y no 9 asignaturas de orientación; con 8 daría 43 asignaturas / 166 UV, contra el total impreso. No se corrigió. Requisitos impresos con barra (p. ej. MM-110/111) se expandieron a códigos completos (MM-110, MM-111). Orientación Ingeniería Matemática (9, todas 4 UV): MM-511 Análisis Vectorial (MM-408); MM-512 Geometría II (MM-426); MM-516 Elemento Finito (MM-511, MM-515); MM-523 Sistemas Dinámicos I (MM-412); MM-524 Sistemas Dinámicos II (MM-523); MM-515 Ecuac. Dif. Num. (MM-412, MM-415); MM-520 Program. Mat. II (MM-427); MM-528 Análisis Matemático II (MM-428); MM-529 Espacios Normados (MM-528). Orientación Estadística (9, todas 4 UV): MM-530 Estadística II (MM-401); MM-531 Mét. Lineales (MM-422); MM-523 Sistemas Dinámicos I (MM-412); MM-532 T. de Muestreo (MM-530); MM-534 Cal. Actuarial I (MM-532); MM-536 Cal. Actuarial II (MM-534); MM-533 Modelos Lin. (MM-532); MM-535 Diseño de Experimentos (MM-533); MM-537 Teoría de Distrib. (MM-426). Orientación Informática (9, todas 4 UV): MM-523 Sistemas Dinámicos I (MM-412); MM-540 Programación Comercial (MM-420); MM-520 Programación Matemática II (MM-427); MM-541 Lengs. Formales (MM-422); MM-542 T. Base de Datos (MM-424); MM-543 Sistemas de Información (MM-542); MM-544 Redes Computacionales (MM-543); MM-546 Algebra Booleana (MM-426); MM-545 Admon. Centros de Cómputo (MM-544). Orientación Sistemas de Operaciones (9, todas 4 UV): MM-550 Optimización (MM-408); MM-531 Mét. Lineales (MM-422); MM-520 Programación Matemática II (MM-427); MM-530 Estadística II (MM-407); MM-551 Mod. de Decis. (MM-530); MM-552 Mod. de Invent. (MM-531, MM-551); MM-553 Simulación (MM-552); MM-555 Conj. Convexos (MM-426); MM-554 Prog. de Proyectos (MM-553). Anomalía: MM-530 Estadística II trae requisito MM-401 en la orientación Estadística pero MM-407 en Sistemas de Operaciones; MM-407 no existe como asignatura en ninguna parte del plan (requisito huérfano). MM-523, MM-520, MM-531 y MM-530 se repiten entre orientaciones con el mismo nombre y UV. Centros según la oferta académica: Ciudad Universitaria y Campus Cortés. El PDF advierte que es una síntesis informativa y su versión oficial está en la Secretaría General, última revisión marzo 2026."
+}

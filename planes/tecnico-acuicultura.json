@@ -1,0 +1,244 @@
+{
+  "carrera": "Técnico Universitario en Acuicultura",
+  "facultad": "Ciencias",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/C-Choluteca-Tecnico-Universitario-en-Acuicultura-2026.pdf",
+  "revision": "última revisión marzo 2025",
+  "duracion": "2 años y 1 periodo académico (7 períodos), solo en Campus Choluteca",
+  "total_asignaturas": 25,
+  "total_uv": 108,
+  "periodos": [
+    {
+      "nombre": "Primer período / primer año",
+      "asignaturas": [
+        {
+          "codigo": "MM-110",
+          "nombre": "Matematicas I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "TUA-031",
+          "nombre": "Introduccion a la Acuicultura",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TMMC-141",
+          "nombre": "Introduccion a las Ciencias Marino Costeras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-110",
+          "nombre": "Quimica General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "TUA-082",
+          "nombre": "Sistema de Produccion de Crustáceos",
+          "uv": 4,
+          "requisitos": [
+            "TUA-031"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "FS-106",
+          "nombre": "Fisica Básica",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MB-211",
+          "nombre": "Microbiología General",
+          "uv": 3,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "QQ-211",
+          "nombre": "Quimica Analítica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-110"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TUA-133",
+          "nombre": "Taller de Produccion de Crustáceos",
+          "uv": 5,
+          "requisitos": [
+            "TUA-082"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período / segundo año",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TUA-154",
+          "nombre": "Calidad de Agua",
+          "uv": 5,
+          "requisitos": [
+            "QQ-211",
+            "MB-211"
+          ]
+        },
+        {
+          "codigo": "TUA-164",
+          "nombre": "Patología Acuatica",
+          "uv": 5,
+          "requisitos": [
+            "MB-211",
+            "TUA-031"
+          ]
+        },
+        {
+          "codigo": "TUA-174",
+          "nombre": "Equipos e Instrumentos de Medicion Acuicola",
+          "uv": 4,
+          "requisitos": [
+            "TUA-031",
+            "FS-106"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "TUA-185",
+          "nombre": "Sistema de Produccion de Peces",
+          "uv": 4,
+          "requisitos": [
+            "TUA-031"
+          ]
+        },
+        {
+          "codigo": "TUA-195",
+          "nombre": "Sistemas de Buenas Prácticas Acuícolas",
+          "uv": 3,
+          "requisitos": [
+            "TUA-154"
+          ]
+        },
+        {
+          "codigo": "TMMC-123",
+          "nombre": "Zoología aplicada al medio acuático",
+          "uv": 4,
+          "requisitos": [
+            "TMMC-141",
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TUA-226",
+          "nombre": "Gestión y Manejo de Fincas",
+          "uv": 4,
+          "requisitos": [
+            "TUA-082",
+            "TUA-154",
+            "TUA-164",
+            "TUA-185"
+          ]
+        },
+        {
+          "codigo": "TUA-236",
+          "nombre": "Taller de Producción de Peces",
+          "uv": 5,
+          "requisitos": [
+            "TUA-185"
+          ]
+        },
+        {
+          "codigo": "TUA-246",
+          "nombre": "Taller de Buenas Practicas Acuicolas",
+          "uv": 5,
+          "requisitos": [
+            "TUA-195"
+          ]
+        },
+        {
+          "codigo": "TUA-256",
+          "nombre": "Estadística aplicada a la Acuicultura",
+          "uv": 4,
+          "requisitos": [
+            "MM-110",
+            "MM-111",
+            "TUA-082",
+            "TUA-185"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Práctica Supervisada 400 horas",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Carrera de centro regional: solo Campus Choluteca. Totales por período impresos (18, 18, 21, 18, 15, 18) cuadran con las filas; el PDF no imprime total general: 25 asignaturas codificadas / 108 CA es la suma. La Práctica Supervisada de 400 horas (séptimo período, requisito textual 'Haber aprobado todos los espacios de aprendizaje de la carrera', requisitos=[]) va como registro extra sin código ni CA, fuera del conteo. El archivo enlazado en la oferta se llama ...-2026.pdf pero la revisión impresa en el PDF es marzo 2025; se registró la impresa. Nombres transcritos con la ortografía del PDF (varias palabras sin tilde: Matematicas, Introduccion, Quimica, Fisica, Produccion, Acuatica, Medicion). Todo requisito codificado existe en el plan. El PDF advierte que es una síntesis informativa y su versión oficial está en la Secretaría General."
+}

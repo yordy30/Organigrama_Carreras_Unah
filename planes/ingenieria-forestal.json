@@ -1,0 +1,605 @@
+{
+  "carrera": "Ingeniería Forestal",
+  "facultad": "Ingeniería",
+  "fuente_url": "https://www.unah.edu.hn/assets/UNAH/plan-de-estudios/CURLA-Ingenieria-Forestal-2024.pdf",
+  "revision": "última revisión marzo 2024",
+  "duracion": "5 años",
+  "total_asignaturas": 67,
+  "total_uv": 228,
+  "periodos": [
+    {
+      "nombre": "Primer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemáticas",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-103",
+          "nombre": "Química General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Ingles I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-221",
+          "nombre": "Química Orgánica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-103"
+          ]
+        },
+        {
+          "codigo": "EO-025",
+          "nombre": "Redacción General",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "AIA-211",
+          "nombre": "Dibujo",
+          "uv": 2,
+          "requisitos": [
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-201",
+          "nombre": "Calculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-111",
+            "MM-110"
+          ]
+        },
+        {
+          "codigo": "QQ-201",
+          "nombre": "Química Analítica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-103",
+            "MM-110"
+          ]
+        },
+        {
+          "codigo": "SI-211",
+          "nombre": "Introducción a las CC Forestales",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "FS-100",
+          "nombre": "Física General",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "AIA-310",
+          "nombre": "Topografía",
+          "uv": 5,
+          "requisitos": [
+            "AIA-211"
+          ]
+        },
+        {
+          "codigo": "SL-212",
+          "nombre": "Edafología",
+          "uv": 4,
+          "requisitos": [
+            "QQ-201"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DI-210",
+          "nombre": "Botánica General",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Deporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "MA-210",
+          "nombre": "Dasometría",
+          "uv": 4,
+          "requisitos": [
+            "SI-211",
+            "AIA-310"
+          ]
+        },
+        {
+          "codigo": "SI-221",
+          "nombre": "Climatología",
+          "uv": 3,
+          "requisitos": [
+            "FS-100"
+          ]
+        },
+        {
+          "codigo": "SI-231",
+          "nombre": "Fisiología de Arboles",
+          "uv": 4,
+          "requisitos": [
+            "DI-210",
+            "QQ-221"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "SI-212",
+          "nombre": "Dendrología",
+          "uv": 4,
+          "requisitos": [
+            "SI-211",
+            "DI-210"
+          ]
+        },
+        {
+          "codigo": "ID-211",
+          "nombre": "Anatomía de la Madera",
+          "uv": 3,
+          "requisitos": [
+            "SI-231"
+          ]
+        },
+        {
+          "codigo": "APA-315",
+          "nombre": "Biometría I",
+          "uv": 4,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "EAE-136",
+          "nombre": "Introducción a CC de la computación",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "SI-232",
+          "nombre": "Ecología General",
+          "uv": 4,
+          "requisitos": [
+            "SI-212"
+          ]
+        },
+        {
+          "codigo": "SI-434",
+          "nombre": "Manejo y conservación de Suelos",
+          "uv": 4,
+          "requisitos": [
+            "SL-212"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "MA-230",
+          "nombre": "Control de Incendios Forestales",
+          "uv": 3,
+          "requisitos": [
+            "SI-221"
+          ]
+        },
+        {
+          "codigo": "MA-311",
+          "nombre": "Fotointerpretación",
+          "uv": 4,
+          "requisitos": [
+            "MA-210"
+          ]
+        },
+        {
+          "codigo": "ID-312",
+          "nombre": "Prop. Físico Mecánica de la Madera",
+          "uv": 3,
+          "requisitos": [
+            "ID-211"
+          ]
+        },
+        {
+          "codigo": "APA-320",
+          "nombre": "Biometría II",
+          "uv": 4,
+          "requisitos": [
+            "APA-315"
+          ]
+        },
+        {
+          "codigo": "SI-313",
+          "nombre": "Plagas y Enfermedades Forestales",
+          "uv": 5,
+          "requisitos": [
+            "SI-231",
+            "SI-232"
+          ]
+        },
+        {
+          "codigo": "SI-333",
+          "nombre": "Hidrología Forestal",
+          "uv": 3,
+          "requisitos": [
+            "SI-232",
+            "APA-315"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "SI-314",
+          "nombre": "Vivero y Propagación de Plantas",
+          "uv": 3,
+          "requisitos": [
+            "SI-313"
+          ]
+        },
+        {
+          "codigo": "SI-315",
+          "nombre": "Ecología y Silvicultura de Coníferas",
+          "uv": 4,
+          "requisitos": [
+            "SI-313",
+            "SI-232"
+          ]
+        },
+        {
+          "codigo": "MA-340",
+          "nombre": "Economía Forestal",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SI-100",
+          "nombre": "Seminario I",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "MA-312",
+          "nombre": "Inventarios Forestales",
+          "uv": 4,
+          "requisitos": [
+            "MA-311",
+            "APA-315"
+          ]
+        },
+        {
+          "codigo": "MA-320",
+          "nombre": "Caminos y Puentes Forestales",
+          "uv": 3,
+          "requisitos": [
+            "MA-311"
+          ]
+        },
+        {
+          "codigo": "ID-321",
+          "nombre": "Aserraderos",
+          "uv": 4,
+          "requisitos": [
+            "ID-312"
+          ]
+        },
+        {
+          "codigo": "MA-331",
+          "nombre": "Extensión Forestal",
+          "uv": 3,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "SI-316",
+          "nombre": "Ecología y Silvicultura de Latifoliados",
+          "uv": 4,
+          "requisitos": [
+            "SI-315"
+          ]
+        },
+        {
+          "codigo": "MA-341",
+          "nombre": "Finanzas y Valuación Forestal",
+          "uv": 3,
+          "requisitos": [
+            "MA-340"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período / Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "ID-322",
+          "nombre": "Secado y Preservación de la Madera",
+          "uv": 3,
+          "requisitos": [
+            "ID-321"
+          ]
+        },
+        {
+          "codigo": "MA-432",
+          "nombre": "Políticas y Legislación de los RRNN",
+          "uv": 3,
+          "requisitos": [
+            "MA-331"
+          ]
+        },
+        {
+          "codigo": "SI-417",
+          "nombre": "Mejoramiento Genético Forestal",
+          "uv": 3,
+          "requisitos": [
+            "SI-315",
+            "APA-320"
+          ]
+        },
+        {
+          "codigo": "MA-421",
+          "nombre": "Aprovechamiento Forestal",
+          "uv": 4,
+          "requisitos": [
+            "MA-312",
+            "MA-320"
+          ]
+        },
+        {
+          "codigo": "MA-423",
+          "nombre": "Organización y Administración de Pequeñas Empresas",
+          "uv": 3,
+          "requisitos": [
+            "MA-341"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "MA-422",
+          "nombre": "Formulación y Evaluación de Proyectos Forestales",
+          "uv": 3,
+          "requisitos": [
+            "MA-341"
+          ]
+        },
+        {
+          "codigo": "MA-443",
+          "nombre": "Productos No Maderables del Bosque",
+          "uv": 3,
+          "requisitos": [
+            "MA-421"
+          ]
+        },
+        {
+          "codigo": "MA-300",
+          "nombre": "Practica Integrada",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período / Quinto año",
+      "asignaturas": [
+        {
+          "codigo": "ID-200",
+          "nombre": "Seminario II",
+          "uv": null,
+          "requisitos": []
+        },
+        {
+          "codigo": "SI-435",
+          "nombre": "Agrotecnia",
+          "uv": 3,
+          "requisitos": [
+            "SI-434"
+          ]
+        },
+        {
+          "codigo": "SI-436",
+          "nombre": "Agroforestería",
+          "uv": 3,
+          "requisitos": [
+            "SI-434"
+          ]
+        },
+        {
+          "codigo": "ID-423",
+          "nombre": "Elaboración de la madera",
+          "uv": 3,
+          "requisitos": [
+            "ID-322"
+          ]
+        },
+        {
+          "codigo": "ID-424",
+          "nombre": "Industria Secundarias de la madera",
+          "uv": 3,
+          "requisitos": [
+            "ID-322"
+          ]
+        },
+        {
+          "codigo": "SI-437",
+          "nombre": "Planificación y Uso de la tierra",
+          "uv": 3,
+          "requisitos": [
+            "SI-333",
+            "MA-422"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo tercer período",
+      "asignaturas": [
+        {
+          "codigo": "MA-445",
+          "nombre": "Desarrollo Rural",
+          "uv": 3,
+          "requisitos": [
+            "MA-422",
+            "MA-423"
+          ]
+        },
+        {
+          "codigo": "SI-538",
+          "nombre": "Ordenación de Cuencas Hidrog.",
+          "uv": 3,
+          "requisitos": [
+            "MA-432",
+            "SI-437"
+          ]
+        },
+        {
+          "codigo": "MA-544",
+          "nombre": "Planificación y Manejo de áreas silvestres",
+          "uv": 3,
+          "requisitos": [
+            "MA-432",
+            "SI-437"
+          ]
+        },
+        {
+          "codigo": "ID-425",
+          "nombre": "Diseño y Construcciones de estructuras de madera",
+          "uv": 3,
+          "requisitos": [
+            "ID-424"
+          ]
+        },
+        {
+          "codigo": "MA-546",
+          "nombre": "Ordenación de Bosques",
+          "uv": 5,
+          "requisitos": [
+            "MA-421",
+            "SI-437"
+          ]
+        },
+        {
+          "codigo": "MA-400",
+          "nombre": "Seminario III",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "ID-420",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "Documento VOAE de 2 páginas (perfil y plan de Ingeniería Forestal - CURLA, Centro Regional Universitario del Litoral Atlántico / UNAH Campus Atlántida); tabla del plan en la página 2. Es el PDF enlazado como 'Descargar Plan de estudios' en la oferta académica oficial https://www.unah.edu.hn/oferta-academica/carrera/46 y el más reciente localizado en dominios unah.edu.hn (anteriores: revisión 2022 en www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Ingenieria-Forestal-2022.pdf y revisión marzo 2015). Grado: Licenciatura; título a obtener: Ingeniero Forestal; ingreso: 827 puntos en la Prueba de Aptitud Académica.",
+    "Texto impreso: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General última revisión marzo 2024'.",
+    "Totales impresos al final de la tabla: 67 Asignaturas / 228 U.V.; requisitos de graduación (pág. 1): aprobar 67 asignaturas y Práctica Profesional Supervisada de 800 horas o tesis. La PPS no aparece como asignatura ni período en la tabla (por eso no se añadió como fila: el conteo de la tabla ya da las 67 impresas).",
+    "Verificación: conteo por período 6+3+6+6+3+6+6+4+6+5+3+6+6+1 = 67 asignaturas, coincide con el total impreso. Suma de UV impresas por período: I=26, II=12, III=21, IV=25, V=11, VI=21, VII=22, VIII=11, IX=21, X=16, XI=6, XII=15, XIII=17, XIV=4; total 228 UV, coincide con el total impreso (las tres asignaturas sin UV impresa aportan 0 a la suma).",
+    "Sin UV impresa (uv=null, sin inventar valor): MA-300 Practica Integrada, ID-200 Seminario II y MA-400 Seminario III. SI-100 Seminario I sí trae UV impresa: 0.",
+    "Deporte (cuarto período, 3 UV): sin código ni requisito impresos; se registró codigo='' y requisitos=[] por ausencia, no porque el PDF diga 'Ninguno'.",
+    "Requisitos textuales (no códigos), registrados con requisitos=[] y transcritos aquí: MA-340 Economía Forestal: 'Haber aprob 100 u.v (11 clases forestales)'; SI-100 Seminario I: 'Haber aprobado el VII periodo (8 clases del Depto de Silvicultura)'; MA-300 Practica Integrada: 'Haber Aprob X Periodo'; ID-200 Seminario II: 'Haber Aprob XI Periodo (4 clases del Depto de Industrias Forestales)' [impreso con errata 'Industrias Fores )tales)']; MA-400 Seminario III: 'Haber aprobado todas las asignaturas hasta el XII Periodo (12 clases del Depto. de Manejo Forestal)'; ID-420 Seminario de Investigación: 'Egresado o cursando últimas asignaturas'.",
+    "Normalizaciones de códigos de requisito con errata de impresión: APA-315 trae requisito 'MM.201' -> MM-201; SI-232 trae requisito 'SI-.212' -> SI-212. Ambos códigos normalizados existen en el plan.",
+    "Grafías conservadas tal como impresas: 'Ingles I', 'Calculo I', 'Fisiología de Arboles', 'Practica Integrada', 'Industria Secundarias de la madera', 'Ordenación de Cuencas Hidrog.', 'Prop. Físico Mecánica de la Madera', 'Introducción a las CC Forestales' y 'Introducción a CC de la computación'. Encabezados de período impresos sin acento en 'SEPTIMO'/'DECIMO'; se registraron con acento y capitalización normal.",
+    "Verificación de requisitos: todos los códigos citados como requisito existen como asignatura en el plan; sin requisitos huérfanos, sin duplicados de código (salvo el código vacío de Deporte) y sin autorreferencias. Anomalía: SI-232 Ecología General (sexto período) trae como requisito SI-212 Dendrología, que está en el mismo sexto período (único requisito que no pertenece a un período anterior); se transcribe tal como impreso."
+  ]
+}

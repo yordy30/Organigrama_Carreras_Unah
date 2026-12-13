@@ -1,0 +1,264 @@
+{
+  "carrera": "Técnico Universitario en Tecnología de Alimentos",
+  "facultad": "Ingeniería",
+  "fuente_url": "https://itst.unah.edu.hn/assets/Uploads/Tecnologia-de-Alimentos2.pdf",
+  "revision": "última revisión marzo 2024",
+  "duracion": "2 años y 1 período",
+  "total_asignaturas": 28,
+  "total_uv": 117,
+  "periodos": [
+    {
+      "nombre": "Primer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "MM-112",
+          "nombre": "Matemáticas",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-110",
+          "nombre": "Química General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TTA-041",
+          "nombre": "Introducción a la Tecnología de Alimentos",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "QQ-221",
+          "nombre": "Química Orgánica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-110"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-212",
+          "nombre": "Precálculo",
+          "uv": 5,
+          "requisitos": [
+            "MM-112"
+          ]
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "MB-113",
+          "nombre": "Microbiología General",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "MM-320",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-212"
+          ]
+        },
+        {
+          "codigo": "QQ-533",
+          "nombre": "Bioquímica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-221"
+          ]
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "FS-104",
+          "nombre": "Física General",
+          "uv": 4,
+          "requisitos": [
+            "MM-320"
+          ]
+        },
+        {
+          "codigo": "MB-114",
+          "nombre": "Microbiología de Alimentos",
+          "uv": 4,
+          "requisitos": [
+            "MB-113"
+          ]
+        },
+        {
+          "codigo": "TTA-174",
+          "nombre": "Calidad e Inocuidad",
+          "uv": 4,
+          "requisitos": [
+            "QQ-533",
+            "TTA-041"
+          ]
+        },
+        {
+          "codigo": "TTA-184",
+          "nombre": "Principios de Nutrición y Dietética",
+          "uv": 4,
+          "requisitos": [
+            "QQ-533"
+          ]
+        },
+        {
+          "codigo": "TTA-194",
+          "nombre": "Operaciones Unitarias de la Industria alimentaria",
+          "uv": 4,
+          "requisitos": [
+            "QQ-533",
+            "MM-320"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "TTA-205",
+          "nombre": "Procesamiento de Alimentos",
+          "uv": 4,
+          "requisitos": [
+            "TTA-174"
+          ]
+        },
+        {
+          "codigo": "TTA-215",
+          "nombre": "Análisis de Alimentos",
+          "uv": 5,
+          "requisitos": [
+            "QQ-533",
+            "TTA-174",
+            "MB-113"
+          ]
+        },
+        {
+          "codigo": "TTA-225",
+          "nombre": "Métodos y Técnicas de Investigación",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TTA-246",
+          "nombre": "Tecnología de Alimentos",
+          "uv": 5,
+          "requisitos": [
+            "TTA-194",
+            "TTA-205"
+          ]
+        },
+        {
+          "codigo": "TTA-256",
+          "nombre": "Tecnología de cereales, legumbres y oleaginosas",
+          "uv": 5,
+          "requisitos": [
+            "TTA-194",
+            "TTA-205"
+          ]
+        },
+        {
+          "codigo": "TTA-266",
+          "nombre": "Tecnología de Azúcares, Frutas y Hortalizas",
+          "uv": 5,
+          "requisitos": [
+            "TTA-194",
+            "TTA-205"
+          ]
+        },
+        {
+          "codigo": "TTA-276",
+          "nombre": "Taller de Emprendeduría",
+          "uv": 5,
+          "requisitos": [
+            "TTA-215",
+            "TTA-205",
+            "TTA-225"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": null,
+          "nombre": "Práctica Profesional Supervisada de 400 horas",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "PDF VOAE oficial más reciente localizado en dominios unah.edu.hn (título interno 'CURC Tecnología de Alimentos 2024'); disponible en el Centro Universitario Regional del Centro (CURC) según la página 1, que indica que el documento hace referencia a la Reforma I de la carrera. Texto impreso: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General última revisión marzo 2024'.",
+    "La columna de créditos se encabeza 'C.A' (Créditos Académicos); los valores se registraron como uv. Totales impresos: Numero de Espacios de Aprendizaje 27; Créditos Académicos 117. Verificación: 27 asignaturas con código (5+5+4+5+4+4) y suma 21+22+17+20+17+20=117, coincide con lo impreso.",
+    "Práctica Profesional Supervisada de 400 horas: viene en el séptimo período sin código ni C.A, con requisito textual 'Haber completado el 100% el pensum académico' (requisitos=[] por no ser códigos). Se incluyó como fila con codigo y uv en null; por eso total_asignaturas=28 cuenta esa fila además de los 27 espacios impresos, y total_uv=117 excluye la práctica.",
+    "Verificación de requisitos: todos los códigos citados como requisito existen como asignatura en la tabla.",
+    "Grafías conservadas tal como impresas: 'Numero de Espacios de Aprendizaje' (sin acento), 'Taller de Emprendeduría' y 'Operaciones Unitarias de la Industria alimentaria' (minúscula). Grado académico impreso: Tecnólogo; título: Técnico Universitario en Tecnología de Alimentos."
+  ]
+}

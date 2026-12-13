@@ -1,0 +1,483 @@
+{
+  "carrera": "Licenciatura en Informática Administrativa",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Informatica-Administrativa-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "12 períodos (oferta: 4.5 años)",
+  "total_asignaturas": 51,
+  "total_uv": 206,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DET-175",
+          "nombre": "Métodos Cuantitativos I",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DIA-012",
+          "nombre": "Introducción a la Informática",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "DIA-282",
+          "nombre": "Lógica Computacional",
+          "uv": 4,
+          "requisitos": [
+            "FF-101",
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "DET-280",
+          "nombre": "Métodos Cuantitativos II",
+          "uv": 5,
+          "requisitos": [
+            "DET-175"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "IN-101",
+          "nombre": "Nivel de Lengua I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DIA-023",
+          "nombre": "Arquitectura de Hardware",
+          "uv": 4,
+          "requisitos": [
+            "DIA-012",
+            "DIA-282"
+          ]
+        },
+        {
+          "codigo": "DIA-033",
+          "nombre": "Metodología de la Programación",
+          "uv": 4,
+          "requisitos": [
+            "DIA-012",
+            "DIA-282"
+          ]
+        },
+        {
+          "codigo": "DET-385",
+          "nombre": "Métodos Cuantitativos III",
+          "uv": 5,
+          "requisitos": [
+            "DET-280"
+          ]
+        },
+        {
+          "codigo": "CPE-0304",
+          "nombre": "Contabilidad Financiera I",
+          "uv": 4,
+          "requisitos": [
+            "DET-280"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DIA-044",
+          "nombre": "Programación Básica",
+          "uv": 4,
+          "requisitos": [
+            "DIA-033",
+            "DIA-023"
+          ]
+        },
+        {
+          "codigo": "CE-020",
+          "nombre": "Principios de Economía",
+          "uv": 4,
+          "requisitos": [
+            "DET-385"
+          ]
+        },
+        {
+          "codigo": "CE-065",
+          "nombre": "Estadística Económica I",
+          "uv": 5,
+          "requisitos": [
+            "DIA-023",
+            "CPE-0304"
+          ]
+        },
+        {
+          "codigo": "CPE-0505",
+          "nombre": "Contabilidad Financiera II",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0304"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "EO-021, 025-027",
+          "nombre": "Campo de las Humanidades (Optativas)",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "DIA-295",
+          "nombre": "Estructura de Datos",
+          "uv": 4,
+          "requisitos": [
+            "DIA-044"
+          ]
+        },
+        {
+          "codigo": "DIA-106",
+          "nombre": "Base de Datos I",
+          "uv": 4,
+          "requisitos": [
+            "DIA-044"
+          ]
+        },
+        {
+          "codigo": "CE-106",
+          "nombre": "Estadística Económica II",
+          "uv": 5,
+          "requisitos": [
+            "CE-065"
+          ]
+        },
+        {
+          "codigo": "CF-110",
+          "nombre": "Finanzas de Empresas",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0505",
+            "CE-065"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "DIA-148",
+          "nombre": "Redes de Computadoras I",
+          "uv": 4,
+          "requisitos": [
+            "DIA-106"
+          ]
+        },
+        {
+          "codigo": "DIA-065",
+          "nombre": "Programación Intermedia",
+          "uv": 4,
+          "requisitos": [
+            "DIA-106",
+            "DIA-295"
+          ]
+        },
+        {
+          "codigo": "DIA-075",
+          "nombre": "Sistemas Operativos I",
+          "uv": 4,
+          "requisitos": [
+            "DIA-295"
+          ]
+        },
+        {
+          "codigo": "DIA-137",
+          "nombre": "Base de Datos II",
+          "uv": 4,
+          "requisitos": [
+            "DIA-295",
+            "DIA-106"
+          ]
+        },
+        {
+          "codigo": "CE-094",
+          "nombre": "Métodos y Técnicas de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "CE-106",
+            "DIA-295"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "DIA-179",
+          "nombre": "Redes de Computadoras II",
+          "uv": 4,
+          "requisitos": [
+            "DIA-148"
+          ]
+        },
+        {
+          "codigo": "DIA-086",
+          "nombre": "Programación Avanzada",
+          "uv": 4,
+          "requisitos": [
+            "DIA-065",
+            "DIA-137"
+          ]
+        },
+        {
+          "codigo": "DIA-096",
+          "nombre": "Sistemas Operativos II",
+          "uv": 4,
+          "requisitos": [
+            "DIA-075"
+          ]
+        },
+        {
+          "codigo": "AGE-102",
+          "nombre": "Administración",
+          "uv": 4,
+          "requisitos": [
+            "CE-094"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "DIA-127",
+          "nombre": "Arquitectura de Software I",
+          "uv": 4,
+          "requisitos": [
+            "DIA-086",
+            "DIA-096"
+          ]
+        },
+        {
+          "codigo": "DIA-117",
+          "nombre": "Programación Aplicada",
+          "uv": 4,
+          "requisitos": [
+            "DIA-086"
+          ]
+        },
+        {
+          "codigo": "DIA-168",
+          "nombre": "Gestión del Capital Humano de TI y del Conocimiento",
+          "uv": 4,
+          "requisitos": [
+            "DIA-179",
+            "AGE-102"
+          ]
+        },
+        {
+          "codigo": "RR-150–192",
+          "nombre": "Arte y Deporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "DIA-158",
+          "nombre": "Arquitectura de Software II",
+          "uv": 4,
+          "requisitos": [
+            "DIA-127",
+            "DIA-117"
+          ]
+        },
+        {
+          "codigo": "DIA-309",
+          "nombre": "Negocios Electrónicos",
+          "uv": 4,
+          "requisitos": [
+            "DIA-127",
+            "DIA-117"
+          ]
+        },
+        {
+          "codigo": "AGE-286",
+          "nombre": "Creatividad e Innovación Empresarial",
+          "uv": 4,
+          "requisitos": [
+            "AGE-102"
+          ]
+        },
+        {
+          "codigo": "DIA-199",
+          "nombre": "Políticas Públicas y Gobierno de TI",
+          "uv": 4,
+          "requisitos": [
+            "DIA-168"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "DIA-310",
+          "nombre": "Arquitectura de Software III",
+          "uv": 4,
+          "requisitos": [
+            "DIA-158"
+          ]
+        },
+        {
+          "codigo": "DIA-231",
+          "nombre": "Tendencias Tecnológicas",
+          "uv": 4,
+          "requisitos": [
+            "DIA-309"
+          ]
+        },
+        {
+          "codigo": "DIA-320",
+          "nombre": "Seguridad Informática I",
+          "uv": 4,
+          "requisitos": [
+            "DIA-179",
+            "DIA-199"
+          ]
+        },
+        {
+          "codigo": "AGE-337",
+          "nombre": "Generación de Negocios",
+          "uv": 4,
+          "requisitos": [
+            "AGE-286",
+            "DIA-309"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "DIA-189",
+          "nombre": "Arquitectura de Software IV",
+          "uv": 4,
+          "requisitos": [
+            "DIA-310",
+            "DIA-231"
+          ]
+        },
+        {
+          "codigo": "DIA-261",
+          "nombre": "Gestión de Proyectos Informáticos",
+          "uv": 4,
+          "requisitos": [
+            "DIA-231"
+          ]
+        },
+        {
+          "codigo": "DIA-331",
+          "nombre": "Seguridad Informática II",
+          "uv": 4,
+          "requisitos": [
+            "DIA-320"
+          ]
+        },
+        {
+          "codigo": "DIA-241",
+          "nombre": "Auditoría en Informática",
+          "uv": 4,
+          "requisitos": [
+            "DIA-320"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "DIA-220",
+          "nombre": "Aseguramiento de la Calidad de Sistemas de TI",
+          "uv": 4,
+          "requisitos": [
+            "DIA-189"
+          ]
+        },
+        {
+          "codigo": "DIA-271",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "DIA-189",
+            "DIA-261",
+            "DIA-331",
+            "DIA-241"
+          ]
+        },
+        {
+          "codigo": "DIA-210",
+          "nombre": "Gerencia Informática",
+          "uv": 4,
+          "requisitos": [
+            "DIA-261",
+            "DIA-331"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Totales impresos: TOTAL CRÉDITOS ACADÉMICOS 206, TOTAL Espacios de Aprendizaje (EMAS) 51; subtotales por período 16+17+21+21+20+20+16+15+16+16+16+12=206 y conteo 51, cuadra. Créditos en CA registrados como uv. Optativas Humanidades código impreso 'EO-021, 025-027' (opciones EO-021 Técnicas de Lectura, EO-025 Redacción General, EO-026 Literatura Hondureña, EO-027 Ortografía); Ciencias Naturales optativas listadas: BI-130, AN-111, FS-001, AQA-111, CTE-111, CTE-112, CTE-113 (BI-130 ya es asignatura del primer período). Requisitos de graduación adicionales impresos: certificación de Diplomado en Inglés (4 módulos) y certificación académica de campo afín (mín. 150 h). Sin período de práctica en la tabla."
+}

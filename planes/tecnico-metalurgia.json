@@ -1,0 +1,255 @@
+{
+  "carrera": "Técnico Universitario en Metalurgia",
+  "facultad": "Ciencias",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Metalurgia-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "2 años y medio (6 períodos)",
+  "total_asignaturas": 28,
+  "total_uv": 100,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-100",
+          "nombre": "Química Fundamental",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "CME-011",
+          "nombre": "Introducción a la Ciencia de los Materiales I",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "CME-022",
+          "nombre": "Introducción a la Ciencia de los Materiales II",
+          "uv": 2,
+          "requisitos": [
+            "CME-011",
+            "QQ-100"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FS-100",
+          "nombre": "Física General I",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "CME-033",
+          "nombre": "Experimentos de Estudios de Materiales I",
+          "uv": 4,
+          "requisitos": [
+            "CME-022"
+          ]
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "DQ-101",
+          "nombre": "Dibujo I",
+          "uv": 2,
+          "requisitos": [
+            "MM-110"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "CME-044",
+          "nombre": "Tratamientos Térmicos",
+          "uv": 4,
+          "requisitos": [
+            "FS-100",
+            "CME-033"
+          ]
+        },
+        {
+          "codigo": "CME-054",
+          "nombre": "Diagrama de fase",
+          "uv": 4,
+          "requisitos": [
+            "CME-033"
+          ]
+        },
+        {
+          "codigo": "CME-064",
+          "nombre": "Experimentos de Estudios de Materiales II",
+          "uv": 4,
+          "requisitos": [
+            "CME-033"
+          ]
+        },
+        {
+          "codigo": "CME-074",
+          "nombre": "Microscopio Electrónico",
+          "uv": 2,
+          "requisitos": [
+            "IN-102"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "CME-085",
+          "nombre": "Deformación",
+          "uv": 4,
+          "requisitos": [
+            "CME-054"
+          ]
+        },
+        {
+          "codigo": "CME-095",
+          "nombre": "Tratamiento Superficial",
+          "uv": 4,
+          "requisitos": [
+            "CME-044"
+          ]
+        },
+        {
+          "codigo": "CME-105",
+          "nombre": "Experimentos de Estudios de Materiales III",
+          "uv": 4,
+          "requisitos": [
+            "CME-064"
+          ]
+        },
+        {
+          "codigo": "CME-115",
+          "nombre": "Espectrómetro de Plasma",
+          "uv": 2,
+          "requisitos": [
+            "CME-074"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "CME-126",
+          "nombre": "Seminario de Investigación",
+          "uv": 3,
+          "requisitos": [
+            "CME-085",
+            "CME-095",
+            "CME-105",
+            "CME-115"
+          ]
+        },
+        {
+          "codigo": "CME-136",
+          "nombre": "Estado Sólido",
+          "uv": 2,
+          "requisitos": [
+            "CME-0115"
+          ]
+        },
+        {
+          "codigo": "CME-146",
+          "nombre": "Procesos de Fabricación",
+          "uv": 2,
+          "requisitos": [
+            "CME-085",
+            "CME-105",
+            "CME-095"
+          ]
+        },
+        {
+          "codigo": "AGE-102",
+          "nombre": "Administración I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "El PDF no imprime totales: 28 asignaturas / 100 UV es la suma de la tabla. UV por período: 20, 18, 19, 18, 14, 11. Anomalías de código tal como impresas: 'MM211' sin guion (Vectores y Matrices, segundo período) y requisito 'CME-0115' de CME-136 Estado Sólido, código que no existe en el plan (parece errata por CME-115 Espectrómetro de Plasma; requisito huérfano, no se corrigió). La práctica profesional aparece solo en requisitos de graduación de la pág. 1 ('Dos ejemplares del informe de práctica profesional'), sin período ni UV en la tabla. Grado impreso: Asociado. El PDF advierte que es una síntesis informativa y su versión oficial está en la Secretaría General, última revisión marzo 2026."
+}

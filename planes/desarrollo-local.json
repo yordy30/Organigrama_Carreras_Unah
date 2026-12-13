@@ -1,0 +1,391 @@
+{
+  "carrera": "Licenciatura en Desarrollo Local",
+  "facultad": "Ciencias Sociales",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Desarrollo-Local-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "4 años y medio (9 períodos); salida lateral: Técnico en Desarrollo Local, 2 años y medio (primeros 5 períodos)",
+  "total_asignaturas": 47,
+  "total_uv": 195,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AN-101",
+          "nombre": "Antropología General",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "LM-101",
+          "nombre": "Legislación Municipal I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "SC-210",
+          "nombre": "Sociología Rural y Urbana",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AC-101",
+          "nombre": "Antropología Cultural Local",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DM-207",
+          "nombre": "Técnicas de Organización y Capacitación para el Desarrollo Local",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "LM-102",
+          "nombre": "Legislación Municipal II",
+          "uv": 4,
+          "requisitos": [
+            "LM-101"
+          ]
+        },
+        {
+          "codigo": "IM-101",
+          "nombre": "Marco Institucional Municipal",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DM-104",
+          "nombre": "Técnicas Cuantitativas de Investigación",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "DS-201",
+          "nombre": "Teorías del Desarrollo Humano",
+          "uv": 4,
+          "requisitos": [
+            "AC-101",
+            "SC-210"
+          ]
+        },
+        {
+          "codigo": "DM-203",
+          "nombre": "Educación Familiar y Desarrollo Sustentable",
+          "uv": 4,
+          "requisitos": [
+            "AC-101"
+          ]
+        },
+        {
+          "codigo": "DS-101",
+          "nombre": "Promoción Municipal Local",
+          "uv": 4,
+          "requisitos": [
+            "AC-101"
+          ]
+        },
+        {
+          "codigo": "DM-209",
+          "nombre": "Administración y Gestión de Recursos",
+          "uv": 4,
+          "requisitos": [
+            "LM-102"
+          ]
+        },
+        {
+          "codigo": "DM-205",
+          "nombre": "Seminario I: Descentralización y Autonomía Municipal",
+          "uv": 4,
+          "requisitos": [
+            "IM-101"
+          ]
+        },
+        {
+          "codigo": "SS-103",
+          "nombre": "Técnicas de Investigación en Desarrollo Local I",
+          "uv": 4,
+          "requisitos": [
+            "DM-104"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "DM-204",
+          "nombre": "Planificación del Desarrollo Humano Local",
+          "uv": 4,
+          "requisitos": [
+            "DS-201"
+          ]
+        },
+        {
+          "codigo": "DM-202",
+          "nombre": "Participación ciudadana y Gobernabilidad",
+          "uv": 4,
+          "requisitos": [
+            "DS-101"
+          ]
+        },
+        {
+          "codigo": "DM-208",
+          "nombre": "Formulación de Proyectos Sociales",
+          "uv": 4,
+          "requisitos": [
+            "SS-103"
+          ]
+        },
+        {
+          "codigo": "DM.210",
+          "nombre": "Administración Municipal I",
+          "uv": 4,
+          "requisitos": [
+            "DM-209"
+          ]
+        },
+        {
+          "codigo": "DM-211",
+          "nombre": "Seminario II: Modelo de Desarrollo Local de Pequeña Producción y Cohesión Social",
+          "uv": 4,
+          "requisitos": [
+            "DM-205"
+          ]
+        },
+        {
+          "codigo": "DM-206",
+          "nombre": "Desarrollo Local Sostenible",
+          "uv": 4,
+          "requisitos": [
+            "DM-203"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "DM-300",
+          "nombre": "Práctica Académica",
+          "uv": 10,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Campo de Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "LDL-120",
+          "nombre": "Gestión Urbana y Territorio I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "LDL-110",
+          "nombre": "Administración Municipal II",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "LDL-130",
+          "nombre": "Finanzas y Presupuestos Municipales",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Campo de Lenguas Extranjeras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "LDL-140",
+          "nombre": "Técnicas de Investigación de Desarrollo Local II",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Campo de Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "LDL-160",
+          "nombre": "Participación ciudadana y Gobernabilidad II",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "LDL-170",
+          "nombre": "Gestión Urbana y Territorio II",
+          "uv": 4,
+          "requisitos": [
+            "LDL-110",
+            "LDL-120"
+          ]
+        },
+        {
+          "codigo": "LDL-090",
+          "nombre": "Descentralización y Gobierno Local",
+          "uv": 4,
+          "requisitos": [
+            "LDL-110"
+          ]
+        },
+        {
+          "codigo": "LDL-180",
+          "nombre": "Presupuesto Municipal Participativo",
+          "uv": 4,
+          "requisitos": [
+            "LDL-130"
+          ]
+        },
+        {
+          "codigo": "LDL-210",
+          "nombre": "Gestión de Desarrollo Ambiental",
+          "uv": 4,
+          "requisitos": [
+            "LDL-130"
+          ]
+        },
+        {
+          "codigo": "LDL-200",
+          "nombre": "Técnica de Investigación en Desarrollo Local III",
+          "uv": 4,
+          "requisitos": [
+            "LDL-140"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Campo de Humanidades",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "LDL-150",
+          "nombre": "Políticas Públicas y Territorialidad",
+          "uv": 4,
+          "requisitos": [
+            "LDL-090"
+          ]
+        },
+        {
+          "codigo": "LDL-230",
+          "nombre": "Género y Desarrollo",
+          "uv": 4,
+          "requisitos": [
+            "LDL-170"
+          ]
+        },
+        {
+          "codigo": "LDL-100",
+          "nombre": "Administración Tributaria Municipal",
+          "uv": 4,
+          "requisitos": [
+            "LDL-090"
+          ]
+        },
+        {
+          "codigo": "LDL-190",
+          "nombre": "Servicios Públicos Municipales y Buen Gobierno",
+          "uv": 4,
+          "requisitos": [
+            "LDL-180"
+          ]
+        },
+        {
+          "codigo": "LDL-220",
+          "nombre": "Promoción del Desarrollo Económico Local",
+          "uv": 3,
+          "requisitos": [
+            "LDL-180"
+          ]
+        },
+        {
+          "codigo": "LDL-250",
+          "nombre": "Cultura y Desarrollo",
+          "uv": 3,
+          "requisitos": [
+            "LDL-200"
+          ]
+        },
+        {
+          "codigo": "LDL-240",
+          "nombre": "Estrategias de Investigación con grupos vulnerables",
+          "uv": 4,
+          "requisitos": [
+            "LDL-140"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "LDL-400",
+          "nombre": "Práctica académica",
+          "uv": 10,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Salida lateral técnica: la carrera cuenta con dos salidas profesionales según la pág. 1 del PDF: Técnico en Desarrollo Local (dos años y medio, primeros 5 períodos: 25 asignaturas, 105 UV, incluida la Práctica Académica DM-300 de 10 UV en el quinto período) y Licenciatura en Desarrollo Local (cuatro años y medio, 9 períodos), que es la registrada en este JSON; el sexto período viene rotulado 'SEXTO PERÍODO LICENCIATURA'. Totales: suma por filas 195 UV, coincide exactamente con el 'TOTAL UV 195' impreso; 47 asignaturas (incluidos los 4 campos optativos sin código y las 2 prácticas académicas DM-300 y LDL-400, 10 UV c/u). UV por período: 23, 24, 24, 24, 10, 27, 27, 26, 10. Requisitos textuales (requisitos=[] por no ser códigos): DM-300 (quinto) 'Cuarto período'; LDL-120, LDL-110, LDL-130 y LDL-140 (sexto) 'Nivel Técnico Completo' (impreso 'Nivel Tècnico Completo' con acento grave en las tres primeras); LDL-160 (séptimo) 'Sexto Período' (así, sin la palabra 'completo'); LDL-400 (noveno) 'Octavo Período completo'. Asteriscos en la columna Requisito, sin nota al pie que los explique en el PDF (requisitos=[]): IM-101 y DM-104 en el segundo período (se imprimen dos '*' apilados a la altura de las dos líneas de IM-101; se interpretan como uno para IM-101 y otro para DM-104, cuya celda quedaría en blanco en caso contrario), Campo de Ciencias Naturales y Campo de Lenguas Extranjeras en el sexto (el '*' de Lenguas Extranjeras aparece desplazado hacia arriba, justo bajo el 'Nivel Tècnico Completo' de LDL-130), y Campo de Humanidades en el séptimo; el Campo de Arte o Deporte (sexto) trae la celda de requisito en blanco, sin asterisco. Campos optativos sin código (codigo=''): Campo de Ciencias Naturales (3 UV) y Campo de Lenguas Extranjeras (4 UV) y Campo de Arte o Deporte (3 UV) en el sexto período, Campo de Humanidades (3 UV) en el séptimo. Anomalía de código: 'DM.210' (Administración Municipal I, cuarto período) se imprime con punto en vez de guion, a diferencia de todos los demás códigos DM-xxx; se transcribió tal como se lee visualmente, 'DM.210'. Ningún requisito codificado apunta a DM.210 ni a DM-210. Verificación de requisitos: todo requisito codificado existe como asignatura en el plan; no hay códigos de requisito inexistentes. Tipografía del PDF normalizada en los nombres: acentos graves impresos en varias palabras (p. ej. 'Sociologìa', 'Antropologìa', 'Legislaciòn', 'Tècnico') y 'Gestion' sin tilde en LDL-210 se registraron con la ortografía correcta (Sociología, Antropología, Legislación, Técnico, Gestión). Requisitos de graduación según la pág. 1: haber completado el plan de estudios, práctica profesional supervisada, trabajo de investigación, tesis y servicio comunitario. El PDF advierte: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General', última revisión marzo, 2026."
+}

@@ -1,0 +1,223 @@
+{
+  "carrera": "Técnico Universitario en Sistemas de Información Geográfica con Énfasis en Catastro",
+  "facultad": "Ciencias Espaciales",
+  "fuente_url": "https://daft.unah.edu.hn/dmsdocument/19451-sistema-de-informacion-geografica-con-enfasis-en-catastro-pdf",
+  "revision": "última revisión marzo, 2024",
+  "duracion": "2 ½ años",
+  "total_asignaturas": 24,
+  "total_uv": 98,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "CTE-120",
+          "nombre": "Introducción a la CTIG",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filisofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-121",
+          "nombre": "Introducción a los Sistemas Computacionales",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "CTE-122",
+          "nombre": "Cartografía I",
+          "uv": 5,
+          "requisitos": [
+            "CTE-120"
+          ]
+        },
+        {
+          "codigo": "CTE-123",
+          "nombre": "Catastro I",
+          "uv": 4,
+          "requisitos": [
+            "CTE-120"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-132",
+          "nombre": "Cartografía II",
+          "uv": 5,
+          "requisitos": [
+            "CTE-122"
+          ]
+        },
+        {
+          "codigo": "CTE-133",
+          "nombre": "Catastro II",
+          "uv": 4,
+          "requisitos": [
+            "CTE-123"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-211",
+          "nombre": "Geodesia",
+          "uv": 4,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "CTE-213",
+          "nombre": "Introducción al CAD",
+          "uv": 3,
+          "requisitos": [
+            "CTE-132"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-222",
+          "nombre": "Fundamentos de Sistemas de Información Geográfica (SIG)",
+          "uv": 4,
+          "requisitos": [
+            "CTE-132",
+            "CTE-211"
+          ]
+        },
+        {
+          "codigo": "CTE-223",
+          "nombre": "Topografía y Laboratorio",
+          "uv": 5,
+          "requisitos": [
+            "CTE-211"
+          ]
+        },
+        {
+          "codigo": "HN-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "CTE-224",
+          "nombre": "Valoración Catastral",
+          "uv": 4,
+          "requisitos": [
+            "CTE-133"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-231",
+          "nombre": "Fotogrametría",
+          "uv": 5,
+          "requisitos": [
+            "CTE-122",
+            "CTE-211"
+          ]
+        },
+        {
+          "codigo": "CTE-232",
+          "nombre": "Sistemas de Posicionamiento Global",
+          "uv": 4,
+          "requisitos": [
+            "CTE-211",
+            "CTE-223"
+          ]
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "EO-025",
+          "nombre": "Redación General",
+          "uv": 4,
+          "requisitos": [
+            "EG-011"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "CTE-311",
+          "nombre": "Geografía de Honduras",
+          "uv": 3,
+          "requisitos": [
+            "HH-101"
+          ]
+        },
+        {
+          "codigo": "CTE-315",
+          "nombre": "Sistema de Información Catastral",
+          "uv": 4,
+          "requisitos": [
+            "CTE-222"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "PDF VOAE de 2 páginas (título interno 'Sistema de Información Geografica con enfasis en catastro 2024'); tabla en pág. 2, CU según oferta académica. Es el PDF VOAE más reciente localizado en dominios unah.edu.hn (revisión marzo 2024; no se localizó versión 2025/2026). Totales impresos: TOTAL ASIGNATURAS 24, TOTAL U.V 98; la tabla lista 24 asignaturas que suman 21+17+9+11+17+16+7=98 UV, coincide. Anomalías tal cual impresas: 'Filisofía' y 'Redación General'; HN-101 Historia de Honduras en el quinto período pero CTE-311 pide HH-101, código huérfano (no existe HH-101 en la tabla), mismo error que en la licenciatura CTIG. Práctica Profesional Supervisada de 400 horas y 30 horas de trabajo social: requisitos de graduación pág. 1, no viene como asignatura en la tabla. Al egresar puede continuar en la Licenciatura en Ciencia y Tecnologías de la Información Geográfica, con la que comparte asignaturas."
+}

@@ -1,0 +1,474 @@
+{
+  "carrera": "Licenciatura en Banca y Finanzas",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Banca-y-Finanzas-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "4 años a tiempo completo",
+  "total_asignaturas": 53,
+  "total_uv": 213,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "DET-175",
+          "nombre": "Métodos Cuantitativos I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "DET-280",
+          "nombre": "Métodos Cuantitativos II",
+          "uv": 5,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "RR151-158 Y RR171-191",
+          "nombre": "Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "CE-020",
+          "nombre": "Principios de Economía",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "CPE-0304",
+          "nombre": "Contabilidad Financiera I",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "DET-385",
+          "nombre": "Métodos Cuantitativos III",
+          "uv": 5,
+          "requisitos": [
+            "DET-280"
+          ]
+        },
+        {
+          "codigo": "EI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AGE-102",
+          "nombre": "Administración",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "CE-040",
+          "nombre": "Microeconomía I",
+          "uv": 4,
+          "requisitos": [
+            "CE-020",
+            "DET-280"
+          ]
+        },
+        {
+          "codigo": "CPE-0505",
+          "nombre": "Contabilidad Financiera II",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0304",
+            "DET-280"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "CE-075",
+          "nombre": "Macroeconomía I",
+          "uv": 4,
+          "requisitos": [
+            "CE-040"
+          ]
+        },
+        {
+          "codigo": "EO-025",
+          "nombre": "Redacción General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "CPE-0404",
+          "nombre": "Matemática Financiera",
+          "uv": 4,
+          "requisitos": [
+            "DET-385"
+          ]
+        },
+        {
+          "codigo": "AGE-194",
+          "nombre": "Análisis Cuantitativo I",
+          "uv": 4,
+          "requisitos": [
+            "DET-385"
+          ]
+        },
+        {
+          "codigo": "AGE-113",
+          "nombre": "Desarrollo Gerencial",
+          "uv": 4,
+          "requisitos": [
+            "AGE-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "BF-0105",
+          "nombre": "Introducción a Banca y Finanzas",
+          "uv": 4,
+          "requisitos": [
+            "CE-075"
+          ]
+        },
+        {
+          "codigo": "AGE-215",
+          "nombre": "Desarrollo del Capital Humano",
+          "uv": 4,
+          "requisitos": [
+            "AGE-113"
+          ]
+        },
+        {
+          "codigo": "AGE-174",
+          "nombre": "Contabilidad Administrativa I",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0505"
+          ]
+        },
+        {
+          "codigo": "CF-050",
+          "nombre": "Métodos Cuantitativos en Finanzas II",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0404"
+          ]
+        },
+        {
+          "codigo": "BF-0205",
+          "nombre": "Legislación del Sistema Financiero I",
+          "uv": 4,
+          "requisitos": [
+            "AGE-113"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "IA-028",
+          "nombre": "Tecnologías de Información y comunicación",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "BF-0306",
+          "nombre": "Mercadotecnia Financiera",
+          "uv": 4,
+          "requisitos": [
+            "BF-0105"
+          ]
+        },
+        {
+          "codigo": "AGE-225",
+          "nombre": "Contabilidad Administrativa II",
+          "uv": 4,
+          "requisitos": [
+            "AGE-174"
+          ]
+        },
+        {
+          "codigo": "AGE-245",
+          "nombre": "Análisis Cuantitativo II",
+          "uv": 4,
+          "requisitos": [
+            "AGE-194"
+          ]
+        },
+        {
+          "codigo": "BF-150",
+          "nombre": "Operaciones Bancarias",
+          "uv": 4,
+          "requisitos": [
+            "BF-0105"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-276",
+          "nombre": "Administración Financiera I",
+          "uv": 4,
+          "requisitos": [
+            "AGE-225"
+          ]
+        },
+        {
+          "codigo": "BF-180",
+          "nombre": "Administración del Crédito I",
+          "uv": 4,
+          "requisitos": [
+            "BF-150"
+          ]
+        },
+        {
+          "codigo": "BF-120",
+          "nombre": "Legislación del Sistema Financiero II",
+          "uv": 4,
+          "requisitos": [
+            "BF-0205"
+          ]
+        },
+        {
+          "codigo": "BF-0507",
+          "nombre": "Contabilidad Bancaria y Otras Instituciones del Sistema Financiero I",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0505"
+          ]
+        },
+        {
+          "codigo": "BF-0607",
+          "nombre": "Metodología de la Investigación",
+          "uv": 4,
+          "requisitos": [
+            "CE-075",
+            "IA-028"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-327",
+          "nombre": "Gerencia Financiera",
+          "uv": 4,
+          "requisitos": [
+            "AGE-276"
+          ]
+        },
+        {
+          "codigo": "BF-0708",
+          "nombre": "Contabilidad Bancaria y Otras Instituciones del Sistema Financiero II",
+          "uv": 4,
+          "requisitos": [
+            "BF-0507"
+          ]
+        },
+        {
+          "codigo": "BF-220",
+          "nombre": "Administración del Crédito II",
+          "uv": 4,
+          "requisitos": [
+            "BF-180"
+          ]
+        },
+        {
+          "codigo": "BF-240",
+          "nombre": "Administración Sistemas de Seguros",
+          "uv": 4,
+          "requisitos": [
+            "BF-150"
+          ]
+        },
+        {
+          "codigo": "BF-250",
+          "nombre": "Banca Internacional",
+          "uv": 4,
+          "requisitos": [
+            "BF-150"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "BF-290",
+          "nombre": "Fideicomisos",
+          "uv": 4,
+          "requisitos": [
+            "BF-220"
+          ]
+        },
+        {
+          "codigo": "BF-210",
+          "nombre": "Finanzas Bancarias I",
+          "uv": 4,
+          "requisitos": [
+            "AGE-327"
+          ]
+        },
+        {
+          "codigo": "BF-230",
+          "nombre": "Presupuestos",
+          "uv": 4,
+          "requisitos": [
+            "BF-0708"
+          ]
+        },
+        {
+          "codigo": "BF-270",
+          "nombre": "Operaciones Bursátiles",
+          "uv": 4,
+          "requisitos": [
+            "BF-0708"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "BF-1010",
+          "nombre": "Gestión, Formulación y Evaluación de Proyectos",
+          "uv": 4,
+          "requisitos": [
+            "BF-210"
+          ]
+        },
+        {
+          "codigo": "BF-0910",
+          "nombre": "Economía Social y Cooperativismo",
+          "uv": 4,
+          "requisitos": [
+            "BF-220"
+          ]
+        },
+        {
+          "codigo": "BF-0810",
+          "nombre": "Finanzas Bancarias II",
+          "uv": 4,
+          "requisitos": [
+            "BF-210"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva II",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "BF-1110",
+          "nombre": "Gestión del Riesgo",
+          "uv": 4,
+          "requisitos": [
+            "BF-210",
+            "BF-270"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "BF-280",
+          "nombre": "Auditoría Bancaria",
+          "uv": 4,
+          "requisitos": [
+            "BF-230"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva III",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "BF-500",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "T:Haber cursado todos los demás espacios de aprendizaje (52); se cursará sola"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Sin totales impresos; conteo de tabla 53 asignaturas (BF-500 indica 'todos los demás espacios de aprendizaje (52)'). El bloque de la columna derecha titulado 'DECIMO PERÍODO' (BF-280, Electiva III) sigue al Décimo de la columna central y precede al Décimo Segundo, por lo que se registró como Décimo primer período. Electiva I, II y III sin código ni requisito impreso; opciones electivas impresas: AGE-4710 Introducción a la Actuaría 4 (BF-270/BF-0810), BF-1209 Contabilidad de Seguros 4 (BF-230/BF-240), BF-320 Seguridad Integral Bancaria 4 (BF-150), BF-330 Servicios Profesionales de Seguros 4 (BF-240). Anomalías tal como impresas: EI-130 Educación Ambiental (en otros planes BI-130); AGE-245 figura como 'Análisis Cuantitativo II' (en otros planes AGE-235); CE-075 requisito impreso 'CE-040/' truncado (verificado visualmente), sin segundo código; código Arte/Deporte 'RR151-158 Y RR171-191'. Créditos en CA registrados como uv. Práctica profesional supervisada tras cursar la totalidad de asignaturas, sin período propio."
+}

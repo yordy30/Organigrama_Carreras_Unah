@@ -1,0 +1,448 @@
+{
+  "carrera": "Licenciatura en Biología",
+  "facultad": "Ciencias",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Biologia-2026.pdf",
+  "revision": "última revisión noviembre 2026",
+  "duracion": "5 años (13 períodos; la oferta académica dice 5.5 años)",
+  "total_asignaturas": 49,
+  "total_uv": 183,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-112",
+          "nombre": "Matemáticas I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa en Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "BI-219",
+          "nombre": "Biología Celular y Molecular",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "MM-216",
+          "nombre": "Matemáticas II",
+          "uv": 5,
+          "requisitos": [
+            "MM-112"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "BI-131",
+          "nombre": "Zoología de Invertebrados",
+          "uv": 4,
+          "requisitos": [
+            "BI-219"
+          ]
+        },
+        {
+          "codigo": "BI-132",
+          "nombre": "Botánica General",
+          "uv": 4,
+          "requisitos": [
+            "BI-219"
+          ]
+        },
+        {
+          "codigo": "QQ-103",
+          "nombre": "Química General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa en Idiomas",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "BI-231",
+          "nombre": "Zoología de Vertebrados",
+          "uv": 4,
+          "requisitos": [
+            "BI-131"
+          ]
+        },
+        {
+          "codigo": "BI-232",
+          "nombre": "Botánica Sistemática",
+          "uv": 4,
+          "requisitos": [
+            "BI-132"
+          ]
+        },
+        {
+          "codigo": "QQ-211",
+          "nombre": "Química Analítica General",
+          "uv": 4,
+          "requisitos": [
+            "QQ-103",
+            "MM-216"
+          ]
+        },
+        {
+          "codigo": "BI-233",
+          "nombre": "Análisis de Datos Biológicos",
+          "uv": 5,
+          "requisitos": [
+            "MM-216",
+            "BI-131",
+            "BI-132"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "BI-234",
+          "nombre": "Anatomía y Fisiología Animal",
+          "uv": 4,
+          "requisitos": [
+            "BI-231"
+          ]
+        },
+        {
+          "codigo": "BI-235",
+          "nombre": "Anatomía y Fisiología Vegetal",
+          "uv": 4,
+          "requisitos": [
+            "BI-232"
+          ]
+        },
+        {
+          "codigo": "QQ-216",
+          "nombre": "Química Orgánica General",
+          "uv": 4,
+          "requisitos": [
+            "QQ-103"
+          ]
+        },
+        {
+          "codigo": "FS-114",
+          "nombre": "Física para Biólogos",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "PASANTÍA I",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "BI-236",
+          "nombre": "Introducción a la Investigación Biológica",
+          "uv": 4,
+          "requisitos": [
+            "BI-233",
+            "BI-231",
+            "BI-232"
+          ]
+        },
+        {
+          "codigo": "BI-237",
+          "nombre": "Entomología General",
+          "uv": 4,
+          "requisitos": [
+            "BI-131"
+          ]
+        },
+        {
+          "codigo": "BI-238",
+          "nombre": "Bioquímica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-214",
+            "QQ-211"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa en Humanidades",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "BI-317",
+          "nombre": "Bioética",
+          "uv": 2,
+          "requisitos": [
+            "BI-236"
+          ]
+        },
+        {
+          "codigo": "BI-311",
+          "nombre": "Ecología I",
+          "uv": 4,
+          "requisitos": [
+            "BI-236",
+            "BI-235"
+          ]
+        },
+        {
+          "codigo": "BI-318",
+          "nombre": "Fundamentos de Geología",
+          "uv": 4,
+          "requisitos": [
+            "MM-216",
+            "FS-114",
+            "QQ-211"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa en Arte/Deporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "BI-320",
+          "nombre": "Limnología",
+          "uv": 4,
+          "requisitos": [
+            "QQ-211",
+            "BI-311",
+            "BI-237"
+          ]
+        },
+        {
+          "codigo": "BI-332",
+          "nombre": "Ecología II",
+          "uv": 4,
+          "requisitos": [
+            "BI-311"
+          ]
+        },
+        {
+          "codigo": "BI-333",
+          "nombre": "Genética",
+          "uv": 4,
+          "requisitos": [
+            "BI-219",
+            "BI-238",
+            "BI-317"
+          ]
+        },
+        {
+          "codigo": "BI-334",
+          "nombre": "Microbiología",
+          "uv": 4,
+          "requisitos": [
+            "BI-219",
+            "BI-238"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "PASANTÍA II",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "BI-335",
+          "nombre": "Biología Marina",
+          "uv": 4,
+          "requisitos": [
+            "BI-332",
+            "BI-334",
+            "RR-174"
+          ]
+        },
+        {
+          "codigo": "BI-336",
+          "nombre": "Ecología y Manejo de Recursos Naturales",
+          "uv": 4,
+          "requisitos": [
+            "BI-332",
+            "BI-320",
+            "BI-318"
+          ]
+        },
+        {
+          "codigo": "BI-337",
+          "nombre": "Evolución y Sistemática",
+          "uv": 4,
+          "requisitos": [
+            "BI-318",
+            "BI-333"
+          ]
+        },
+        {
+          "codigo": "BI-338",
+          "nombre": "Taller de Investigación",
+          "uv": 3,
+          "requisitos": [
+            "BI-236",
+            "BI-332"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "BI-400",
+          "nombre": "Contaminación Ambiental",
+          "uv": 4,
+          "requisitos": [
+            "QQ-211",
+            "BI-332",
+            "BI-338",
+            "BI-320"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa (de cualquier área)",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa (de cualquier área)",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa (de cualquier área)",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Optativa (de cualquier área)",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa (de cualquier área)",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa (de cualquier área)",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa (de cualquier área)",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "BI-025",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "BI-410"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo tercer período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional Supervisada",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "El PDF no imprime totales de asignaturas ni de UV: 49 asignaturas es el conteo de filas de la tabla (incluidas Pasantía I y II de 0 UV, las 11 optativas sin código —4 de campo general y 7 optativas especializantes de 4 UV en décimo/décimo primer período— y la Práctica Profesional Supervisada sin código ni UV, uv=null) y 183 UV es la suma de las UV impresas. UV por período: 21, 17, 16, 17, 17, 15, 13, 16, 15, 16, 16, 4, práctica sin UV. Duración impresa 5 años (13 períodos); la oferta académica dice 5.5 años. Requisitos textuales (requisitos=[] salvo el código indicado, detalle aquí): Pasantía I (quinto, 'Sin Código', 0 UV) requisito impreso '80 HORAS'; Pasantía II (octavo, 0 UV) '80 HORAS'; las 7 optativas especializantes requisito 'Según Espacio de aprendizaje'; BI-025 Seminario de Investigación requisito 'BI-410' más texto 'Haber cursado 28 U.V. de clases optativas especializantes y haber acreditado las dos pasantías'; Práctica Profesional Supervisada (décimo tercer período, 800 horas según pág. 1) requisito 'TODOS LOS ESPACIOS DE APRENDIZAJE APROBADOS', UV impresa '----'. Nota impresa: 'Las asignaturas optativas (siete) deben ser al menos una que acredite para cada una de las cinco áreas de aprendizaje y dos más que puede repetir del área de aprendizaje.' Requisitos huérfanos (códigos que no existen como asignatura en el tronco): QQ-214 (requisito de BI-238; en el plan solo están QQ-103, QQ-211 y QQ-216), RR-174 (requisito de BI-335; la nota del séptimo período recomienda cursar Natación como optativa en Arte/Deporte porque es requisito para Buceo) y BI-410 (requisito de BI-025 y de varias optativas especializantes; no aparece como asignatura en ninguna parte del PDF). No se corrigieron. Asignaturas optativas especializantes por área de formación (todas 4 UV; se cursan 7). Botánica: BI-508 Etnobotánica (BI-336, BI-337); BI-515 Botánica Farmacéutica (BI-336, BI-337); BI-509 Fitopatología (BI-334, BI-336, BI-337); BI-516 Ecología Vegetal (BI-336, BI-337); BI-507 Micología (BI-336, BI-337); BI-511 Botánica de Briofitas y Pteridofitas (BI-336, BI-337); BI-517 Propagación de Plantas (BI-333, BI-336); BI-512 Introducción a la Flora de Honduras (BI-336, BI-337); BI-514 Recursos Fitogenéticos (BI-333, BI-336). Botánica o Zoología o Hidrobiología: BI-520 Técnicas Histológicas para Biólogos (BI-234, BI-235). Zoología: BI-533 Etología (BI-336, BI-337); BI-534 Herpetología (BI-336, BI-337); BI-530 Ornitología (BI-336, BI-337); BI-531 Ictiología (BI-336, BI-337); BI-532 Mastozoología (BI-336, BI-337); BI-535 Entomología Forense (BI-237, BI-332); BI-526 Entomología Médica (BI-237, BI-332, impreso 'BI-237./BI-332'); BI-527 Introducción a la Fauna Hondureña (BI-336, BI-337); BI-528 Zoonosis en Animales Domésticos y Silvestres (BI-334, BI-237, BI-332); BI-529 Biología Humana (BI-234, BI-337). Hidrobiología: BI-560 Calidad de Aguas (BI-410, BI-320); BI-561 Entomología Acuática (BI-237, BI-332); BI-562 Tecnología Pesquera (BI-320, BI-336); BI-563 Acuacultura (BI-320, BI-336); BI-564 Piscicultura (BI-320, BI-336); BI-565 Oceanografía (BI-318, BI-336); BI-566 Manejo de Recursos Marinos y Costeros (BI-336, BI-335); BI-567 Manejo de Cuencas Hidrográficas (BI-336); BI-568 Buceo (BI-335, RR-174). Ecología y Gestión Ambiental: BI-540 Historia Natural de Honduras (BI-336, BI-337); BI-541 Ecología Forestal (BI-336); BI-542 Legislación Ambiental (BI-4010, BI-317); BI-543 Ecología de Paisajes (BI-336); BI-544 Manejo de Áreas Protegidas (BI-336); BI-545 Manejo de Vida Silvestre (BI-336, BI-337); BI-546 Ordenamiento Territorial (BI-336); BI-547 Gestión Ambiental (BI-410, BI-336); BI-548 Gestión de Proyectos Ambientales (BI-410, BI-336); BI-549 Economía Ambiental (BI-410, BI-336); BI-550 Evaluación de Impacto Ambiental (BI-410, BI-336); BI-551 Ecoturismo (BI-410, BI-336); BI-552 Interpretación Ambiental (BI-410, BI-336); BI-553 Biorremediación (BI-334, BI-410); BI-554 Biogeografía (BI-336, BI-337). Genética: BI-580 Genética de Poblaciones (BI-337, BI-336); BI-581 Citogenética (BI-337); BI-582 Genética Humana (BI-337); BI-583 Genética de la Conservación (BI-337, BI-336); BI-584 Genética del Desarrollo (BI-337); BI-585 Biotecnología (BI-334, BI-337); BI-586 Bioinformática (BI-337); BI-587 Cultivo de Tejidos (BI-334, BI-337). Botánica o Zoología: BI-519 Paleobiología (BI-336, BI-337). Anomalía en optativas: BI-542 trae requisito 'BI-4010', código inexistente (parece BI-400 o BI-410; no se corrigió). Requisitos de graduación según pág. 1: completar el plan, aprobar el Seminario de Investigación, horas VOAE (art. 140), certificado de inglés nivel intermedio, práctica supervisada de 800 horas y examen del Himno (75%). Centros según la oferta: Ciudad Universitaria y Campus Cortés. El PDF advierte que es una síntesis informativa y su versión oficial está en la Secretaría General, última revisión noviembre 2026 (la revisión más reciente de la facultad)."
+}

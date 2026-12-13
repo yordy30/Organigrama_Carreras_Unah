@@ -1,0 +1,454 @@
+{
+  "carrera": "Licenciatura en Operaciones Aeronáuticas",
+  "facultad": "Ciencias Espaciales",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Operaciones-Aeronauticas-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "4 ½ años incluyendo Práctica Profesional supervisada",
+  "total_asignaturas": 49,
+  "total_uv": 184,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "OAE-011",
+          "nombre": "Introducción a la Aviación",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "EspañolGeneral",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DAE-205",
+          "nombre": "Computación I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "FS-115",
+          "nombre": "Introducción a la Meteorología Aeronáutica",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "OAE-022",
+          "nombre": "Introducción a las Aeronaves",
+          "uv": 3,
+          "requisitos": [
+            "OAE-011"
+          ]
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "OAE-033",
+          "nombre": "Factores Humanos I",
+          "uv": 3,
+          "requisitos": [
+            "FS-115"
+          ]
+        },
+        {
+          "codigo": "OAE-043",
+          "nombre": "Introducción a la Navegación Aérea",
+          "uv": 3,
+          "requisitos": [
+            "OAE-022"
+          ]
+        },
+        {
+          "codigo": "IN-103",
+          "nombre": "Inglés III",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "OAE-054",
+          "nombre": "Factores Humanos II",
+          "uv": 3,
+          "requisitos": [
+            "OAE-033"
+          ]
+        },
+        {
+          "codigo": "OAE-064",
+          "nombre": "Operaciones de Despacho de Vuelo",
+          "uv": 5,
+          "requisitos": [
+            "MM-211",
+            "OAE-043"
+          ]
+        },
+        {
+          "codigo": "IN-104",
+          "nombre": "Inglés IV",
+          "uv": 4,
+          "requisitos": [
+            "IN-103"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "MM-202",
+          "nombre": "Cálculo II",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "FS-100",
+          "nombre": "Física General I",
+          "uv": 5,
+          "requisitos": [
+            "MM-201",
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "OAE-075",
+          "nombre": "Procedimiento y Práctica de Operaciones de Despacho de Vuelo",
+          "uv": 5,
+          "requisitos": [
+            "OAE-064"
+          ]
+        },
+        {
+          "codigo": "OAE-085",
+          "nombre": "Inglés Aeronáutico",
+          "uv": 4,
+          "requisitos": [
+            "IN-104"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "MM-401",
+          "nombre": "Estadística I",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FS-250",
+          "nombre": "Física General II",
+          "uv": 5,
+          "requisitos": [
+            "FS-100",
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-0304",
+          "nombre": "Contabilidad I",
+          "uv": 4,
+          "requisitos": [
+            "MM-401"
+          ]
+        },
+        {
+          "codigo": "AGE-102",
+          "nombre": "Administración",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "OAE-097",
+          "nombre": "Aerodinámica y Mecánica de Vuelo",
+          "uv": 4,
+          "requisitos": [
+            "FS-250",
+            "OAE-022"
+          ]
+        },
+        {
+          "codigo": "OAE-107",
+          "nombre": "Historia de la Aviación Hondureña",
+          "uv": 3,
+          "requisitos": [
+            "HH-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-0505",
+          "nombre": "Contabilidad II",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0304"
+          ]
+        },
+        {
+          "codigo": "AGE-245",
+          "nombre": "Empresa y Derecho",
+          "uv": 4,
+          "requisitos": [
+            "AGE-102"
+          ]
+        },
+        {
+          "codigo": "OAE-118",
+          "nombre": "Administración de Aeropuertos",
+          "uv": 3,
+          "requisitos": [
+            "AGE-102"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "OAE-129",
+          "nombre": "Operaciones Aeroportuarias",
+          "uv": 4,
+          "requisitos": [
+            "MM-401"
+          ]
+        },
+        {
+          "codigo": "AGE-215",
+          "nombre": "Desarrollo de Capital Humano",
+          "uv": 4,
+          "requisitos": [
+            "AGE-245"
+          ]
+        },
+        {
+          "codigo": "OAE-139",
+          "nombre": "Seguridad de la Aviación Civil",
+          "uv": 3,
+          "requisitos": [
+            "OAE-118"
+          ]
+        },
+        {
+          "codigo": "OAE-149",
+          "nombre": "Operaciones y Administración de Aviación General",
+          "uv": 3,
+          "requisitos": [
+            "OAE-118"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "OAE-1510",
+          "nombre": "Certificación de Aeródromos",
+          "uv": 4,
+          "requisitos": [
+            "OAE-129"
+          ]
+        },
+        {
+          "codigo": "OAE-1610",
+          "nombre": "Derecho Aeronáutico",
+          "uv": 3,
+          "requisitos": [
+            "AGE-245"
+          ]
+        },
+        {
+          "codigo": "OAE-1710",
+          "nombre": "Sistema de Gestión de la Seguridad Operacional",
+          "uv": 3,
+          "requisitos": [
+            "OAE-139"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "OAE-1811",
+          "nombre": "Operaciones de las Aerolíneas",
+          "uv": 3,
+          "requisitos": [
+            "OAE-1510"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "OAE-1911",
+          "nombre": "Planificación Aeroportuaria",
+          "uv": 4,
+          "requisitos": [
+            "OAE-1710"
+          ]
+        },
+        {
+          "codigo": "OAE-2011",
+          "nombre": "Desarrollo de Servicios Aeronáuticos",
+          "uv": 3,
+          "requisitos": [
+            "OAE-149"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "OAE-2112",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Cultura Física y Deportes o Arte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "OAE-2212",
+          "nombre": "Formulación y Evaluación de Proyectos Aeronáuticos",
+          "uv": 4,
+          "requisitos": [
+            "OAE-2011",
+            "OAE-1911"
+          ]
+        },
+        {
+          "codigo": "OAE-2312",
+          "nombre": "Sostenibilidad Ambiental en la Aviación",
+          "uv": 3,
+          "requisitos": [
+            "OAE-2011"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo tercer período",
+      "asignaturas": [
+        {
+          "codigo": "N/A",
+          "nombre": "Práctica profesional supervisada",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "PDF VOAE de 2 páginas; tabla en pág. 2, CU según oferta académica (la oferta dice duración 4.0 años; el PDF dice 4 ½ años incluyendo práctica). La columna de créditos se encabeza 'C.A' (Créditos Académicos); los valores se registraron como uv. El PDF no imprime total general: total_asignaturas=49 cuenta las asignaturas/optativas de los períodos 1 a 12 y total_uv=184 es la suma de los totales impresos por período (19+16+13+17+19+16+15+15+14+13+13+14), que coinciden con la suma de filas de cada período. El décimo tercer período trae la Práctica profesional supervisada con código impreso 'N/A' y 0 C.A, requisito textual 'Haber aprobado todos los espacios de aprendizaje de la Carrera' (requisitos=[]); por eso periodos contiene 50 registros (49 asignaturas + práctica). Las tres optativas traen código impreso 'Variable' (registradas con codigo vacío). Requisito textual de OAE-2112: 'Haber cursado el equivalente a 170 Créditos Académicos' (requisitos=[]). Anomalías tal cual impresas: 'EspañolGeneral' sin espacio; códigos con espacios 'DAE - 205', 'OAE - 022', 'IN - 102', 'IN - 103', 'HH - 101' (normalizados sin espacios en el JSON); encabezados 'SEPTIMO PERÍODO' y 'DECIMO PERÍODO' sin tilde. Sin requisitos huérfanos ni duplicados. Práctica Profesional Supervisada de 800 horas según pág. 1."
+}

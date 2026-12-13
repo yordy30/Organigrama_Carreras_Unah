@@ -1,0 +1,367 @@
+{
+  "carrera": "Licenciatura en Antropología",
+  "facultad": "Ciencias Sociales",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Antropologia-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "5 años (10 semestres)",
+  "total_asignaturas": 40,
+  "total_uv": 180,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "AN-101",
+          "nombre": "Antropología General",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FI-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Estadística Social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-100",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "AN-121",
+          "nombre": "Antropología Sociocultural",
+          "uv": 5,
+          "requisitos": [
+            "AN-101"
+          ]
+        },
+        {
+          "codigo": "AN-122",
+          "nombre": "Epistemología de las Ciencias Sociales",
+          "uv": 5,
+          "requisitos": [
+            "FI-101",
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "AN-123",
+          "nombre": "Fundamentos de Arqueología",
+          "uv": 4,
+          "requisitos": [
+            "AN-101"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva en el campo de las lenguas extranjeras",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AN-125",
+          "nombre": "Introducción a la Antropología Lingüística",
+          "uv": 4,
+          "requisitos": [
+            "AN-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "AN-211",
+          "nombre": "Introducción a la Antropología Física",
+          "uv": 4,
+          "requisitos": [
+            "AN-121",
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "AN-122",
+          "nombre": "Antropología y Patrimonio Cultural",
+          "uv": 4,
+          "requisitos": [
+            "AN-121"
+          ]
+        },
+        {
+          "codigo": "AN-213",
+          "nombre": "Métodos y Técnicas de Investigación Social",
+          "uv": 4,
+          "requisitos": [
+            "MM-100",
+            "AN-121"
+          ]
+        },
+        {
+          "codigo": "AN-214",
+          "nombre": "Etnología de América I",
+          "uv": 5,
+          "requisitos": [
+            "AN-121",
+            "AN-122"
+          ]
+        },
+        {
+          "codigo": "AN215",
+          "nombre": "Teorías de la Antropología I",
+          "uv": 5,
+          "requisitos": [
+            "AN-121",
+            "AN-122"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva del campo de las Humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva del campo de las Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AN-224",
+          "nombre": "Etnología de América II",
+          "uv": 5,
+          "requisitos": [
+            "AN-214",
+            "AN-215"
+          ]
+        },
+        {
+          "codigo": "AN-225",
+          "nombre": "Teorías de la Antropología II",
+          "uv": 5,
+          "requisitos": [
+            "AN-215"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "AN-311",
+          "nombre": "Antropología económica I",
+          "uv": 5,
+          "requisitos": [
+            "AN-214",
+            "AN-215"
+          ]
+        },
+        {
+          "codigo": "AN-315",
+          "nombre": "Seminario de Etnicidad e Identidad Cultural (pluralismo multiculturalismo e interculturalidad)",
+          "uv": 5,
+          "requisitos": [
+            "AN-224",
+            "AN-225"
+          ]
+        },
+        {
+          "codigo": "AN-316",
+          "nombre": "Historia de la Antropología Hondureña",
+          "uv": 5,
+          "requisitos": [
+            "AN-225"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva del campo de las Artes",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "AN-322",
+          "nombre": "Etnografía",
+          "uv": 9,
+          "requisitos": [
+            "AN-311",
+            "AN-315"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva de formación específica tronco común",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período (Orientación en Antropología Sociocultural)",
+      "asignaturas": [
+        {
+          "codigo": "AN-411",
+          "nombre": "Antropología económica II",
+          "uv": 5,
+          "requisitos": [
+            "AN-322"
+          ]
+        },
+        {
+          "codigo": "AN-412",
+          "nombre": "Antropología simbólica y de la religión",
+          "uv": 5,
+          "requisitos": [
+            "AN-322"
+          ]
+        },
+        {
+          "codigo": "AN-413",
+          "nombre": "Seminario de Antropología Política",
+          "uv": 5,
+          "requisitos": [
+            "AN-322"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva de formación específica I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período (Orientación en Antropología Sociocultural)",
+      "asignaturas": [
+        {
+          "codigo": "AN-421",
+          "nombre": "Seminario de los Pueblos Indígenas en el contexto Mundial contemporáneo",
+          "uv": 5,
+          "requisitos": [
+            "AN-412"
+          ]
+        },
+        {
+          "codigo": "AN-422",
+          "nombre": "Lengua Nativa I",
+          "uv": 4,
+          "requisitos": [
+            "AN-322"
+          ]
+        },
+        {
+          "codigo": "AN-423",
+          "nombre": "Familia, genealogía y parentesco",
+          "uv": 5,
+          "requisitos": [
+            "AN-412"
+          ]
+        },
+        {
+          "codigo": "AN-424",
+          "nombre": "Antropología y Género",
+          "uv": 4,
+          "requisitos": [
+            "AN-412"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período (Orientación en Antropología Sociocultural)",
+      "asignaturas": [
+        {
+          "codigo": "AN-511",
+          "nombre": "Diseño de Investigación Sociocultural",
+          "uv": 6,
+          "requisitos": [
+            "AN-411",
+            "AN-413",
+            "AN-421",
+            "AN-424"
+          ]
+        },
+        {
+          "codigo": "AN-512",
+          "nombre": "Lengua Nativa II",
+          "uv": 4,
+          "requisitos": [
+            "AN-422"
+          ]
+        },
+        {
+          "codigo": "AN-513",
+          "nombre": "Antropología Aplicada (salud, desarrollo y adaptación)",
+          "uv": 6,
+          "requisitos": [
+            "AN-421",
+            "AN-424"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período (Orientación en Antropología Sociocultural)",
+      "asignaturas": [
+        {
+          "codigo": "AN-521",
+          "nombre": "Seminario de Investigación Sociocultural",
+          "uv": 6,
+          "requisitos": [
+            "AN-511"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva de formación específica II",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "ESTRUCTURA Y ORIENTACIONES: El PDF presenta un tronco común de primero a sexto período y, de séptimo a décimo, dos orientaciones en columnas paralelas. El arreglo 'periodos' representa el recorrido completo de la Orientación en Antropología Sociocultural (tronco común 1.º-6.º + Sociocultural 7.º-10.º): 40 asignaturas y 180 CA/UV sumados de la tabla, frente al mínimo de 181 créditos que el PDF exige para graduarse en esa orientación (diferencia de 1 crédito no explicada en el trifolio). La Orientación en Arqueología (7.º-10.º) se detalla completa a continuación; su recorrido completo (tronco común + Arqueología) suma 40 asignaturas y 188 CA/UV, frente al mínimo de 191 créditos del PDF (diferencia de 3 créditos no explicada en el trifolio). Tronco común (1.º-6.º): 27 asignaturas, 117 CA (23+21+22+20+18+13). Sociocultural 7.º-10.º: 13 asignaturas, 63 CA (19+18+16+10). Arqueología 7.º-10.º: 13 asignaturas, 71 CA (23+18+15+15). ORIENTACIÓN EN ARQUEOLOGÍA (tal como aparece en el PDF; código, nombre, CA, requisito): SÉPTIMO PERÍODO: AN-4112 Materiales Arqueológicos, 5, AN-321; AN-4122 Fundamentos de Topografía, Cartografía, Fotografía y Fotointerpretación, 5, AN-321; AN-4132 Seminario de Teoría Arqueológica, 5, AN-321; AN-4142 Arqueología de Honduras, 4, AN-321; AN-4152 Sistemas de Información Geográfica y Estadística Aplicada a la Arqueología, 4, AN-321. OCTAVO PERÍODO: AN-4212 Técnicas de Investigación arqueológica I, 9, AN-4112/AN-4122/AN-4132/AN-4152; AN-4222 Seminario de Arqueología y Arqueologías, 5, AN-4132; Electiva de formación específica I (sin código), 4, Ninguna. NOVENO PERÍODO: AN-5122 Diseño de Investigación Arqueológica, 6, AN-4212; AN-5112 Técnicas de Investigación Arqueológica II, 9, AN-4212 (en ese orden en el PDF). DÉCIMO PERÍODO: AN-5212 Seminario de Investigación Arqueológica, 6, AN-5122; AN-5222 Conservación y restauración, 5, AN-5122; Electiva de formación específica II (sin código), 4, Ninguno; Práctica Profesional Supervisada (sin código ni CA). PRÁCTICA PROFESIONAL Y GRADUACIÓN: En décimo período de ambas orientaciones el PDF lista 'Práctica Profesional Supervisada' sin código, sin CA y sin requisito, por lo que no se incluyó como asignatura en 'periodos'; en Aspectos Curriculares es requisito de graduación: 800 horas de práctica profesional supervisada. Otros requisitos de graduación del PDF: aprobar el mínimo de 181 créditos (Sociocultural) o 191 (Arqueología); aprobar todas las asignaturas, talleres, laboratorios, prácticas y actividades coprogramáticas del plan; cumplir 40 o 60 horas de trabajo comunitario interno de la UNAH; presentar constancia de examen TOEFL con mínimo de 75 puntos o prueba equivalente; elaborar y defender tesis de grado. Título: Licenciado(a) en Antropología con Orientación en Antropología Sociocultural o Arqueología. ANOMALÍAS TRANSCRITAS TAL CUAL, SIN CORREGIR: (1) Código AN-122 duplicado: en segundo período es 'Epistemología de las Ciencias Sociales' y en tercer período 'Antropología y Patrimonio Cultural' (en la secuencia del tercer período cabría esperar un código tipo AN-212, pero el PDF dice AN-122); por ello el requisito AN-122 de AN-214 y AN215 es ambiguo entre ambas asignaturas. (2) 'AN215 Teorías de la Antropología I' aparece sin guion en tercer período, mientras que sus requisitos posteriores lo citan como AN-215 (AN-224, AN-225, AN-311); se transcribió el código tal cual (AN215) y los requisitos tal cual (AN-215), por lo que literalmente AN-215 no coincide con ningún código del plan. (3) Todos los espacios de séptimo período de Arqueología (AN-4112, AN-4122, AN-4132, AN-4142, AN-4152) exigen como requisito AN-321, código que no existe en el tronco común ni en ninguna orientación del PDF (el sexto período solo trae AN-322 Etnografía y la electiva de tronco común); no se sustituyó por AN-322. (4) Los códigos de Arqueología llevan un '2' final de cuatro dígitos (AN-4112, AN-4122, AN-4132, AN-4142, AN-4152, AN-4212, AN-4222, AN-5112, AN-5122, AN-5212, AN-5222); se transcribieron tal cual. (5) Las electivas no traen código en el PDF; se registraron con codigo vacío. (6) Las sumas de la tabla (180 Sociocultural / 188 Arqueología) quedan 1 y 3 créditos por debajo de los mínimos de graduación declarados (181/191); el PDF no indica CA para la práctica profesional ni otra asignatura que cubra la diferencia."
+}

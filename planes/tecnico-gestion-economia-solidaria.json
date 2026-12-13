@@ -1,0 +1,220 @@
+{
+  "carrera": "Técnico Universitario en Gestión de la Economía Solidaria",
+  "facultad": "Ciencias",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/C.-Atlantida-Tecnico-Universitario-en-Gestion-de-la-Economia-Solidaria-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "2 años dividido en 3 periodos por año de 15 semanas, solo en Campus Atlántida",
+  "total_asignaturas": 23,
+  "total_uv": 90,
+  "periodos": [
+    {
+      "nombre": "Primer período / primer año",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EA-204",
+          "nombre": "Computación I",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TES-031",
+          "nombre": "Introducción y principios de la economía solidaria",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-114",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TES-072",
+          "nombre": "Contabilidad General",
+          "uv": 4,
+          "requisitos": [
+            "MM-114"
+          ]
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Introducción a la estadística social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TES-092",
+          "nombre": "Legislación de empresas de economía solidaria y tributaria",
+          "uv": 4,
+          "requisitos": [
+            "TES-031"
+          ]
+        },
+        {
+          "codigo": "TES-102",
+          "nombre": "Formas de organización de la economía solidaria",
+          "uv": 4,
+          "requisitos": [
+            "SC-101",
+            "TES-031"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / segundo año",
+      "asignaturas": [
+        {
+          "codigo": "TES-113",
+          "nombre": "Gestión de empresas de economía solidaria",
+          "uv": 4,
+          "requisitos": [
+            "TES-102"
+          ]
+        },
+        {
+          "codigo": "TES-123",
+          "nombre": "Análisis financieros Básicos",
+          "uv": 4,
+          "requisitos": [
+            "TES-072"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TES-143",
+          "nombre": "Mercadotecnia y comercialización de empresas de economía solidaria",
+          "uv": 4,
+          "requisitos": [
+            "MM-100"
+          ]
+        },
+        {
+          "codigo": "TES-153",
+          "nombre": "Métodos y técnicas de investigación social",
+          "uv": 3,
+          "requisitos": [
+            "MM-100"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "TES-164",
+          "nombre": "Planificación estratégica",
+          "uv": 4,
+          "requisitos": [
+            "TES-113"
+          ]
+        },
+        {
+          "codigo": "TES-174",
+          "nombre": "Emprendedurismo asociativo y planes de negocios",
+          "uv": 4,
+          "requisitos": [
+            "TES-113",
+            "TES-123"
+          ]
+        },
+        {
+          "codigo": "TES-184",
+          "nombre": "Desarrollo local y planificación de políticas públicas",
+          "uv": 4,
+          "requisitos": [
+            "TES-113"
+          ]
+        },
+        {
+          "codigo": "TES-194",
+          "nombre": "Finanzas para la economía solidaria",
+          "uv": 4,
+          "requisitos": [
+            "TES-123"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TES-205",
+          "nombre": "Gestión de recursos humanos",
+          "uv": 4,
+          "requisitos": [
+            "TES-164"
+          ]
+        },
+        {
+          "codigo": "TES-215",
+          "nombre": "Estrategias para la educación en economía solidaria y cooperativista",
+          "uv": 4,
+          "requisitos": [
+            "TES-174",
+            "TES-184"
+          ]
+        },
+        {
+          "codigo": "TES-225",
+          "nombre": "Investigación aplicada",
+          "uv": 4,
+          "requisitos": [
+            "TES-153"
+          ]
+        },
+        {
+          "codigo": "TES-235",
+          "nombre": "Gestión de tecnologías de información cooperativas",
+          "uv": 4,
+          "requisitos": [
+            "EA-204",
+            "TES-174"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Práctica profesional supervisada",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional supervisada de 400 horas",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Carrera de centro regional: solo Campus Atlántida (CURLA). Anomalía de rotulación: la tabla trae primer, segundo, tercer, cuarto y 'SEXTO PERÍODO', sin quinto período; los totales por período impresos (19, 20, 19, 16, 16) cuadran con las filas y suman 90 CA, que coincide con los '90 créditos académicos' declarados en la pág. 1, así que no falta un bloque de asignaturas: el último bloque parece mal rotulado (sería el quinto) o la numeración salta un período; se registró como 'Sexto período' tal como impreso. 23 asignaturas codificadas. La Práctica Profesional supervisada de 400 horas aparece solo como requisito de graduación en la pág. 1, sin período en la tabla; va como último período extra sin código ni CA, fuera del conteo. Todo requisito codificado existe en el plan. El PDF advierte que es una síntesis informativa y su versión oficial está en la Secretaría General, última revisión marzo 2026."
+}

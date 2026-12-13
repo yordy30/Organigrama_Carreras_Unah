@@ -1,0 +1,240 @@
+{
+  "carrera": "Técnico Universitario en Operaciones de Vuelo",
+  "facultad": "Ciencias Espaciales",
+  "fuente_url": "https://daft.unah.edu.hn/dmsdocument/20144-operaciones-de-vuelo-2024-pdf",
+  "revision": "última revisión marzo, 2024",
+  "duracion": "2 ½ años incluyendo práctica profesional supervisada",
+  "total_asignaturas": 26,
+  "total_uv": 97,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "OAE-011",
+          "nombre": "Introducción a la Aviación",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "OAE-022",
+          "nombre": "Introducción a las Aeronaves",
+          "uv": 3,
+          "requisitos": [
+            "OAE-011"
+          ]
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "FS-115",
+          "nombre": "Introducción a la Meteorología Aeronáutica",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-314",
+          "nombre": "Programación",
+          "uv": 3,
+          "requisitos": [
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "OAE-043",
+          "nombre": "Introducción a la Navegación Aérea",
+          "uv": 3,
+          "requisitos": [
+            "OAE-022"
+          ]
+        },
+        {
+          "codigo": "IN-103",
+          "nombre": "Inglés III",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "OAE-033",
+          "nombre": "Factores Humanos I",
+          "uv": 3,
+          "requisitos": [
+            "FS-115"
+          ]
+        },
+        {
+          "codigo": "OAE-064",
+          "nombre": "Operaciones de Despacho de Vuelo",
+          "uv": 5,
+          "requisitos": [
+            "OAE-043",
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "IN-104",
+          "nombre": "Inglés IV",
+          "uv": 4,
+          "requisitos": [
+            "IN-103"
+          ]
+        },
+        {
+          "codigo": "OAE-107",
+          "nombre": "Historia de la Aviación Hondureña",
+          "uv": 3,
+          "requisitos": [
+            "HH-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "OAE-054",
+          "nombre": "Factores Humanos II",
+          "uv": 3,
+          "requisitos": [
+            "OAE-033"
+          ]
+        },
+        {
+          "codigo": "OAE-075",
+          "nombre": "Procedimiento y Práctica de Operaciones de Despacho de Vuelo",
+          "uv": 5,
+          "requisitos": [
+            "OAE-064"
+          ]
+        },
+        {
+          "codigo": "OAE-085",
+          "nombre": "Inglés Aeronáutico",
+          "uv": 4,
+          "requisitos": [
+            "IN-104"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TOV-016",
+          "nombre": "Diseño de Operaciones de Vuelo",
+          "uv": 5,
+          "requisitos": [
+            "OAE-075",
+            "MM-314"
+          ]
+        },
+        {
+          "codigo": "TOV-026",
+          "nombre": "Mercancías Peligrosas",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TOV-036",
+          "nombre": "Seguridad Aeroportuaria",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TOV-046",
+          "nombre": "Seguridad Operacional",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "N/A",
+          "nombre": "Práctica profesional supervisada",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "PDF VOAE de 2 páginas (título interno 'Operaciones de Vuelo 2024'); tabla en pág. 2, CU según oferta académica (la oferta dice duración 2.0 años; el PDF dice 2 ½ años incluyendo práctica). Es el PDF VOAE más reciente localizado en dominios unah.edu.hn (revisión marzo 2024; no se localizó versión 2025/2026). La columna de créditos se encabeza 'C.A' (Créditos Académicos); los valores se registraron como uv. El PDF no imprime total general: total_asignaturas=26 cuenta las asignaturas de los períodos 1 a 6 y total_uv=97 es la suma de los totales impresos por período (20+18+18+15+12+14), que coinciden con la suma de filas. El séptimo período trae la Práctica profesional supervisada con código impreso 'N/A' y 0 C.A, requisito textual 'Haber aprobado todos los espacios de aprendizaje de la Carrera' (requisitos=[]); por eso periodos contiene 27 registros (26 asignaturas + práctica). Requisitos textuales de TOV-026, TOV-036 y TOV-046: 'Haber cursado 83 C.A.' (requisitos=[]). Anomalías tal cual impresas: códigos con espacios y guion largo ('MM – 110', 'OAE - 011', etc., normalizados sin espacios en el JSON); requisito de TOV-016 impreso 'OAE – 075 MM – 314' sin coma; requisito de OAE-064 'OAE – 043 MM- 211' sin coma. Sin requisitos huérfanos ni duplicados. Práctica Profesional Supervisada de 400 horas según pág. 1; al egresar puede continuar en la Licenciatura en Operaciones Aeronáuticas."
+}

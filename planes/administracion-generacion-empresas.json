@@ -1,0 +1,479 @@
+{
+  "carrera": "Licenciatura en Administración y Generación de Empresas",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://curla.unah.edu.hn/dmsdocument/21974-administracion-y-generacion-de-empresas-2026-pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "4 años",
+  "total_asignaturas": 50,
+  "total_uv": 199,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DET-175",
+          "nombre": "Métodos Cuantitativos I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "CPE0304",
+          "nombre": "Contabilidad Financiera I",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Campo de las Humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "DET-280",
+          "nombre": "Métodos Cuantitativos II",
+          "uv": 5,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "CE-020",
+          "nombre": "Principios de Economía",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "AGE-102",
+          "nombre": "Administración",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-113",
+          "nombre": "Desarrollo Gerencial",
+          "uv": 4,
+          "requisitos": [
+            "AGE-102"
+          ]
+        },
+        {
+          "codigo": "CPE0505",
+          "nombre": "Contabilidad Financiera II",
+          "uv": 4,
+          "requisitos": [
+            "CPE0304"
+          ]
+        },
+        {
+          "codigo": "AGE-133",
+          "nombre": "Metodología de la Investigación Aplicada a la Administración",
+          "uv": 4,
+          "requisitos": [
+            "AGE-102"
+          ]
+        },
+        {
+          "codigo": "DET-385",
+          "nombre": "Métodos Cuantitativos III",
+          "uv": 5,
+          "requisitos": [
+            "DET-280"
+          ]
+        },
+        {
+          "codigo": "CE-040",
+          "nombre": "Microeconomía",
+          "uv": 4,
+          "requisitos": [
+            "CE-020",
+            "DET-280"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-164",
+          "nombre": "Comportamiento Individual y Organizacional",
+          "uv": 4,
+          "requisitos": [
+            "AGE-113",
+            "AGE133"
+          ]
+        },
+        {
+          "codigo": "AGE-174",
+          "nombre": "Contabilidad Administrativa I",
+          "uv": 4,
+          "requisitos": [
+            "CPE0505",
+            "AGE-133"
+          ]
+        },
+        {
+          "codigo": "CF-030",
+          "nombre": "Métodos Cuantitativos en Finanzas I",
+          "uv": 4,
+          "requisitos": [
+            "DET-280"
+          ]
+        },
+        {
+          "codigo": "AGE-194",
+          "nombre": "Análisis Cuantitativo I",
+          "uv": 4,
+          "requisitos": [
+            "DET-385"
+          ]
+        },
+        {
+          "codigo": "CE-075",
+          "nombre": "Macroeconomía",
+          "uv": 4,
+          "requisitos": [
+            "CE-040"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-204",
+          "nombre": "Mercadotecnia",
+          "uv": 4,
+          "requisitos": [
+            "CE-075",
+            "AGE-133"
+          ]
+        },
+        {
+          "codigo": "AGE-215",
+          "nombre": "Desarrollo de Capital Humano",
+          "uv": 4,
+          "requisitos": [
+            "AGE-164"
+          ]
+        },
+        {
+          "codigo": "AGE-225",
+          "nombre": "Contabilidad Administrativa II",
+          "uv": 4,
+          "requisitos": [
+            "AGE-174"
+          ]
+        },
+        {
+          "codigo": "AGE-235",
+          "nombre": "Análisis Cuantitativo II",
+          "uv": 4,
+          "requisitos": [
+            "AGE-194"
+          ]
+        },
+        {
+          "codigo": "AGE-245",
+          "nombre": "Empresa y Derecho",
+          "uv": 4,
+          "requisitos": [
+            "AGE-113"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-266",
+          "nombre": "Gestión de Capital Humano",
+          "uv": 4,
+          "requisitos": [
+            "AGE-215"
+          ]
+        },
+        {
+          "codigo": "AGE-276",
+          "nombre": "Administración Financiera",
+          "uv": 4,
+          "requisitos": [
+            "AGE-225",
+            "CPE0404"
+          ]
+        },
+        {
+          "codigo": "AGE-286",
+          "nombre": "Creatividad e Innovación Empresarial",
+          "uv": 4,
+          "requisitos": [
+            "AGE-245",
+            "AGE204"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa En el campo de las artes o Deportes",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AGE-305",
+          "nombre": "Investigación de Mercados",
+          "uv": 4,
+          "requisitos": [
+            "AGE-235",
+            "AGE-204"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Optativa En el campo de las Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AGE-327",
+          "nombre": "Gerencia Financiera",
+          "uv": 4,
+          "requisitos": [
+            "AGE-276"
+          ]
+        },
+        {
+          "codigo": "AGE337",
+          "nombre": "Generación de Negocios",
+          "uv": 4,
+          "requisitos": [
+            "AGE-286"
+          ]
+        },
+        {
+          "codigo": "AGE-347",
+          "nombre": "Administración de Operaciones",
+          "uv": 4,
+          "requisitos": [
+            "AGE-235"
+          ]
+        },
+        {
+          "codigo": "AGE-357",
+          "nombre": "Comunicación y Mercadotecnia",
+          "uv": 4,
+          "requisitos": [
+            "AGE-305",
+            "AGE-286"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-368",
+          "nombre": "Negociación y Habilidades Directivas",
+          "uv": 4,
+          "requisitos": [
+            "AGE-266",
+            "AGE-337"
+          ]
+        },
+        {
+          "codigo": "AGE-378",
+          "nombre": "Administración Tributaria",
+          "uv": 4,
+          "requisitos": [
+            "AGE-327",
+            "AGE-266"
+          ]
+        },
+        {
+          "codigo": "AGE-388",
+          "nombre": "Desarrollo de Negocios",
+          "uv": 4,
+          "requisitos": [
+            "AGE-337"
+          ]
+        },
+        {
+          "codigo": "AGE-398",
+          "nombre": "Gestión de Procesos",
+          "uv": 4,
+          "requisitos": [
+            "AGE-347"
+          ]
+        },
+        {
+          "codigo": "AGE-408",
+          "nombre": "Mercadotecnia Gerencial",
+          "uv": 4,
+          "requisitos": [
+            "AGE-337",
+            "AGE-357"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-419",
+          "nombre": "Gerencia Estratégica",
+          "uv": 4,
+          "requisitos": [
+            "AGE-368",
+            "AGE-388"
+          ]
+        },
+        {
+          "codigo": "AGE-429",
+          "nombre": "Mercados Financieros",
+          "uv": 4,
+          "requisitos": [
+            "AGE-378",
+            "AGE-368"
+          ]
+        },
+        {
+          "codigo": "AGE-439",
+          "nombre": "Gerencia de Negocios",
+          "uv": 4,
+          "requisitos": [
+            "AGE-388"
+          ]
+        },
+        {
+          "codigo": "AGE-449",
+          "nombre": "Gestión de Riesgos y Control Interno",
+          "uv": 4,
+          "requisitos": [
+            "AGE-378",
+            "AGE-398"
+          ]
+        },
+        {
+          "codigo": "AGE-459",
+          "nombre": "Mercadotecnia Internacional",
+          "uv": 4,
+          "requisitos": [
+            "AGE-408",
+            "AGE-368"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Optativa En el campo de las Lenguas Extranjeras",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AGE-4710",
+          "nombre": "Introducción a la Actuaría",
+          "uv": 4,
+          "requisitos": [
+            "AGE-449",
+            "AGE-429"
+          ]
+        },
+        {
+          "codigo": "AGE4810",
+          "nombre": "Formulación y Evaluación de Proyectos",
+          "uv": 4,
+          "requisitos": [
+            "AGE419",
+            "AGE-429",
+            "AGE-439",
+            "AGE449",
+            "AGE-459"
+          ]
+        },
+        {
+          "codigo": "AGE-4910",
+          "nombre": "Auditoria Empresarial",
+          "uv": 4,
+          "requisitos": [
+            "AGE419",
+            "AGE-429",
+            "AGE-439",
+            "AGE449",
+            "AGE-459"
+          ]
+        },
+        {
+          "codigo": "AGE-5011",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "T:Totalidad de los períodos anteriores"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Práctica Profesional Supervisada",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Practica Profesional Supervisada",
+          "uv": null,
+          "requisitos": [
+            "T:Totalidad de los períodos anteriores"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Total impreso: TOTAL ASIGNATURAS: 50 (sin total UV impreso). Décimo período viene partido en dos columnas del trifolio (ambas tituladas DECIMO PERÍODO): Optativa Lenguas, AGE-4710, AGE4810, AGE-4910 en la columna central y AGE-5011 Seminario + Práctica Profesional Supervisada en la derecha; se unieron en un solo Décimo período y la práctica (sin código ni UV, requisito textual 'Totalidad de los períodos anteriores') va como período final extra no contado en total_asignaturas=50. Laboratorios de Tecnología Empresarial LTE 5201-5208: forman parte integral de cada espacio de aprendizaje según nota del PDF; no son asignaturas separadas, detalle: 5201 Lab. Estadístico I (AGE-194), 5202 Lab. Estadístico II (AGE-235), 5203 Lab. Financiero I (AGE-276), 5204 Lab. Financiero II (AGE-327), 5205 Lab. de Investigación (AGE-133), 5206 Lab. de Simulación Empresarial (AGE-337), 5207 Lab. Investigación de Mercados (AGE-305), 5208 Lab. Diseño de Procesos (AGE-398). Requisito huérfano: CPE0404 (de AGE-276) no existe como asignatura en la tabla. Códigos sin guion tal como impresos: CPE0304, CPE0505, AGE337, AGE4810 y requisitos AGE133, AGE204, AGE419, AGE-429/AGE449 mezclados; se conservaron literales. Optativas sin código (codigo=''). Práctica de graduación según pág.1: 300 h en emprendimiento + 500 h pasantía."
+}

@@ -1,0 +1,494 @@
+{
+  "carrera": "Licenciatura en Trabajo Social",
+  "facultad": "Ciencias Sociales",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Trabajo-Social-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "4 años. 12 períodos académicos.",
+  "total_asignaturas": 51,
+  "total_uv": 246,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Introducción a la Estadística Social",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "CP-101",
+          "nombre": "Ciencias Políticas",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "TSE-121",
+          "nombre": "Teoría Social",
+          "uv": 4,
+          "requisitos": [
+            "SC-101",
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "TSE-122",
+          "nombre": "Epistemología del Trabajo Social",
+          "uv": 4,
+          "requisitos": [
+            "FF-101",
+            "MM-100"
+          ]
+        },
+        {
+          "codigo": "PS-101",
+          "nombre": "Psicología General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TSE-123",
+          "nombre": "Historia y Campo del Trabajo Social",
+          "uv": 4,
+          "requisitos": [
+            "HH-101"
+          ]
+        },
+        {
+          "codigo": "EO-025",
+          "nombre": "Redacción General",
+          "uv": 3,
+          "requisitos": [
+            "EG-011"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "TSE-131",
+          "nombre": "Estado y Políticas Públicas",
+          "uv": 4,
+          "requisitos": [
+            "CP-101",
+            "TSE-121",
+            "TSE-123"
+          ]
+        },
+        {
+          "codigo": "TSE-132",
+          "nombre": "Teoría del Desarrollo",
+          "uv": 4,
+          "requisitos": [
+            "CP-101",
+            "TSE-121"
+          ]
+        },
+        {
+          "codigo": "TSE-133",
+          "nombre": "Demografía Social",
+          "uv": 4,
+          "requisitos": [
+            "TSE-122"
+          ]
+        },
+        {
+          "codigo": "PS-114",
+          "nombre": "Psicología Social",
+          "uv": 4,
+          "requisitos": [
+            "PS-101"
+          ]
+        },
+        {
+          "codigo": "TSE-134",
+          "nombre": "Teoría y Metodologías del Trabajo Social I",
+          "uv": 5,
+          "requisitos": [
+            "PS-101",
+            "TSE-122",
+            "TSE-123"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "TSE-211",
+          "nombre": "Gerencia Social I",
+          "uv": 4,
+          "requisitos": [
+            "TSE-131",
+            "TSE-132"
+          ]
+        },
+        {
+          "codigo": "TSE-212",
+          "nombre": "Desarrollo Local",
+          "uv": 4,
+          "requisitos": [
+            "TSE-131",
+            "TSE-132"
+          ]
+        },
+        {
+          "codigo": "TSE-213",
+          "nombre": "Investigación Cuantitativa",
+          "uv": 5,
+          "requisitos": [
+            "TSE-133"
+          ]
+        },
+        {
+          "codigo": "PS-651",
+          "nombre": "Psicología de los Procesos Sociales",
+          "uv": 4,
+          "requisitos": [
+            "PS-114"
+          ]
+        },
+        {
+          "codigo": "TSE-214",
+          "nombre": "Teoría y Metodologías del Trabajo Social II",
+          "uv": 5,
+          "requisitos": [
+            "PS-114",
+            "TSE-133",
+            "TSE-134"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "TSE-221",
+          "nombre": "Práxis Profesional del Trabajo Social I",
+          "uv": 12,
+          "requisitos": [
+            "TSE-211",
+            "TSE-212",
+            "TSE-213",
+            "TSE-214",
+            "PS-651"
+          ]
+        },
+        {
+          "codigo": "TSE-222",
+          "nombre": "Seminario I (Desarrollo Comunitario y Familia)",
+          "uv": 8,
+          "requisitos": [
+            "TSE-211",
+            "TSE-212",
+            "TSE-213",
+            "TSE-214",
+            "PS-651"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TSE-231",
+          "nombre": "Gerencia Social II",
+          "uv": 4,
+          "requisitos": [
+            "TSE-221",
+            "TSE-222"
+          ]
+        },
+        {
+          "codigo": "TSE-232",
+          "nombre": "Movimientos Sociales I",
+          "uv": 4,
+          "requisitos": [
+            "TSE-221",
+            "TSE-222"
+          ]
+        },
+        {
+          "codigo": "TSE-233",
+          "nombre": "Investigación Cualitativa",
+          "uv": 5,
+          "requisitos": [
+            "TSE-221",
+            "TSE-222"
+          ]
+        },
+        {
+          "codigo": "AN-101",
+          "nombre": "Introducción a la Antropología General",
+          "uv": 4,
+          "requisitos": [
+            "TSE-221",
+            "TSE-222"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Campo de las Humanidades",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "TSE-311",
+          "nombre": "Gerencia Social III",
+          "uv": 4,
+          "requisitos": [
+            "TSE-231"
+          ]
+        },
+        {
+          "codigo": "TSE-312",
+          "nombre": "Movimientos Sociales II",
+          "uv": 4,
+          "requisitos": [
+            "TSE-232"
+          ]
+        },
+        {
+          "codigo": "TSE-313",
+          "nombre": "Investigación Diagnóstica",
+          "uv": 5,
+          "requisitos": [
+            "TSE-233"
+          ]
+        },
+        {
+          "codigo": "AN-102",
+          "nombre": "Antropología Sociocultural",
+          "uv": 4,
+          "requisitos": [
+            "AN-101"
+          ]
+        },
+        {
+          "codigo": "TSE-314",
+          "nombre": "Teoría y Metodologías del Trabajo Social III",
+          "uv": 5,
+          "requisitos": [
+            "TSE-233"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "TSE-321",
+          "nombre": "Práxis Profesional del Trabajo Social II",
+          "uv": 12,
+          "requisitos": [
+            "TSE-311",
+            "TSE-312",
+            "TSE-313",
+            "TSE-314",
+            "AN-102"
+          ]
+        },
+        {
+          "codigo": "TSE-322",
+          "nombre": "Seminario II (Desarrollo Local)",
+          "uv": 8,
+          "requisitos": [
+            "TSE-311",
+            "TSE-312",
+            "TSE-313",
+            "TSE-314",
+            "AN-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Optativa Campo Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TSE-331",
+          "nombre": "Diseño y Gestión de Políticas Públicas",
+          "uv": 4,
+          "requisitos": [
+            "TSE-321",
+            "TSE-322"
+          ]
+        },
+        {
+          "codigo": "TSE-332",
+          "nombre": "Legislación Social",
+          "uv": 4,
+          "requisitos": [
+            "TSE-321",
+            "TSE-322"
+          ]
+        },
+        {
+          "codigo": "TSE-333",
+          "nombre": "Investigación Acción",
+          "uv": 5,
+          "requisitos": [
+            "TSE-321",
+            "TSE-322"
+          ]
+        },
+        {
+          "codigo": "TSE-334",
+          "nombre": "Teoría y Metodologías del Trabajo Social IV",
+          "uv": 5,
+          "requisitos": [
+            "TSE-321",
+            "TSE-322"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "TSE-411",
+          "nombre": "Evaluación de Políticas Públicas",
+          "uv": 4,
+          "requisitos": [
+            "TSE-331"
+          ]
+        },
+        {
+          "codigo": "TSE-412",
+          "nombre": "Economía Política",
+          "uv": 4,
+          "requisitos": [
+            "TSE-332"
+          ]
+        },
+        {
+          "codigo": "TSE-413",
+          "nombre": "Investigación Evaluativa",
+          "uv": 5,
+          "requisitos": [
+            "TSE-333"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Campo de las Lenguas Extranjeras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TSE-414",
+          "nombre": "Educación popular y participación",
+          "uv": 4,
+          "requisitos": [
+            "TSE-333",
+            "TSE-334"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "TSE-421",
+          "nombre": "Seguridad Social",
+          "uv": 4,
+          "requisitos": [
+            "TSE-411",
+            "TSE-412"
+          ]
+        },
+        {
+          "codigo": "TSE-422",
+          "nombre": "Sistematización de Experiencias",
+          "uv": 4,
+          "requisitos": [
+            "TSE-413"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Campo de Arte y Deportes",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TSE-423",
+          "nombre": "Teoría y Metodologías de Trabajo Social V",
+          "uv": 5,
+          "requisitos": [
+            "TSE-413",
+            "TSE-414"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "TSE-431",
+          "nombre": "Práxis Profesional del Trabajo Social III",
+          "uv": 12,
+          "requisitos": []
+        },
+        {
+          "codigo": "TSE-432",
+          "nombre": "Seminario III (Trabajo Social Contemporáneo)",
+          "uv": 8,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Documento VOAE de 2 páginas; la tabla del plan está en la página 2, columna izquierda y central. La columna derecha de la página 2 es la tabla de EQUIVALENCIAS (plan actual TS-xxx POR nuevo plan TSE-xxx) y NO forma parte de los períodos; no se incluyó en periodos. Nota al pie del PDF: 'Plan de estudio de Trabajo Social aprobado en acuerdo N.481-99, Acta N.305, Consejo Universitario UNAH.' El documento no imprime total general de asignaturas ni de UV: total_asignaturas=51 y total_uv=246 son la suma de la tabla transcrita. Totales impresos por período: 1.º 20, 2.º 23, 3.º 21, 4.º 22, 6.º 20, 7.º 23, 8.º 20, 9.º 21, 11.º 16; el 5.º, 10.º y 12.º no imprimen total (suman 20, 21 y 20 UV respectivamente). ANOMALÍA: el séptimo período imprime Total 23 UV, pero sus asignaturas suman 22 UV (4+4+5+4+5); se conserva el UV de cada asignatura tal como está impreso y total_uv=246 refleja la suma de asignaturas, no la de totales impresos (que daría 247). Optativas sin código (en la columna Código dice 'Optativa'; se registran con codigo=\"\" y 'Optativa' antepuesto al nombre): Optativa Campo de las Humanidades (3 UV, 6.º, requisito 'Ninguna'), Optativa Campo Ciencias Naturales (3 UV, 9.º), Optativa Campo de las Lenguas Extranjeras (4 UV, 10.º) y Optativa Campo de Arte y Deportes (3 UV, 11.º). Requisito textual del décimo segundo período, compartido por TSE-431 y TSE-432: 'Aprobados 49 espacios de aprendizaje, según plan de estudio' (coincide con las 49 asignaturas de los períodos 1.º a 11.º); se registra requisitos=[] en ambas. Requisitos impresos sin guion normalizados con guion: 'SC 101' → SC-101 (CP-101) y 'MM 100' → MM-100 (TSE-122); 'AN- 102' → AN-102. Grafías conservadas tal cual: 'Práxis' con tilde en TSE-221/TSE-321/TSE-431, 'Educación popular y participación' con minúscula en TSE-414 y 'Teoría y Metodologías de Trabajo Social V' (sin 'del') en TSE-423 frente a 'del Trabajo Social' en I-IV. Práxis Profesional I/II/III (12 UV c/u) y Seminarios I/II/III (8 UV c/u) están integrados en el plan en los períodos 5.º, 8.º y 12.º; según la página 1, los requisitos de graduación incluyen 1620 horas de Praxis Profesional del Trabajo Social I, II y III y 1080 horas de Seminario I, II y III. Disponible en UNAH Ciudad Universitaria."
+}

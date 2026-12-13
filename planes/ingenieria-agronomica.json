@@ -1,0 +1,521 @@
+{
+  "carrera": "Ingeniería Agronómica",
+  "facultad": "Ingeniería",
+  "fuente_url": "https://www.unah.edu.hn/assets/UNAH/plan-de-estudios/CURLA-Ingenieria-Agronomica-2024.pdf",
+  "revision": "última revisión marzo 2024",
+  "duracion": "de 4 a 5 años",
+  "total_asignaturas": 55,
+  "total_uv": 194,
+  "periodos": [
+    {
+      "nombre": "Primer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Esapañol",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-103",
+          "nombre": "Química General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "APV-110",
+          "nombre": "Seminario de Introducción",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "DI-210",
+          "nombre": "Botánica General",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "DI-221",
+          "nombre": "Zoología General",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "QQ-201",
+          "nombre": "Química Analítica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-103"
+          ]
+        },
+        {
+          "codigo": "QQ-221",
+          "nombre": "Química Orgánica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-103"
+          ]
+        },
+        {
+          "codigo": "DI-220",
+          "nombre": "Botánica Sistemática",
+          "uv": 4,
+          "requisitos": [
+            "DI-210"
+          ]
+        },
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva General",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-311",
+          "nombre": "Bioquímica",
+          "uv": 4,
+          "requisitos": [
+            "BI-121",
+            "QQ-221"
+          ]
+        },
+        {
+          "codigo": "SIA-232",
+          "nombre": "Ecología",
+          "uv": 4,
+          "requisitos": [
+            "DI-220",
+            "APV-110"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AIA-211",
+          "nombre": "Dibujo",
+          "uv": 2,
+          "requisitos": [
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva General",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "APV-221",
+          "nombre": "Fisiología Vegetal",
+          "uv": 4,
+          "requisitos": [
+            "DI-210",
+            "QQ-311"
+          ]
+        },
+        {
+          "codigo": "FS-100",
+          "nombre": "Física General",
+          "uv": 4,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva General",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "APV-213",
+          "nombre": "Entomología General",
+          "uv": 4,
+          "requisitos": [
+            "DI-221"
+          ]
+        },
+        {
+          "codigo": "APV-231",
+          "nombre": "Propagación de Plantas",
+          "uv": 3,
+          "requisitos": [
+            "APV-221"
+          ]
+        },
+        {
+          "codigo": "AIA-220",
+          "nombre": "Topografía",
+          "uv": 4,
+          "requisitos": [
+            "AIA-211"
+          ]
+        },
+        {
+          "codigo": "AIA-223",
+          "nombre": "Mecanización Agrícola I",
+          "uv": 3,
+          "requisitos": [
+            "FS-100",
+            "AIA-211"
+          ]
+        },
+        {
+          "codigo": "APA-210",
+          "nombre": "Anatomía y Fisiología Animal",
+          "uv": 3,
+          "requisitos": [
+            "DI-221",
+            "QQ-311"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva General",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "APA-211",
+          "nombre": "Nutrición y Alimentación animal",
+          "uv": 5,
+          "requisitos": [
+            "APA-210"
+          ]
+        },
+        {
+          "codigo": "ASL-212",
+          "nombre": "Introducción a las Ciencias del Suelo",
+          "uv": 5,
+          "requisitos": [
+            "AA-210"
+          ]
+        },
+        {
+          "codigo": "APV-225",
+          "nombre": "Fitopatología",
+          "uv": 4,
+          "requisitos": [
+            "APV-221",
+            "APV-213"
+          ]
+        },
+        {
+          "codigo": "AIA-335",
+          "nombre": "Hidráulica Agrícola",
+          "uv": 4,
+          "requisitos": [
+            "FS-100",
+            "AIA-220"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva Específica",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "ASL-222",
+          "nombre": "Fertilidad de Suelos y Fertilizantes",
+          "uv": 4,
+          "requisitos": [
+            "ASL-212"
+          ]
+        },
+        {
+          "codigo": "APA-310",
+          "nombre": "Bovinotecnia",
+          "uv": 3,
+          "requisitos": [
+            "APA-211"
+          ]
+        },
+        {
+          "codigo": "APA-325",
+          "nombre": "Porcinotecnia",
+          "uv": 3,
+          "requisitos": [
+            "APA-211"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "APA-430",
+          "nombre": "Avicultura",
+          "uv": 3,
+          "requisitos": [
+            "APA-211"
+          ]
+        },
+        {
+          "codigo": "APA-315",
+          "nombre": "Biometría I",
+          "uv": 4,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "AIA-324",
+          "nombre": "Mecanización Agrícola II",
+          "uv": 3,
+          "requisitos": [
+            "AIA-223"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva Específica",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "APV-330",
+          "nombre": "Olericultura",
+          "uv": 4,
+          "requisitos": [
+            "APV-225",
+            "ASL-222",
+            "AIA-223"
+          ]
+        },
+        {
+          "codigo": "APV-321",
+          "nombre": "Genética General",
+          "uv": 4,
+          "requisitos": [
+            "APA-315"
+          ]
+        },
+        {
+          "codigo": "APV-350",
+          "nombre": "Cultivo de Granos",
+          "uv": 4,
+          "requisitos": [
+            "APV-225",
+            "ASL-222",
+            "AIA-223"
+          ]
+        },
+        {
+          "codigo": "APV-320",
+          "nombre": "Biometría II",
+          "uv": 4,
+          "requisitos": [
+            "APA-315"
+          ]
+        },
+        {
+          "codigo": "APV-360",
+          "nombre": "Fruticultura",
+          "uv": 4,
+          "requisitos": [
+            "APV-225",
+            "ASL-222",
+            "APV-231"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "AIA-336",
+          "nombre": "Riego y Drenaje",
+          "uv": 4,
+          "requisitos": [
+            "AIA-335",
+            "APV-350"
+          ]
+        },
+        {
+          "codigo": "EAA-315",
+          "nombre": "Economía Agrícola",
+          "uv": 3,
+          "requisitos": [
+            "MM-201",
+            "APV-350",
+            "APA-310"
+          ]
+        },
+        {
+          "codigo": "EAA-421",
+          "nombre": "Administración de Agronegocios",
+          "uv": 4,
+          "requisitos": [
+            "APA-310",
+            "APA-325",
+            "APV-330",
+            "APA-430",
+            "APV-350",
+            "APV-360"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "ASL-423",
+          "nombre": "Conservación de Suelos",
+          "uv": 4,
+          "requisitos": [
+            "ASL-222",
+            "SIA-232",
+            "AIA-335"
+          ]
+        },
+        {
+          "codigo": "APV-460",
+          "nombre": "Cultivos Industriales",
+          "uv": 4,
+          "requisitos": [
+            "APV-225",
+            "ASL-222"
+          ]
+        },
+        {
+          "codigo": "APV-450",
+          "nombre": "Fitomejoramiento",
+          "uv": 4,
+          "requisitos": [
+            "APV-321",
+            "APV-350",
+            "APA-320"
+          ]
+        },
+        {
+          "codigo": "APA-422",
+          "nombre": "Mejoramiento Animal",
+          "uv": 4,
+          "requisitos": [
+            "APV-321",
+            "AP-310",
+            "APA-325"
+          ]
+        },
+        {
+          "codigo": "EAA-431",
+          "nombre": "Extensión Rural",
+          "uv": 4,
+          "requisitos": [
+            "EAA-421"
+          ]
+        },
+        {
+          "codigo": "APA-",
+          "nombre": "Seminario Taller de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "Último Periodo Académico"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "PDF VOAE oficial más reciente localizado en dominios unah.edu.hn; es el enlace 'Descargar Plan de estudios' de la oferta académica oficial https://www.unah.edu.hn/oferta-academica/carrera/45 (Facultad de Ingeniería, UNAH Campus Atlántida/CURLA, duración 5.0 años en la oferta; el PDF imprime 'Duración de la Carrera: de 4 a 5 años'). Versiones anteriores localizadas: marzo 2022, marzo 2021 y marzo 2019.",
+    "El PDF indica: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General última revisión marzo 2024'. Grado académico: Licenciatura. Título a obtener: Ingeniero Agrónomo.",
+    "Totales calculados de la tabla (el PDF no imprime totales ni subtotales por período): 55 asignaturas y 194 UV sumando solo las UV impresas. Quedan fuera de la suma 5 electivas sin UV impresa (uv=null): 4 Electiva General y la segunda Electiva Específica (tercer período/tercer año); la primera Electiva Específica sí imprime 3 UV. Las electivas tampoco imprimen código (codigo='') ni requisito (requisitos=[] por casilla en blanco, no por 'Ninguno' impreso). Nota al pie del PDF: '* Para las Electivas Generales y Específicas consultar Departamentos'.",
+    "La Práctica Profesional Supervisada no viene como asignatura/período en la tabla, por lo que no se añadió como período; los requisitos de graduación impresos son: aprobar todas las asignaturas, 60 horas de trabajo comunitario (30 en la carrera y 30 en VOAE) y 800 horas de práctica profesional supervisada o tesis.",
+    "Orientaciones/especialidades: el plan no trae orientaciones curriculares en la tabla; la página 1 menciona posibilidad de seguir especialidades y posgrados como fitomejoramiento, genética, biometría, suelos, agroforestería, manejo de pastos y forrajes y recursos naturales en el extranjero a través de cooperación internacional.",
+    "Anomalías conservadas tal como se imprimen, sin inventar correcciones: EG-011 figura como 'Esapañol'; Hidráulica Agrícola figura con código '3AIA-335' y se normalizó a 'AIA-335' porque así lo citan los requisitos de AIA-336 y ASL-423; Seminario Taller de Investigación figura con código incompleto 'APA-' y requisito textual 'Último Periodo Académico' (no es un código).",
+    "Requisitos citados que no existen como código en la tabla: 'AA-210' (requisito de ASL-212), 'APA-320' (requisito de APV-450; en la tabla existe APV-320 Biometría II) y 'AP-310' (requisito de APA-422; en la tabla existe APA-310 Bovinotecnia). Se conservaron literales.",
+    "EAA-421 Administración de Agronegocios imprime seis requisitos en tres líneas (APA-310, APA-325 / APV-330, APA-430 / APV-350, APV-360); se transcribieron los seis.",
+    "Los nombres de período incluyen el año para desambiguar: en el PDF el año solo se imprime en el primer período de cada año y el último bloque (columna derecha) solo dice 'TERCER PERÍODO', asignado aquí a cuarto año por secuencia. La introducción del PDF contiene además un error de plantilla: dice 'presente Profesional de la carrera de Ingeniería Mecánica Industrial'."
+  ]
+}

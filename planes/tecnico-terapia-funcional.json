@@ -1,0 +1,275 @@
+{
+  "carrera": "Técnico Universitario en Terapia Funcional",
+  "facultad": "Ciencias Médicas",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Terapia-Funcional-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "2.5 años teórico-prácticos y medio año de Servicio Social; en total 3 años (PDF). La oferta indica 2.5 años.",
+  "total_asignaturas": 38,
+  "total_uv": 120,
+  "periodos": [
+    {
+      "nombre": "Primer período Primer año",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español Gral.",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AM-100",
+          "nombre": "Anatomía Musc. Esquelética",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFB-100",
+          "nombre": "Física-Biomecánica",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFF-100",
+          "nombre": "Educación Física para TF",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFR-100",
+          "nombre": "Introducción a la Rehabilitación",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período (Primer año)",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TPF-100",
+          "nombre": "Psicología para Terapia Funcional",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFH-101",
+          "nombre": "Histología Embriología",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFA-101",
+          "nombre": "Primeros Auxilios",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFG-101",
+          "nombre": "Gimnasia Terapéutica",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período (Primer año)",
+      "asignaturas": [
+        {
+          "codigo": "TFA-100",
+          "nombre": "Anatomía Funcional",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFN-101",
+          "nombre": "Fisiología Neuro-muscular",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFF-101",
+          "nombre": "Fisioterapia",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "MR-010",
+          "nombre": "Ejercicios Terapéuticos I",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "MR-021",
+          "nombre": "Evaluaciones Terapéuticas I",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "FF-206",
+          "nombre": "Ética",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "IB-001",
+          "nombre": "Inglés",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MR-022",
+          "nombre": "Evaluaciones Terapéuticas II",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "MR-011",
+          "nombre": "Ejercicios Terapeuticos II",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFN-102",
+          "nombre": "Neurología para Terapia Funcional",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFM-101",
+          "nombre": "Masaje",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período (Segundo año)",
+      "asignaturas": [
+        {
+          "codigo": "MR-060",
+          "nombre": "Práctica Supervisada I",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFT-101",
+          "nombre": "Terapia Ocupacional I",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFP100",
+          "nombre": "Pediatría para TF",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFO-101",
+          "nombre": "Ortopedia Traumatología",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFP-101",
+          "nombre": "Patología para rehabilitación",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "EN-100",
+          "nombre": "Métodos de investigación",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período (Segundo año)",
+      "asignaturas": [
+        {
+          "codigo": "MR-061",
+          "nombre": "Práctica Supervisada II",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFT-102",
+          "nombre": "Terapia Ocupacional II",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "MR-023",
+          "nombre": "Evaluaciones Terapéuticas III",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "MR-012",
+          "nombre": "Ejercicios Terapéuticos III",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "MR-051",
+          "nombre": "Rehabilitación basada en la comunidad I",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "MR-070",
+          "nombre": "Ortesis y Prótesis",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "TFT-103",
+          "nombre": "Terapia Ocupacional III",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "MR-052",
+          "nombre": "Rehabilitación Basada en la Comunidad II",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MR-062",
+          "nombre": "Práctica Supervisada III",
+          "uv": 8,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Oferta: presencial, solo CU, 'No Disponible' y compite por cupo, taller de inducción. El PDF no imprime totales: 38 asignaturas y 120 UV son conteo/suma de la tabla (sumas por período 22, 15, 20, 19, 16, 12, 16); la página DAFT de la carrera indica 119 créditos, 1 menos que la suma de la tabla, sin que el PDF permita ubicar la diferencia. TODOS los requisitos son textuales secuenciales (requisitos=[] en todas las filas salvo 'Ninguno' del primer período y SC-101): segundo período 'Aprobar 1er periodo' (excepto SC-101 Ninguno); tercero 'Aprobar 2do periodo'; primer período de segundo año 'Aprobar 1er año'; segundo 'Aprobar 1er periodo 2do año'; tercero 'Aprobar 2do periodo 2do año'; tercer año 'Aprobar 1er y 2do año'. El PDF lo confirma: 'para poder cursar cada período académico debe haberse aprobado en su totalidad el período anterior'. El Servicio Social obligatorio de seis meses y la monografía son requisitos de graduación, sin fila en la tabla. Código TFP100 impreso sin guion, tal cual. Encabezados reiniciados por año, desambiguados entre paréntesis."
+}

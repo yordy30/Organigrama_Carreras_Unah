@@ -1,0 +1,435 @@
+{
+  "carrera": "Ingeniería en Ciencias Acuícolas y Recursos Marinos Costeros",
+  "facultad": "Ciencias",
+  "fuente_url": "https://www.unah.edu.hn/assets/UNAH/plan-de-estudios/CURLP-Ingenieria-en-Ciencias-Acuicolas-y-Recurso-Marino-Costero-2024.pdf",
+  "revision": "última revisión marzo 2024",
+  "duracion": "5 años (10 períodos), solo en UNAH Campus Choluteca (CURLP)",
+  "total_asignaturas": 48,
+  "total_uv": 201,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemáticas",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FS-104",
+          "nombre": "Física",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EO-025",
+          "nombre": "Redacción General",
+          "uv": 3,
+          "requisitos": [
+            "EG-011"
+          ]
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Ingles I",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "PO-940",
+          "nombre": "Psicología Industrial",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "MM-201",
+          "nombre": "Calculo I",
+          "uv": 4,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "QQ-103",
+          "nombre": "Química General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Ingles II",
+          "uv": 3,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "ICA-101",
+          "nombre": "Introducción a la Acuacultura",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "ICA-109",
+          "nombre": "Informática",
+          "uv": 4,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "MM-241",
+          "nombre": "Bioestadística",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "QQ-221",
+          "nombre": "Química orgánica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-103"
+          ]
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "ICA-102",
+          "nombre": "Calidad de agua",
+          "uv": 5,
+          "requisitos": [
+            "ICA-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "ICA-112",
+          "nombre": "Métodos de investigación",
+          "uv": 4,
+          "requisitos": [
+            "MM-241"
+          ]
+        },
+        {
+          "codigo": "ICA-107",
+          "nombre": "Producción Larvaria",
+          "uv": 5,
+          "requisitos": [
+            "ICA-102"
+          ]
+        },
+        {
+          "codigo": "ICA-115",
+          "nombre": "Gestión y desempeño ambiental",
+          "uv": 5,
+          "requisitos": [
+            "BI-130"
+          ]
+        },
+        {
+          "codigo": "MB-211",
+          "nombre": "Microbiología general",
+          "uv": 3,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "CF-014",
+          "nombre": "Contabilidad general",
+          "uv": 4,
+          "requisitos": [
+            "MM-241"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "ICA-118",
+          "nombre": "Contabilidad de Costos",
+          "uv": 4,
+          "requisitos": [
+            "CF-104"
+          ]
+        },
+        {
+          "codigo": "ICA-116",
+          "nombre": "Biología Marina Costero",
+          "uv": 5,
+          "requisitos": [
+            "ICA-115"
+          ]
+        },
+        {
+          "codigo": "ICA-124",
+          "nombre": "Bioquímica de Alimentos",
+          "uv": 5,
+          "requisitos": [
+            "QQ-221"
+          ]
+        },
+        {
+          "codigo": "ICA-103",
+          "nombre": "Manejo de Finca",
+          "uv": 5,
+          "requisitos": [
+            "ICA-107"
+          ]
+        },
+        {
+          "codigo": "RR-171-191",
+          "nombre": "Arte o Deporte (Natación RR-174)",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "ICA-125",
+          "nombre": "Administración I",
+          "uv": 4,
+          "requisitos": [
+            "ICA-118"
+          ]
+        },
+        {
+          "codigo": "ICA-119",
+          "nombre": "Economía Acuícola",
+          "uv": 4,
+          "requisitos": [
+            "ICA-118"
+          ]
+        },
+        {
+          "codigo": "ICA-122",
+          "nombre": "Oceanografía",
+          "uv": 4,
+          "requisitos": [
+            "ICA-116"
+          ]
+        },
+        {
+          "codigo": "ICA-114",
+          "nombre": "Limnología",
+          "uv": 5,
+          "requisitos": [
+            "ICA-116"
+          ]
+        },
+        {
+          "codigo": "ICA-105",
+          "nombre": "Nutrición Animal",
+          "uv": 4,
+          "requisitos": [
+            "ICA-103"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "CI-105",
+          "nombre": "Mercadotecnia",
+          "uv": 4,
+          "requisitos": [
+            "ICA-125"
+          ]
+        },
+        {
+          "codigo": "ICA-111",
+          "nombre": "Administración II",
+          "uv": 4,
+          "requisitos": [
+            "ICA-125"
+          ]
+        },
+        {
+          "codigo": "ICA-120",
+          "nombre": "Ingeniería Económica",
+          "uv": 4,
+          "requisitos": [
+            "ICA-119"
+          ]
+        },
+        {
+          "codigo": "ICA-113",
+          "nombre": "Ecología Marino Costera",
+          "uv": 5,
+          "requisitos": [
+            "ICA-122"
+          ]
+        },
+        {
+          "codigo": "ICA-117",
+          "nombre": "Procesamiento de Productos Acuícolas",
+          "uv": 5,
+          "requisitos": [
+            "ICA-103"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "ICA-106",
+          "nombre": "Manejos de recursos de vida Silvestre",
+          "uv": 4,
+          "requisitos": [
+            "ICA-116"
+          ]
+        },
+        {
+          "codigo": "ICA-110",
+          "nombre": "Patología acuática",
+          "uv": 5,
+          "requisitos": [
+            "MB-211"
+          ]
+        },
+        {
+          "codigo": "TL-122",
+          "nombre": "Microbiología de alimentos",
+          "uv": 4,
+          "requisitos": [
+            "MB-211",
+            "ICA-124"
+          ]
+        },
+        {
+          "codigo": "ICA-108",
+          "nombre": "Aseguramiento y control de calidad",
+          "uv": 5,
+          "requisitos": [
+            "ICA-117"
+          ]
+        },
+        {
+          "codigo": "ICA-128",
+          "nombre": "Ecoturismo**",
+          "uv": null,
+          "requisitos": []
+        },
+        {
+          "codigo": "ICA-126",
+          "nombre": "Genética**",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "ICA-127",
+          "nombre": "Administración de recursos humanos**",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "ICA-121",
+          "nombre": "Formulación y evaluación de proyectos",
+          "uv": 4,
+          "requisitos": [
+            "ICA-111",
+            "ICA-120"
+          ]
+        },
+        {
+          "codigo": "ICA-104",
+          "nombre": "Calidad total",
+          "uv": 4,
+          "requisitos": [
+            "ICA-108"
+          ]
+        },
+        {
+          "codigo": "ICA-130",
+          "nombre": "Seminario taller de investigación",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Carrera de centro regional: se imparte solo en UNAH Campus Choluteca (CURLP), según la oferta académica y la pág. 1 del PDF. Totales impresos en pág. 1: 48 asignaturas, 201 UV. La tabla lista 50 filas; las UV impresas suman 201 (sin ICA-128 ni ICA-127, cuyas casillas UV vienen en blanco, uv=null). UV por período: 22, 20, 20, 21, 21, 22, 21, 22, 20 (+2 electivas sin UV), 12. El conteo de filas (50) es dos más que las 48 impresas, lo que sugiere que las tres asignaturas marcadas '**' del noveno período (ICA-128 Ecoturismo, ICA-126 Genética 2 UV, ICA-127 Administración de recursos humanos) son electivas de las que se cursa una (48 = 47 fijas + 1 electiva); pero el PDF no trae nota al pie que explique el '**' ni las UV de ICA-128 e ICA-127, así que no se asumió cuál se cursa ni se ajustó la suma: si la electiva fuera ICA-126 (2 UV), el recorrido sumaría 201 UV como impreso; si fuera una de las sin UV, no se puede verificar. total_asignaturas y total_uv son los impresos (48/201). Requisito textual: ICA-130 Seminario taller de investigación trae '*' con nota al pie: '*Haber cursado todas las Asignaturas del plan de estudio o puede cursarse al mismo tiempo solamente con las dos últimas asignaturas (ICA-121, ICA-104)' (requisitos=[]). Requisito huérfano: CF-104 (requisito de ICA-118 Contabilidad de Costos; en el plan la contabilidad general es CF-014). Código tal como impreso: 'RR-171-191 (Natación RR-174)' para Arte o Deporte. ICA-113/ICA-117: los nombres se parten en la tabla ('Ecología Marino Costera' / 'Procesamiento de Productos Acuícolas') con las UV y requisitos desplazados una línea; se registraron como ICA-113 Ecología Marino Costera 5 UV (ICA-122) e ICA-117 Procesamiento de Productos Acuícolas 5 UV (ICA-103). Práctica Profesional Supervisada de 800 horas como requisito de graduación (pág. 1), no aparece como período en la tabla. El PDF advierte que es una síntesis informativa y su versión oficial está en la Secretaría General, última revisión marzo 2024; es el PDF enlazado en la oferta académica (no se localizó versión 2025/2026 en dominios unah.edu.hn)."
+}

@@ -1,0 +1,432 @@
+{
+  "carrera": "Licenciatura en Administración Pública",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Administracion-Publica-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "4 a 5 años",
+  "total_asignaturas": 50,
+  "total_uv": 205,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Campo de Humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Campo de Arte/Deporte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-101",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Campo de Lenguas Extranjeras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "MM-100",
+          "nombre": "Introducción a la Estadística Social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "ID-101",
+          "nombre": "Introducción al Estudio del Derecho",
+          "uv": 5,
+          "requisitos": [
+            "CS-101"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Campo Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "MM-200",
+          "nombre": "Estadística General",
+          "uv": 4,
+          "requisitos": [
+            "MM-100"
+          ]
+        },
+        {
+          "codigo": "MM-114",
+          "nombre": "Matemáticas I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "TD-101",
+          "nombre": "Teoría General del Estado",
+          "uv": 4,
+          "requisitos": [
+            "ID-101"
+          ]
+        },
+        {
+          "codigo": "PS-101",
+          "nombre": "Psicología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MI-101",
+          "nombre": "Métodos y Técnicas de la Investigación",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "AR-100",
+          "nombre": "Teoría Administrativa",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EM-101",
+          "nombre": "Economía I Adm. Pub",
+          "uv": 4,
+          "requisitos": [
+            "MM-114"
+          ]
+        },
+        {
+          "codigo": "CP-101",
+          "nombre": "Ciencias Políticas",
+          "uv": 4,
+          "requisitos": [
+            "TD-101"
+          ]
+        },
+        {
+          "codigo": "PS-123",
+          "nombre": "Psicología Social",
+          "uv": 5,
+          "requisitos": [
+            "PS-101"
+          ]
+        },
+        {
+          "codigo": "CB-100",
+          "nombre": "Contabilidad I",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "AR-101",
+          "nombre": "Introducción Estudio de la Administración Publica",
+          "uv": 4,
+          "requisitos": [
+            "AR-100"
+          ]
+        },
+        {
+          "codigo": "EM-102",
+          "nombre": "Economía II Adm. Pub.",
+          "uv": 4,
+          "requisitos": [
+            "EM-101"
+          ]
+        },
+        {
+          "codigo": "TD-102",
+          "nombre": "Derecho Constitucional",
+          "uv": 4,
+          "requisitos": [
+            "CP-101"
+          ]
+        },
+        {
+          "codigo": "RH-100",
+          "nombre": "Relaciones Humanas",
+          "uv": 5,
+          "requisitos": [
+            "PS-123"
+          ]
+        },
+        {
+          "codigo": "APC-101",
+          "nombre": "Contabilidad II",
+          "uv": 5,
+          "requisitos": [
+            "CB-100"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "JA-102",
+          "nombre": "Jefatura Administrativa",
+          "uv": 3,
+          "requisitos": [
+            "AR-101"
+          ]
+        },
+        {
+          "codigo": "APD-102",
+          "nombre": "Administración para el Desarrollo",
+          "uv": 4,
+          "requisitos": [
+            "AR-101"
+          ]
+        },
+        {
+          "codigo": "DT103",
+          "nombre": "Derecho Administrativo I",
+          "uv": 5,
+          "requisitos": [
+            "TD-102"
+          ]
+        },
+        {
+          "codigo": "RP-101",
+          "nombre": "Relaciones Publicas",
+          "uv": 5,
+          "requisitos": [
+            "RH-100"
+          ]
+        },
+        {
+          "codigo": "APC-102",
+          "nombre": "Contabilidad III",
+          "uv": 4,
+          "requisitos": [
+            "APC-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "AP-102",
+          "nombre": "Administración de Personal I",
+          "uv": 5,
+          "requisitos": [
+            "JA-102"
+          ]
+        },
+        {
+          "codigo": "AR-103",
+          "nombre": "Administración Publica Hondureña",
+          "uv": 3,
+          "requisitos": [
+            "APD-102"
+          ]
+        },
+        {
+          "codigo": "DT-104",
+          "nombre": "Derecho Administrativo II",
+          "uv": 5,
+          "requisitos": [
+            "DT-103"
+          ]
+        },
+        {
+          "codigo": "RI103",
+          "nombre": "Relaciones Internacionales",
+          "uv": 3,
+          "requisitos": [
+            "TD-102"
+          ]
+        },
+        {
+          "codigo": "IE-102",
+          "nombre": "Integración Regional",
+          "uv": 3,
+          "requisitos": [
+            "TD-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "AP-103",
+          "nombre": "Administración Personal II",
+          "uv": 5,
+          "requisitos": [
+            "AP-102"
+          ]
+        },
+        {
+          "codigo": "APM-104",
+          "nombre": "Administración Municipal y Gobierno Local",
+          "uv": 5,
+          "requisitos": [
+            "AR-103"
+          ]
+        },
+        {
+          "codigo": "FP-100",
+          "nombre": "Finanzas Publica",
+          "uv": 4,
+          "requisitos": [
+            "DT-104"
+          ]
+        },
+        {
+          "codigo": "AR-112",
+          "nombre": "Administración Entes Paraestatales",
+          "uv": 3,
+          "requisitos": [
+            "APD-102"
+          ]
+        },
+        {
+          "codigo": "TO-100",
+          "nombre": "Teoría de la Organización",
+          "uv": 3,
+          "requisitos": [
+            "APF-109"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "AP-104",
+          "nombre": "Administración de Personal III",
+          "uv": 4,
+          "requisitos": [
+            "AP-103"
+          ]
+        },
+        {
+          "codigo": "AR-115",
+          "nombre": "Administración de Materiales del gobierno",
+          "uv": 5,
+          "requisitos": [
+            "AR-103"
+          ]
+        },
+        {
+          "codigo": "APF-109",
+          "nombre": "Administración Financiera y Tributaria",
+          "uv": 5,
+          "requisitos": [
+            "FP-100"
+          ]
+        },
+        {
+          "codigo": "TP-102",
+          "nombre": "Teoría de la Planificación",
+          "uv": 5,
+          "requisitos": [
+            "APD-102"
+          ]
+        },
+        {
+          "codigo": "OM-103",
+          "nombre": "Organización y Métodos I",
+          "uv": 5,
+          "requisitos": [
+            "APD-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "EA-101",
+          "nombre": "Ética Administrativa",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "PE-100",
+          "nombre": "Presupuestos Públicos",
+          "uv": 3,
+          "requisitos": [
+            "APF-109"
+          ]
+        },
+        {
+          "codigo": "APA-110",
+          "nombre": "Administración de Aduanas",
+          "uv": 3,
+          "requisitos": [
+            "APF-109"
+          ]
+        },
+        {
+          "codigo": "OM-104",
+          "nombre": "Organización y Métodos II",
+          "uv": 5,
+          "requisitos": [
+            "OM-103"
+          ]
+        },
+        {
+          "codigo": "SAP-002",
+          "nombre": "Seminario/Taller de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "T:Tener aprobadas todas las clases; estar en último período y el número de asignaturas en base al índice académico"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Sin totales impresos en el PDF; 50 asignaturas por conteo de la tabla. Campos de formación general sin código (codigo=''): Humanidades, Arte/Deporte, Lenguas Extranjeras, Ciencias Naturales. Requisito huérfano: CS-101 (de ID-101) no existe en la tabla (existe SC-101 Sociología); se conservó literal. TO-100 (8.º período) cita como requisito APF-109, que en la tabla está en 9.º período (requisito hacia adelante, tal como impreso). Códigos sin guion tal como impresos: DT103, RI103; DT-104 cita DT-103. SAP-002 requisito textual: 'Tener aprobadas todas las clases. Estar en ultimo período y el numero de asignaturas en base al indice académico'. Práctica profesional de 800 h y 40 h de servicio social solo como requisitos de graduación (pág.1), no como asignatura/período."
+}

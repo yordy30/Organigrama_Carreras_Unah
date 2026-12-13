@@ -1,0 +1,368 @@
+{
+  "carrera": "Licenciatura en Historia",
+  "facultad": "Ciencias Sociales",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Historia-2023.pdf",
+  "revision": "última revisión marzo, 2023",
+  "duracion": "4 años. 9 períodos académicos.",
+  "total_asignaturas": 41,
+  "total_uv": 174,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "AN-101",
+          "nombre": "Antropología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-708",
+          "nombre": "Introducción a la Historia",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "HH-407",
+          "nombre": "Historia Universal I",
+          "uv": 4,
+          "requisitos": [
+            "AN-101",
+            "HH-708"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Intro a las Estadística social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EE-101",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Opt. Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "HH-416",
+          "nombre": "Historia Universal II",
+          "uv": 4,
+          "requisitos": [
+            "HH-407"
+          ]
+        },
+        {
+          "codigo": "HH-515",
+          "nombre": "Historia de América I",
+          "uv": 4,
+          "requisitos": [
+            "HH-407"
+          ]
+        },
+        {
+          "codigo": "MM-116",
+          "nombre": "Intro. a la Computación",
+          "uv": 4,
+          "requisitos": [
+            "MM-100"
+          ]
+        },
+        {
+          "codigo": "HH-717",
+          "nombre": "Métodos de Investigación Histórica I",
+          "uv": 4,
+          "requisitos": [
+            "HH-708"
+          ]
+        },
+        {
+          "codigo": "CP-101",
+          "nombre": "Ciencias Políticas",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "HH-425",
+          "nombre": "Historia universal III",
+          "uv": 4,
+          "requisitos": [
+            "HH-416"
+          ]
+        },
+        {
+          "codigo": "HH-524",
+          "nombre": "Historia América II",
+          "uv": 4,
+          "requisitos": [
+            "HH-515"
+          ]
+        },
+        {
+          "codigo": "HH-607",
+          "nombre": "Historia de Honduras I",
+          "uv": 4,
+          "requisitos": [
+            "HH-101",
+            "HH-515"
+          ]
+        },
+        {
+          "codigo": "HH-726",
+          "nombre": "Métodos de Invt. Hist. II",
+          "uv": 4,
+          "requisitos": [
+            "HH-717",
+            "MM-116"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Idioma Extranjero",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "HH-435",
+          "nombre": "Historia Universal IV",
+          "uv": 4,
+          "requisitos": [
+            "HH-425"
+          ]
+        },
+        {
+          "codigo": "HH-535",
+          "nombre": "Historia de América III",
+          "uv": 4,
+          "requisitos": [
+            "HH-524"
+          ]
+        },
+        {
+          "codigo": "HH-618",
+          "nombre": "Historia de Honduras II",
+          "uv": 4,
+          "requisitos": [
+            "HH-607"
+          ]
+        },
+        {
+          "codigo": "HH-841",
+          "nombre": "Paleografía",
+          "uv": 4,
+          "requisitos": [
+            "HH-726"
+          ]
+        },
+        {
+          "codigo": "HH-901",
+          "nombre": "Geografía General",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "HH-471",
+          "nombre": "Historia Inmediata",
+          "uv": 4,
+          "requisitos": [
+            "HH-435",
+            "HH-535"
+          ]
+        },
+        {
+          "codigo": "HH-445",
+          "nombre": "Proyecto de Extensión Cultural",
+          "uv": 4,
+          "requisitos": [
+            "HH-535",
+            "HH-726"
+          ]
+        },
+        {
+          "codigo": "HH-755",
+          "nombre": "Fuentes para la Historia de Honduras",
+          "uv": 4,
+          "requisitos": [
+            "HH-618",
+            "HH-841"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa General",
+          "uv": 4,
+          "requisitos": [
+            "HH-841"
+          ]
+        },
+        {
+          "codigo": "HH-910",
+          "nombre": "Geografía Regional de Honduras",
+          "uv": null,
+          "requisitos": [
+            "HH-901"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "HH-660",
+          "nombre": "Taller de Historia de Honduras",
+          "uv": 20,
+          "requisitos": [
+            "HH-471",
+            "HH-445",
+            "HH-755/HH-714 ó HH-723",
+            "HH-910"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "HH-452",
+          "nombre": "Historia del Arte",
+          "uv": 4,
+          "requisitos": [
+            "HH-471"
+          ]
+        },
+        {
+          "codigo": "HH-461",
+          "nombre": "Historia del Pensamiento Económico",
+          "uv": 4,
+          "requisitos": [
+            "HH-471"
+          ]
+        },
+        {
+          "codigo": "HH-760",
+          "nombre": "Métodos de Investigación Histórica III",
+          "uv": 4,
+          "requisitos": [
+            "HH-660"
+          ]
+        },
+        {
+          "codigo": "HH-626",
+          "nombre": "Seminario de Historia de Honduras",
+          "uv": 4,
+          "requisitos": [
+            "HH-660"
+          ]
+        },
+        {
+          "codigo": "HH-915",
+          "nombre": "Geografía Histórica",
+          "uv": 4,
+          "requisitos": [
+            "HH-660"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "HH-722",
+          "nombre": "Teoría de la Historia",
+          "uv": 4,
+          "requisitos": [
+            "HH-760"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Metodología",
+          "uv": 4,
+          "requisitos": [
+            "HH-760"
+          ]
+        },
+        {
+          "codigo": "HH-761",
+          "nombre": "Seminario de Investigación",
+          "uv": 5,
+          "requisitos": [
+            "HH-626/HH-760"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-640",
+          "nombre": "Problemas de la Historia Centroamericana",
+          "uv": 4,
+          "requisitos": [
+            "HH-626"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "PDF VOAE de 2 páginas; la tabla del plan está en la pág. 2 y los aspectos curriculares en la pág. 1 (duración 4 años; grado Licenciatura; título Licenciado en Historia). El PDF no imprime totales de asignaturas ni de UV: total_asignaturas=41 es el conteo de filas de los 9 períodos (5+5+5+5+5+5+1+5+5, incluidos los espacios optativos/electivos sin código) y total_uv=174 es la suma de las UV impresas por período (20+18+20+20+20+16+20+20+20). ANOMALÍA UV en blanco: HH-910 Geografía Regional de Honduras (sexto período, requisito HH-901) no trae UV impresa; se registró uv=null sin inventar valor, por lo que el sexto período suma 16 UV impresas y el total 174 excluye HH-910 (si valiera 4 UV como las demás asignaturas del período, el sexto sumaría 20 y el total sería 178, pero el PDF no lo dice). Espacios sin código impreso (en el PDF aparecen como '--------', registrados con codigo=\"\"): Optativa de Humanidades (3 UV, segundo período), Opt. Ciencias Naturales (3 UV, segundo), Idioma Extranjero (4 UV, cuarto), Optativa General (4 UV, sexto, requisito HH-841), Optativa Metodología (4 UV, noveno, requisito HH-760) y Optativa Arte o Deporte (3 UV, noveno); salvo las dos optativas con requisito indicado, su requisito impreso es 'Ninguno'. Bloques de optativas listados aparte de los períodos (sin UV ni requisito impresos en el bloque; no se suman aparte a los totales, cubren el espacio optativo correspondiente): OPTATIVA METODOLÓGICA — HH-744 Métodos Cuantitativos de la Investigación Histórica, HH-702 Historia Demográfica, HH-713 Etnohistoria (cubren el espacio 'Optativa Metodología' del noveno período, 4 UV, requisito HH-760; nótese que el bloque se titula 'Metodológica' y el espacio del período dice 'Metodología'); OPTATIVA GENERAL — HH-714 Arqueología (impreso 'HH- 714'), HH-723 Historia Oral (cubren el espacio 'Optativa General' del sexto período, 4 UV, requisito HH-841). Requisito textual: HH-901 Geografía General (quinto período) trae como requisito impreso 'Electiva de Ciencias Naturales', que no es un código (presumiblemente la Opt. Ciencias Naturales del segundo período, sin código); se registró requisitos=[] y queda anotado aquí. Requisitos con '/' transcritos literalmente como un solo elemento de requisitos, sin resolver su interpretación: HH-660 Taller de Historia de Honduras (séptimo período, 20 UV) imprime 'HH-471,HH-445, HH-755/HH-714 ó HH-723, HH-910', registrado como [HH-471, HH-445, 'HH-755/HH-714 ó HH-723', HH-910] — es ambiguo si exige HH-755 más una de HH-714/HH-723, o una alternativa entre (HH-755/HH-714) y HH-723; HH-714 y HH-723 no son filas fijas de período sino las opciones del bloque Optativa General. HH-761 Seminario de Investigación (noveno período) imprime requisito 'HH-626/HH-760', registrado tal cual; es ambiguo si exige ambas asignaturas (ambas del octavo período) o una de ellas. Verificación de requisitos: salvo HH-714/HH-723 (solo en el bloque Optativa General) y los dos requisitos con '/' arriba, todos los códigos citados como requisito existen como asignaturas en períodos anteriores del plan; no hay códigos de requisito inexistentes ni duplicados de código entre las filas con código. Práctica profesional supervisada: no viene como asignatura con código/UV en la tabla; la pág. 1 la exige como requisito de graduación ('800 horas de practica profesional supervisada', junto con cumplir el Art. 140 —60 horas para cuentas 2015 en adelante— y los demás requisitos institucionales); no se contó en total_asignaturas ni en total_uv. Grafías conservadas tal como impresas: 'Intro a las Estadística social' (MM-100), 'Historia universal III' (HH-425, u minúscula), 'Historia América II' (HH-524, sin 'de'), 'Métodos de Invt. Hist. II' (HH-726) y el encabezado 'SEPTIMO PERÍODO' sin tilde (normalizado a 'Séptimo período' en el nombre del período). Nota al pie del PDF: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General'."
+}

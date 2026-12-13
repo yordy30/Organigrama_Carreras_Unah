@@ -1,0 +1,519 @@
+{
+  "carrera": "Licenciatura en Economía",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://cienciaseconomicas.unah.edu.hn/dmsdocument/21884-plan-de-estudios-carrera-de-economia-pdf",
+  "revision": "última revisión agosto 2026",
+  "duracion": "4 años y medio (12 períodos académicos de 15 semanas)",
+  "total_asignaturas": 55,
+  "total_uv": 227,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia De Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DET-175",
+          "nombre": "Métodos Cuantitativos I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "CE-010",
+          "nombre": "Tecnologías de Información y Comunicación (TICS)",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "CE-020",
+          "nombre": "Principios de Economía",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "DET-280",
+          "nombre": "Métodos Cuantitativos II",
+          "uv": 5,
+          "requisitos": [
+            "DET-175"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-0304",
+          "nombre": "Contabilidad Financiera I",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "EO, AN, CP, SC, EV",
+          "nombre": "Optativa en el Campo de Humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "RR150-RR196",
+          "nombre": "Optativa en el Campo de Arte/Deporte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "CE-040",
+          "nombre": "Microeconomía",
+          "uv": 4,
+          "requisitos": [
+            "CE-020",
+            "DET-280"
+          ]
+        },
+        {
+          "codigo": "DET-385",
+          "nombre": "Métodos Cuantitativos III",
+          "uv": 5,
+          "requisitos": [
+            "DET-280"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-0404",
+          "nombre": "Matemática Financiera",
+          "uv": 4,
+          "requisitos": [
+            "DET-385"
+          ]
+        },
+        {
+          "codigo": "CE-075",
+          "nombre": "Macroeconomía",
+          "uv": 4,
+          "requisitos": [
+            "CE-040"
+          ]
+        },
+        {
+          "codigo": "CE-067",
+          "nombre": "Estadística Económica I",
+          "uv": 5,
+          "requisitos": [
+            "CE-040"
+          ]
+        },
+        {
+          "codigo": "CE-084",
+          "nombre": "Microeconomía II",
+          "uv": 4,
+          "requisitos": [
+            "CE-040",
+            "DET-385"
+          ]
+        },
+        {
+          "codigo": "CE-185",
+          "nombre": "Matemáticas para Economistas",
+          "uv": 5,
+          "requisitos": [
+            "DET-385"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-0505",
+          "nombre": "Contabilidad Financiera II",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0304",
+            "CPE-0404"
+          ]
+        },
+        {
+          "codigo": "CE-013",
+          "nombre": "Macroeconomía II",
+          "uv": 4,
+          "requisitos": [
+            "CE-075",
+            "CE-084"
+          ]
+        },
+        {
+          "codigo": "CE-108",
+          "nombre": "Estadística Económica II",
+          "uv": 5,
+          "requisitos": [
+            "CE-067"
+          ]
+        },
+        {
+          "codigo": "CE-055",
+          "nombre": "Contabilidad Económica",
+          "uv": 4,
+          "requisitos": [
+            "CE-067",
+            "CE-075"
+          ]
+        },
+        {
+          "codigo": "CE-184",
+          "nombre": "Economía Matemática",
+          "uv": 5,
+          "requisitos": [
+            "CE-075",
+            "CE-185"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-276",
+          "nombre": "Administración Financiera",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0505"
+          ]
+        },
+        {
+          "codigo": "CE-025",
+          "nombre": "Historia y Pensamiento Económico",
+          "uv": 4,
+          "requisitos": [
+            "FF-101",
+            "HH-101"
+          ]
+        },
+        {
+          "codigo": "CE-094",
+          "nombre": "Métodos y Técnicas de investigación I",
+          "uv": 4,
+          "requisitos": [
+            "CE-013",
+            "CE-108",
+            "CE-075",
+            "DE-610"
+          ]
+        },
+        {
+          "codigo": "CE-086",
+          "nombre": "Microeconomía III",
+          "uv": 4,
+          "requisitos": [
+            "CE-013",
+            "CE-184"
+          ]
+        },
+        {
+          "codigo": "CE-188",
+          "nombre": "Economía Matemática II",
+          "uv": 5,
+          "requisitos": [
+            "CE-184"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "CE-119",
+          "nombre": "Economía Financiera",
+          "uv": 4,
+          "requisitos": [
+            "AGE-276",
+            "CE-188"
+          ]
+        },
+        {
+          "codigo": "CE-132",
+          "nombre": "Macroeconomía III",
+          "uv": 4,
+          "requisitos": [
+            "CE-086",
+            "CE-025"
+          ]
+        },
+        {
+          "codigo": "CE-199",
+          "nombre": "Métodos Mixtos de Investigación",
+          "uv": 5,
+          "requisitos": [
+            "CE-094"
+          ]
+        },
+        {
+          "codigo": "CE-292",
+          "nombre": "Economía Política",
+          "uv": 4,
+          "requisitos": [
+            "CE-025"
+          ]
+        },
+        {
+          "codigo": "CE-216",
+          "nombre": "Econometría",
+          "uv": 5,
+          "requisitos": [
+            "CE-086",
+            "CE-188"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "CE-241",
+          "nombre": "Economía de la Empresa",
+          "uv": 4,
+          "requisitos": [
+            "CE-119",
+            "CE-132"
+          ]
+        },
+        {
+          "codigo": "CE-168",
+          "nombre": "Teoría Monetaria",
+          "uv": 4,
+          "requisitos": [
+            "CE-132"
+          ]
+        },
+        {
+          "codigo": "CE-289",
+          "nombre": "Nuevos Enfoques Teóricos",
+          "uv": 4,
+          "requisitos": [
+            "CE-292"
+          ]
+        },
+        {
+          "codigo": "CE-250",
+          "nombre": "Economía Internacional I",
+          "uv": 4,
+          "requisitos": [
+            "CE-132"
+          ]
+        },
+        {
+          "codigo": "CE-219",
+          "nombre": "Econometría II",
+          "uv": 5,
+          "requisitos": [
+            "CE-132",
+            "CE-199",
+            "CE-216"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "CE-148",
+          "nombre": "Formulación de Proyectos",
+          "uv": 4,
+          "requisitos": [
+            "CE-241"
+          ]
+        },
+        {
+          "codigo": "CE-240",
+          "nombre": "Finanzas Corporativas",
+          "uv": 4,
+          "requisitos": [
+            "CE-241"
+          ]
+        },
+        {
+          "codigo": "CE-291",
+          "nombre": "Economía del Sector Público",
+          "uv": 4,
+          "requisitos": [
+            "CE-168",
+            "CE-289"
+          ]
+        },
+        {
+          "codigo": "CE-251",
+          "nombre": "Economía Internacional II",
+          "uv": 4,
+          "requisitos": [
+            "CE-250"
+          ]
+        },
+        {
+          "codigo": "CE-137",
+          "nombre": "Economía Laboral",
+          "uv": 4,
+          "requisitos": [
+            "CE-241",
+            "CE-219"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "CE-151",
+          "nombre": "Gestión y Evaluación de Proyectos",
+          "uv": 4,
+          "requisitos": [
+            "CE-148"
+          ]
+        },
+        {
+          "codigo": "CE-179",
+          "nombre": "Finanzas Públicas",
+          "uv": 4,
+          "requisitos": [
+            "CE-291",
+            "CE-219"
+          ]
+        },
+        {
+          "codigo": "CE-158",
+          "nombre": "Economía Agrícola",
+          "uv": 4,
+          "requisitos": [
+            "CE-291",
+            "CE-137"
+          ]
+        },
+        {
+          "codigo": "CE-271",
+          "nombre": "Economía Industrial",
+          "uv": 4,
+          "requisitos": [
+            "CE-240"
+          ]
+        },
+        {
+          "codigo": "CE-320",
+          "nombre": "Teorías del Desarrollo",
+          "uv": 4,
+          "requisitos": [
+            "CE-291"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "CE-279",
+          "nombre": "Planificación y Gestión Pública",
+          "uv": 4,
+          "requisitos": [
+            "CE-151",
+            "CE-179",
+            "CE-320"
+          ]
+        },
+        {
+          "codigo": "CE-330",
+          "nombre": "Política Económica",
+          "uv": 4,
+          "requisitos": [
+            "CE-179",
+            "CE-320"
+          ]
+        },
+        {
+          "codigo": "CE-310",
+          "nombre": "Análisis Económico de Honduras",
+          "uv": 4,
+          "requisitos": [
+            "CE-179",
+            "CE-320"
+          ]
+        },
+        {
+          "codigo": "CE-209",
+          "nombre": "Economía Ambiental",
+          "uv": 4,
+          "requisitos": [
+            "CE-157"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "CE-340",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "T:Todas las asignaturas del plan"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Plan nuevo (revisión agosto 2026, sitio de la Facultad de Ciencias Económicas); sustituye al trifolio 2023 enlazado antes en la oferta. Totales impresos: Asignaturas ó Espacios de aprendizaje = 55, Créditos Académicos = 227; la suma de subtotales por período (21+19+19+22+22+21+22+21+20+20+16+4) da 227 y el conteo da 55, cuadra. Créditos en CA registrados como uv. Requisitos huérfanos tal como impresos: DE-610 (requisito de CE-094, junto a CE-013, CE-108/CE-075) y CE-157 (requisito de CE-209; en la tabla existe CE-158 Economía Agrícola). Optativas con código impreso como rango/lista: 'EO, AN, CP, SC, EV' (Humanidades) y 'RR150-RR196' (Arte/Deporte), conservados literales. CE-340 requisito textual 'Todas las asignaturas del plan'. Práctica profesional solo como requisito de graduación (pág.1), sin período propio. La oferta académica indica duración 5.0 años; el PDF imprime 4 años y medio / 12 períodos."
+}

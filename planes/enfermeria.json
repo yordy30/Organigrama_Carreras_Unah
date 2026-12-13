@@ -1,0 +1,427 @@
+{
+  "carrera": "Licenciatura en Enfermería",
+  "facultad": "Ciencias Médicas",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Enfermeria-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "5 años: 4 años de desarrollo de asignaturas y 1 año de Servicio Social (PDF); la oferta indica 5.5 años.",
+  "total_asignaturas": 44,
+  "total_uv": 207,
+  "periodos": [
+    {
+      "nombre": "Primer período/Primer año",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "Optativa",
+          "nombre": "Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer periodo de 20 semanas (Primer año)",
+      "asignaturas": [
+        {
+          "codigo": "EN-011",
+          "nombre": "Enf. Pres. y Futuro I",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período (Primer año)",
+      "asignaturas": [
+        {
+          "codigo": "QQ-103",
+          "nombre": "Química General",
+          "uv": 5,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "PS-101",
+          "nombre": "Psicología",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "Optativa",
+          "nombre": "Humanidades",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo periodo de 20 semanas (Primer año)",
+      "asignaturas": [
+        {
+          "codigo": "EN-022",
+          "nombre": "Enf. Pres. y Futuro II",
+          "uv": 3,
+          "requisitos": [
+            "EN-011"
+          ]
+        },
+        {
+          "codigo": "MH-111",
+          "nombre": "Morfología humana",
+          "uv": 6,
+          "requisitos": [
+            "BI-121"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período (Primer año)",
+      "asignaturas": [
+        {
+          "codigo": "SC-015",
+          "nombre": "Cultura y Salud I",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Int. Estadística social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-214",
+          "nombre": "Química Orgánica",
+          "uv": 6,
+          "requisitos": [
+            "QQ-103"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período/Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "IN-101",
+          "nombre": "Ingles I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer periodo de 20 semanas (Segundo año)",
+      "asignaturas": [
+        {
+          "codigo": "EN-041",
+          "nombre": "Enf. y Sociedad I",
+          "uv": 8,
+          "requisitos": [
+            "EN-022"
+          ]
+        },
+        {
+          "codigo": "EN-071",
+          "nombre": "Invest. y Salud I",
+          "uv": 2,
+          "requisitos": [
+            "MM-100"
+          ]
+        },
+        {
+          "codigo": "MP-113",
+          "nombre": "Epidemiología I",
+          "uv": 3,
+          "requisitos": [
+            "MM-100"
+          ]
+        },
+        {
+          "codigo": "FH-115",
+          "nombre": "Fisiología Humana I",
+          "uv": 3,
+          "requisitos": [
+            "QQ-214",
+            "MMH-111"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período (Segundo año)",
+      "asignaturas": [
+        {
+          "codigo": "BI-043",
+          "nombre": "Ecología y Salud I",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "Optativa",
+          "nombre": "Campo de las Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo periodo de 20 semanas (Segundo año)",
+      "asignaturas": [
+        {
+          "codigo": "EN-082",
+          "nombre": "Enf. y Sociedad II",
+          "uv": 12,
+          "requisitos": [
+            "EN-041"
+          ]
+        },
+        {
+          "codigo": "FH-116",
+          "nombre": "Fisiología II",
+          "uv": null,
+          "requisitos": [
+            "FH-115"
+          ]
+        },
+        {
+          "codigo": "EN-122",
+          "nombre": "Invest. y Salud II",
+          "uv": 3,
+          "requisitos": [
+            "EN-071"
+          ]
+        },
+        {
+          "codigo": "MB-110",
+          "nombre": "Microbiología",
+          "uv": 4,
+          "requisitos": [
+            "QQ-214"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período (Segundo año)",
+      "asignaturas": [
+        {
+          "codigo": "SC-115",
+          "nombre": "Cultura y Salud II",
+          "uv": 3,
+          "requisitos": [
+            "SC-015"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período de 20 semanas/Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "EN-131",
+          "nombre": "Enf. Salud Familiar I",
+          "uv": 12,
+          "requisitos": [
+            "EN-082",
+            "PS-101"
+          ]
+        },
+        {
+          "codigo": "EN-161",
+          "nombre": "Invest y Salud III",
+          "uv": 1,
+          "requisitos": [
+            "EN-122"
+          ]
+        },
+        {
+          "codigo": "MP-114",
+          "nombre": "Epidemiología II",
+          "uv": 3,
+          "requisitos": [
+            "MP-113"
+          ]
+        },
+        {
+          "codigo": "FH-031",
+          "nombre": "Fisiopatología I",
+          "uv": 3,
+          "requisitos": [
+            "FH-116"
+          ]
+        },
+        {
+          "codigo": "FC-011",
+          "nombre": "Farmacología I",
+          "uv": 3,
+          "requisitos": [
+            "FH-116",
+            "QQ-214"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo periodo (Tercer año)",
+      "asignaturas": [
+        {
+          "codigo": "IN-103",
+          "nombre": "Inglés III",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo periodo de 20 semanas (Tercer año)",
+      "asignaturas": [
+        {
+          "codigo": "EN-172",
+          "nombre": "Enf. Salud Familiar II",
+          "uv": 12,
+          "requisitos": [
+            "EN-131"
+          ]
+        },
+        {
+          "codigo": "EN-223",
+          "nombre": "Administración en Salud",
+          "uv": 4,
+          "requisitos": [
+            "EN-082"
+          ]
+        },
+        {
+          "codigo": "FH-042",
+          "nombre": "Fisiopatología II",
+          "uv": 3,
+          "requisitos": [
+            "FH-031"
+          ]
+        },
+        {
+          "codigo": "FC-022",
+          "nombre": "Farmacología II",
+          "uv": 3,
+          "requisitos": [
+            "FC-011"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer periodo (Tercer año)",
+      "asignaturas": [
+        {
+          "codigo": "BI-063",
+          "nombre": "Ecología y Salud II",
+          "uv": 3,
+          "requisitos": [
+            "BI-043"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período/Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer periodo de 20 semanas (Cuarto año)",
+      "asignaturas": [
+        {
+          "codigo": "EN-221",
+          "nombre": "Enf. Salud Familiar III",
+          "uv": 14,
+          "requisitos": [
+            "EN-172",
+            "FH-042",
+            "FC-022"
+          ]
+        },
+        {
+          "codigo": "FH-051",
+          "nombre": "Fisiopatología III",
+          "uv": null,
+          "requisitos": [
+            "FH-042"
+          ]
+        },
+        {
+          "codigo": "FC-031",
+          "nombre": "Farmacología III",
+          "uv": 5,
+          "requisitos": [
+            "FC-022"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período (Cuarto año)",
+      "asignaturas": [
+        {
+          "codigo": "EN-262",
+          "nombre": "Ejercicio Profesional",
+          "uv": 20,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto año",
+      "asignaturas": [
+        {
+          "codigo": "EN-281",
+          "nombre": "Servicio Social (La duración del servicio social es de 6 o 12 meses)",
+          "uv": 20,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Oferta: presencial, CU, C.Cortes, C.Atlantida, C.Olancho, C.El Paraiso y C.Copan, compite por cupo; PDF dice disponible en Ciudad Universitaria, Cortés, Atlántida, El Paraíso y Olancho. Estructura mixta: períodos trimestrales y 'periodos de 20 semanas' que se reinician cada año; se añadió el año entre paréntesis para desambiguar. Verificación: 44 registros (43 asignaturas + Servicio Social EN-281, coherente con su requisito 'Haber completado 43 asignaturas'); el PDF imprime 'TOTAL 207 U.V'. ANOMALÍA DE IMPRESIÓN: las UV de EN-082 (12) y EN-221 (14) vienen partidas en dos renglones ('1'/'2' y '1'/'4'), ocupando el renglón de UV de FH-116 y FH-051 respectivamente, cuyas casillas quedan sin UV legible propia: FH-116 y FH-051 van con uv=null. La suma de UV explícitas es 222 incluyendo EN-281 (20 UV) y 202 excluyéndolo; faltan 5 UV para el total impreso 207, atribuibles a las casillas sin UV legible de FH-116 y FH-051, lo que indica que el total impreso excluye el Servicio Social e incluye esas dos asignaturas (si EN-082/EN-221 se leyeran como 1 UV cada una, la suma sin servicio sería 179, tampoco 207). Requisitos textuales (requisitos=[]): EN-262 '*Se requiere la aprobación de todas las asignaturas anteriores del plan de estudios'; EN-281 '*Haber completado 43 asignaturas del plan de estudios'. Requisito huérfano tal cual: MMH-111 en FH-115 (la asignatura del plan es MH-111). Las tres optativas traen código impreso 'Optativa' y requisito en blanco (requisitos=[]). total_uv=207 es el total impreso; la suma de todas las UV explícitas incluyendo EN-281 es 222."
+}

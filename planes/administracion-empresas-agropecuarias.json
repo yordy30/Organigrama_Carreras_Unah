@@ -1,0 +1,420 @@
+{
+  "carrera": "Licenciatura en Administración de Empresas Agropecuarias",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Administracion-de-Empresas-Agropecuarias-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "12 períodos (oferta: 4.5 años, CRAED/distancia)",
+  "total_asignaturas": 45,
+  "total_uv": 178,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Ingles I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "RR-192",
+          "nombre": "Juegos Organizados",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-114",
+          "nombre": "Matemáticas",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EO-023",
+          "nombre": "Redacción Monografías e Información",
+          "uv": 3,
+          "requisitos": [
+            "EG-011"
+          ]
+        },
+        {
+          "codigo": "MM-214",
+          "nombre": "Precálculo",
+          "uv": 4,
+          "requisitos": [
+            "MM-114"
+          ]
+        },
+        {
+          "codigo": "BI-127",
+          "nombre": "Biología Aplicada",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "LA-101",
+          "nombre": "Legislación I",
+          "uv": 4,
+          "requisitos": [
+            "SC-101",
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "FT-630",
+          "nombre": "Horticultura",
+          "uv": 4,
+          "requisitos": [
+            "BI-127"
+          ]
+        },
+        {
+          "codigo": "ZO-631",
+          "nombre": "Filosofía Animal",
+          "uv": 4,
+          "requisitos": [
+            "BI-127"
+          ]
+        },
+        {
+          "codigo": "MM-315",
+          "nombre": "Cálculo",
+          "uv": 4,
+          "requisitos": [
+            "MM-214"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "LA-102",
+          "nombre": "Legislación II",
+          "uv": 4,
+          "requisitos": [
+            "LA-101"
+          ]
+        },
+        {
+          "codigo": "MM-329",
+          "nombre": "Matemática Financiera",
+          "uv": 4,
+          "requisitos": [
+            "MM-315"
+          ]
+        },
+        {
+          "codigo": "ZO-632",
+          "nombre": "Nutrición y Alimentación Animal",
+          "uv": 4,
+          "requisitos": [
+            "ZO-631"
+          ]
+        },
+        {
+          "codigo": "FT-650",
+          "nombre": "Producción Grano Básicos y Forrajes",
+          "uv": 4,
+          "requisitos": [
+            "BI-127"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "CP-026",
+          "nombre": "Contabilidad I",
+          "uv": 4,
+          "requisitos": [
+            "MM-329"
+          ]
+        },
+        {
+          "codigo": "AE-422",
+          "nombre": "Administración Agropecuaria",
+          "uv": 4,
+          "requisitos": [
+            "ZO-631",
+            "LA-102"
+          ]
+        },
+        {
+          "codigo": "ZO-633",
+          "nombre": "Producción Bovina",
+          "uv": 4,
+          "requisitos": [
+            "ZO-632"
+          ]
+        },
+        {
+          "codigo": "MM-434",
+          "nombre": "Estadística",
+          "uv": 4,
+          "requisitos": [
+            "MM-315"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "CP-027",
+          "nombre": "Contabilidad II",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "ZO-635",
+          "nombre": "Producción Avícola y Pequeñas Especies",
+          "uv": 4,
+          "requisitos": [
+            "CP-026"
+          ]
+        },
+        {
+          "codigo": "DR-451",
+          "nombre": "Métodos y Técnicas de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "ZO-632"
+          ]
+        },
+        {
+          "codigo": "AS-454",
+          "nombre": "Principios de Economía",
+          "uv": 4,
+          "requisitos": [
+            "MM-434",
+            "MM-315"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "AE-822",
+          "nombre": "Administración de Personal",
+          "uv": 4,
+          "requisitos": [
+            "AE-422"
+          ]
+        },
+        {
+          "codigo": "ED-462",
+          "nombre": "Contabilidad de Costos Agropecuarios",
+          "uv": 4,
+          "requisitos": [
+            "FT-630",
+            "CP-027"
+          ]
+        },
+        {
+          "codigo": "PP-461",
+          "nombre": "Mercadotécnia Agropecuaria I",
+          "uv": 4,
+          "requisitos": [
+            "DR-451",
+            "AS-454"
+          ]
+        },
+        {
+          "codigo": "ZO-634",
+          "nombre": "Producción Porcina",
+          "uv": 4,
+          "requisitos": [
+            "ZO-632"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "CS-300",
+          "nombre": "Introducción a la Computación",
+          "uv": 4,
+          "requisitos": [
+            "CP-026"
+          ]
+        },
+        {
+          "codigo": "PP-462",
+          "nombre": "Mercadotécnia Agropecaria II",
+          "uv": 4,
+          "requisitos": [
+            "PP-461"
+          ]
+        },
+        {
+          "codigo": "FT-660",
+          "nombre": "Cultivos Agroindustriales",
+          "uv": 4,
+          "requisitos": [
+            "BI-127"
+          ]
+        },
+        {
+          "codigo": "AE-425",
+          "nombre": "Investigación de Operaciones",
+          "uv": 4,
+          "requisitos": [
+            "PP-461"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "AE-423",
+          "nombre": "Administración Organizacionales Rurales",
+          "uv": 4,
+          "requisitos": [
+            "AE-422"
+          ]
+        },
+        {
+          "codigo": "PP-472",
+          "nombre": "Admón. de Finanzas Agropecuaria",
+          "uv": 4,
+          "requisitos": [
+            "PP-461",
+            "ED-462"
+          ]
+        },
+        {
+          "codigo": "PP-473",
+          "nombre": "Admón. de la Producción Agropecuaria",
+          "uv": 4,
+          "requisitos": [
+            "PP-462"
+          ]
+        },
+        {
+          "codigo": "AS-455",
+          "nombre": "Economía Agrícola",
+          "uv": 4,
+          "requisitos": [
+            "AS-454"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "AE-426",
+          "nombre": "Control de Calidad",
+          "uv": 4,
+          "requisitos": [
+            "AE-822",
+            "PP-472"
+          ]
+        },
+        {
+          "codigo": "AE-427",
+          "nombre": "Gerencia de Negocios Agroindustriales",
+          "uv": 4,
+          "requisitos": [
+            "PP-472"
+          ]
+        },
+        {
+          "codigo": "AE-424",
+          "nombre": "Admón. de la Maquinaria Agropecuaria",
+          "uv": 4,
+          "requisitos": [
+            "ED-462"
+          ]
+        },
+        {
+          "codigo": "PP-474",
+          "nombre": "Formulación y Evaluación de Proyectos Agropecuarios",
+          "uv": 4,
+          "requisitos": [
+            "PP-462",
+            "PP-472"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "AE-07",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "T:Asignaturas previas al IX periodo"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Se imparte en modalidad a distancia (CRAED) según la oferta académica. Sin totales impresos; conteo de tabla 45 asignaturas. Anomalías verificadas visualmente y conservadas literales: CP-027 Contabilidad II sin requisito impreso (en blanco), mientras ZO-635 Producción Avícola cita CP-026 y DR-451 Métodos y Técnicas de Investigación cita ZO-632. ZO-631 impreso como 'Filosofía Animal' (probable error por Fisiología Animal, no corregido). AE-07 Seminario de Investigación código truncado tal como impreso, requisito textual 'Asignaturas previas al IX periodo'. Práctica profesional supervisada de 800 h solo requisito de graduación."
+}

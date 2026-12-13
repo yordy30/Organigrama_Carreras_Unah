@@ -1,0 +1,547 @@
+{
+  "carrera": "Licenciatura en Derecho",
+  "facultad": "Ciencias Jurídicas",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Derecho-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "14 semestres equivalentes a 5 años y medio incluyendo cursos vacacionales o intensivos (según el PDF; la tabla muestra 11 períodos + 2 módulos de práctica)",
+  "total_asignaturas": 63,
+  "total_uv": 216,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Introducción a la Estadística Social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Lenguas extranjeras",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "CDE-0702",
+          "nombre": "Derecho Romano",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "CDE-0802",
+          "nombre": "Introducción al estudio del derecho",
+          "uv": 4,
+          "requisitos": [
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "CDE-0902",
+          "nombre": "Teoría General del estado",
+          "uv": 4,
+          "requisitos": [
+            "EG-011"
+          ]
+        },
+        {
+          "codigo": "CDE-1002",
+          "nombre": "Lógica e interpretación jurídica",
+          "uv": 4,
+          "requisitos": [
+            "HH-101"
+          ]
+        },
+        {
+          "codigo": "CDE-1102",
+          "nombre": "Introducción a la Investigación Jurídica",
+          "uv": 4,
+          "requisitos": [
+            "MM-100"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Humanidades (Preferiblemente EO-023 Redacción General)",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "CDE-1303",
+          "nombre": "Derecho de Familia",
+          "uv": 4,
+          "requisitos": [
+            "CDE-0702"
+          ]
+        },
+        {
+          "codigo": "CDE-1403",
+          "nombre": "Derecho penal parte general",
+          "uv": 4,
+          "requisitos": [
+            "CDE-0802"
+          ]
+        },
+        {
+          "codigo": "CDE-1503",
+          "nombre": "Derecho internacional público",
+          "uv": 4,
+          "requisitos": [
+            "CDE-0902"
+          ]
+        },
+        {
+          "codigo": "CDE-1603",
+          "nombre": "Derecho constitucional",
+          "uv": 4,
+          "requisitos": [
+            "CDE-0902"
+          ]
+        },
+        {
+          "codigo": "CDE-1703",
+          "nombre": "Oratoria y Argumentación jurídica",
+          "uv": 4,
+          "requisitos": [
+            "CDE-1002",
+            "CDE-1102"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Artes y Deportes",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "CDE-1904",
+          "nombre": "Bienes",
+          "uv": 4,
+          "requisitos": [
+            "CDE-1303"
+          ]
+        },
+        {
+          "codigo": "CDE-2004",
+          "nombre": "Derecho Individual del Trabajo",
+          "uv": 4,
+          "requisitos": [
+            "CDE-1603"
+          ]
+        },
+        {
+          "codigo": "CDE-2104",
+          "nombre": "Derecho diplomático y consular",
+          "uv": 4,
+          "requisitos": [
+            "CDE-1503"
+          ]
+        },
+        {
+          "codigo": "CDE-2204",
+          "nombre": "Derecho Administrativo I",
+          "uv": 4,
+          "requisitos": [
+            "CDE-1603"
+          ]
+        },
+        {
+          "codigo": "CDE-2304",
+          "nombre": "Derecho penal parte especial",
+          "uv": 4,
+          "requisitos": [
+            "CDE-1403"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Ciencias Naturales (Preferiblemente BI-130 Educación Ambiental)",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "CDE-2505",
+          "nombre": "Sucesiones",
+          "uv": 4,
+          "requisitos": [
+            "CDE-1904"
+          ]
+        },
+        {
+          "codigo": "CDE-2605",
+          "nombre": "Derecho de asociación y contratación colectiva",
+          "uv": 4,
+          "requisitos": [
+            "CDE-2004"
+          ]
+        },
+        {
+          "codigo": "CDE-2705",
+          "nombre": "Derechos Humanos y Humanitarios",
+          "uv": 4,
+          "requisitos": [
+            "CDE-2104"
+          ]
+        },
+        {
+          "codigo": "CDE-2805",
+          "nombre": "Derecho Administrativo II",
+          "uv": 4,
+          "requisitos": [
+            "CDE-2204"
+          ]
+        },
+        {
+          "codigo": "CDE-2905",
+          "nombre": "Derecho Niñez, Adolescencia y Mujer",
+          "uv": 4,
+          "requisitos": [
+            "CDE-2304"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "CDE-3006",
+          "nombre": "Obligaciones",
+          "uv": 4,
+          "requisitos": [
+            "CDE-2505"
+          ]
+        },
+        {
+          "codigo": "CDE-3106",
+          "nombre": "Derecho a la Seguridad Social",
+          "uv": 4,
+          "requisitos": [
+            "CDE-2605"
+          ]
+        },
+        {
+          "codigo": "CDE-3206",
+          "nombre": "Derecho Comunitario",
+          "uv": 4,
+          "requisitos": [
+            "CDE-2705"
+          ]
+        },
+        {
+          "codigo": "CDE-3306",
+          "nombre": "Derecho Financiero y Tributario",
+          "uv": 4,
+          "requisitos": [
+            "CDE-2805"
+          ]
+        },
+        {
+          "codigo": "CDE-3406",
+          "nombre": "Criminología",
+          "uv": 4,
+          "requisitos": [
+            "CDE-2905"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "CDE-3507",
+          "nombre": "Contratos",
+          "uv": 4,
+          "requisitos": [
+            "CDE-3006"
+          ]
+        },
+        {
+          "codigo": "CDE-3607",
+          "nombre": "Régimen del Servicio Civil",
+          "uv": 4,
+          "requisitos": [
+            "CDE-3106"
+          ]
+        },
+        {
+          "codigo": "CDE-3707",
+          "nombre": "Teoría General del Derecho Procesal",
+          "uv": 4,
+          "requisitos": [
+            "CDE-3006",
+            "CDE-1703"
+          ]
+        },
+        {
+          "codigo": "CDE-3807",
+          "nombre": "Justicia Administrativa",
+          "uv": 4,
+          "requisitos": [
+            "CDE-3306"
+          ]
+        },
+        {
+          "codigo": "CDE-3907",
+          "nombre": "Derecho Procesal Penal",
+          "uv": 4,
+          "requisitos": [
+            "CDE-3406"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "CDE-4008",
+          "nombre": "Derecho Notarial y Registral",
+          "uv": 4,
+          "requisitos": [
+            "CDE-3507"
+          ]
+        },
+        {
+          "codigo": "CDE-4108",
+          "nombre": "Regímenes Especiales",
+          "uv": 4,
+          "requisitos": [
+            "CDE-3607"
+          ]
+        },
+        {
+          "codigo": "CDE-4208",
+          "nombre": "Derecho Procesal Civil I",
+          "uv": 4,
+          "requisitos": [
+            "CDE-3707"
+          ]
+        },
+        {
+          "codigo": "CDE-4308",
+          "nombre": "Filosofía del Derecho",
+          "uv": 4,
+          "requisitos": [
+            "CDE-3507"
+          ]
+        },
+        {
+          "codigo": "CDE-4408",
+          "nombre": "Medicina Forense",
+          "uv": 4,
+          "requisitos": [
+            "CDE-3907"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "CDE-4509",
+          "nombre": "Derecho Mercantil I",
+          "uv": 4,
+          "requisitos": [
+            "CDE-3507"
+          ]
+        },
+        {
+          "codigo": "CDE-4609",
+          "nombre": "Derecho Procesal Laboral",
+          "uv": 4,
+          "requisitos": [
+            "CDE-4108"
+          ]
+        },
+        {
+          "codigo": "CDE-4709",
+          "nombre": "Derecho Procesal Civil II",
+          "uv": 4,
+          "requisitos": [
+            "CDE-4208"
+          ]
+        },
+        {
+          "codigo": "CDE-4809",
+          "nombre": "Ética Jurídica",
+          "uv": 4,
+          "requisitos": [
+            "CDE-4308"
+          ]
+        },
+        {
+          "codigo": "CDE-4909",
+          "nombre": "Derecho Internacional Privado",
+          "uv": 4,
+          "requisitos": [
+            "CDE-3206"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "CDE-5010",
+          "nombre": "Derecho Mercantil II",
+          "uv": 4,
+          "requisitos": [
+            "CDE-4509"
+          ]
+        },
+        {
+          "codigo": "CDE-5110",
+          "nombre": "Métodos Alternos de Solución de Conflictos",
+          "uv": 4,
+          "requisitos": [
+            "CDE-3507"
+          ]
+        },
+        {
+          "codigo": "CDE-5210",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "CDE-5310",
+          "nombre": "Propiedad Intelectual",
+          "uv": 4,
+          "requisitos": [
+            "CDE-4509"
+          ]
+        },
+        {
+          "codigo": "CDE-5410",
+          "nombre": "Derecho de la Navegación",
+          "uv": 4,
+          "requisitos": [
+            "CDE-4509"
+          ]
+        },
+        {
+          "codigo": "CDE-5510",
+          "nombre": "Derecho Ambiental",
+          "uv": 4,
+          "requisitos": [
+            "CDE-3807"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "CDE-5611",
+          "nombre": "Práctica Simulada en Justicia Constitucional",
+          "uv": null,
+          "requisitos": []
+        },
+        {
+          "codigo": "CDE-5711",
+          "nombre": "Práctica Simulada en Derecho Procesal Administrativo",
+          "uv": null,
+          "requisitos": []
+        },
+        {
+          "codigo": "CDE-5811",
+          "nombre": "Práctica Simulada en Derecho Procesal Civil",
+          "uv": null,
+          "requisitos": []
+        },
+        {
+          "codigo": "CDE-5911",
+          "nombre": "Práctica Simulada en Derecho Procesal Laboral",
+          "uv": null,
+          "requisitos": []
+        },
+        {
+          "codigo": "CDE-6011",
+          "nombre": "Práctica Simulada en Derecho Procesal Penal",
+          "uv": null,
+          "requisitos": []
+        },
+        {
+          "codigo": "CDE-6111",
+          "nombre": "Práctica Simulada en Criminalística",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo módulo",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional Supervisada (Consultorio jurídico Gratuito)",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo tercer módulo",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional Supervisada (Consultorio jurídico Gratuito)",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Única carrera de grado/técnico de la Facultad de Ciencias Jurídicas en la oferta académica oficial (unah.edu.hn/oferta-academica, consultada 2026-12-13): Licenciatura en Derecho, presencial/virtual, centros CU y C.Cortes; las demás entradas de la facultad son 6 maestrías (excluidas). La oferta indica duración 5.0 años e índice PHUMA 800, mientras el PDF VOAE dice 14 semestres/5 años y medio, requisito de ingreso 900 puntos PAA y título 'Licenciatura en Ciencias Jurídicas con el titulo de Abogado'; disponible en UNAH Ciudad Universitaria y UNAH Cortés. Documento VOAE de 2 páginas; tabla en página 2. La columna de créditos se titula CA; se registra en uv. El PDF no imprime totales por período ni generales: total_asignaturas=63 y total_uv=216 son la suma de la tabla transcrita (uv=null no suma). Sumas CA por período: 23, 23, 23, 23, 20, 20, 20, 20, 20, 24, y sin CA impreso en décimo primer período y módulos 12-13. Sin código impreso (codigo=\"\"): las 4 optativas (3 CA c/u) y la Práctica Profesional Supervisada de los módulos décimo segundo y décimo tercero. UV en blanco (uv=null): las 6 Prácticas Simuladas del décimo primer período (CDE-5611 a CDE-6111) y la Práctica Profesional Supervisada de ambos módulos; el PDF no imprime CA ni horas para ellas. Requisitos textuales (requisitos=[] en JSON, texto literal aquí): CDE-5210 Seminario de Investigación: 'Según el acuerdo CU-0-049-04-2009.'; cada Práctica Simulada del décimo primer período: 'Haber cursado y aprobado todos los espacios de aprendizaje generales, optativas' (así, truncado en el PDF, sin cierre). Los módulos de Práctica Profesional Supervisada no imprimen código, CA ni requisito. Grafías conservadas del PDF: 'Optativa de Lenguas extranjeras', 'Introducción al estudio del derecho', 'Teoría General del estado', 'Derecho penal parte general/especial', 'Derecho internacional público', 'Derecho constitucional', 'Oratoria y Argumentación jurídica', encabezados 'DÉCIMO SEGUNDO MODULO'/'DÉCIMO TERCER MODULO' sin tilde en MODULO, y en el módulo 12 'Consultoriojurídico' sin espacio (normalizado a 'Consultorio jurídico' en el nombre; en el módulo 13 sí viene con espacio). Los códigos CDE saltan el número de las optativas (p. ej. no hay CDE-1202, CDE-1803 ni CDE-2404 impresos). Sin orientaciones. Nota del PDF: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General última revisión marzo 2026'."
+}

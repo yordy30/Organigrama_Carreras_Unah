@@ -1,0 +1,254 @@
+{
+  "carrera": "Técnico Universitario en Guianza e Interpretación Turística",
+  "facultad": "Ciencias",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/C.-Atlantida-Tecnico-Universitario-Guianza-e-interpretacion-Turistica-2025.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "2.5 años (7 períodos académicos), solo en Campus Atlántida",
+  "total_asignaturas": 27,
+  "total_uv": 104,
+  "periodos": [
+    {
+      "nombre": "Primer período / primer año",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TS-010",
+          "nombre": "Teoría Turística",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "RR-197",
+          "nombre": "Ecodeportes",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "TGIT-062",
+          "nombre": "Antropología",
+          "uv": 4,
+          "requisitos": [
+            "SC-101",
+            "HH-101"
+          ]
+        },
+        {
+          "codigo": "TS-020",
+          "nombre": "Geografía Turística",
+          "uv": 4,
+          "requisitos": [
+            "TS-010"
+          ]
+        },
+        {
+          "codigo": "TGIT-082",
+          "nombre": "Técnicas de Animación turística",
+          "uv": 4,
+          "requisitos": [
+            "TS-010"
+          ]
+        },
+        {
+          "codigo": "BI-402",
+          "nombre": "Ecología Turística",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "TGIT-102",
+          "nombre": "Introducción a la guianza turística",
+          "uv": 2,
+          "requisitos": [
+            "TS-010",
+            "RR-197"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / segundo año",
+      "asignaturas": [
+        {
+          "codigo": "TGIT-113",
+          "nombre": "Patrimonio Cultural",
+          "uv": 4,
+          "requisitos": [
+            "TGIT-062"
+          ]
+        },
+        {
+          "codigo": "TGIT-123",
+          "nombre": "Fotografía",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TS-230",
+          "nombre": "Fauna",
+          "uv": 4,
+          "requisitos": [
+            "BI-402"
+          ]
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TGIT-153",
+          "nombre": "Guianza y asistencia Turística",
+          "uv": 4,
+          "requisitos": [
+            "TGIT-082",
+            "TGIT-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "TGIT-164",
+          "nombre": "Patrimonio Arqueológico",
+          "uv": 4,
+          "requisitos": [
+            "TGIT-113"
+          ]
+        },
+        {
+          "codigo": "TGIT-174",
+          "nombre": "Tecnologías Turísticas",
+          "uv": 3,
+          "requisitos": [
+            "TS-020"
+          ]
+        },
+        {
+          "codigo": "TS-240",
+          "nombre": "Flora",
+          "uv": 4,
+          "requisitos": [
+            "BI-402"
+          ]
+        },
+        {
+          "codigo": "TGIT-194",
+          "nombre": "Interpretación Turística Básica",
+          "uv": 4,
+          "requisitos": [
+            "EG-011"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TGIT-215",
+          "nombre": "Gestión de áreas protegidas",
+          "uv": 4,
+          "requisitos": [
+            "TS-240"
+          ]
+        },
+        {
+          "codigo": "TS-360",
+          "nombre": "Etnobotánica para turismo",
+          "uv": 4,
+          "requisitos": [
+            "TS-240"
+          ]
+        },
+        {
+          "codigo": "TGIT-235",
+          "nombre": "Interpretación turística avanzada",
+          "uv": 4,
+          "requisitos": [
+            "TGIT-174",
+            "TGIT-194"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "ILS-122",
+          "nombre": "Introducción a la Lengua de Señas Hondureñas",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TGIT-256",
+          "nombre": "Taller Diseño y Mantenimiento de Senderos",
+          "uv": 4,
+          "requisitos": [
+            "TGIT-215"
+          ]
+        },
+        {
+          "codigo": "TGIT-266",
+          "nombre": "Taller de Guianza e Interpretación de espacios turísticos",
+          "uv": 4,
+          "requisitos": [
+            "TGIT-164",
+            "TGIT-235"
+          ]
+        },
+        {
+          "codigo": "TGIT-276",
+          "nombre": "Inglés Aplicado al Turismo I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional supervisada de 400 horas",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Carrera de centro regional: solo Campus Atlántida (CURLA). Totales impresos: pág. 1 declara 27 asignaturas y 94 créditos académicos; la tabla lista 27 asignaturas codificadas cuyos totales por período impresos (21, 18, 19, 15, 16, 15) cuadran con las filas pero suman 104 CA, 10 más que los 94 declarados: discrepancia sin corregir, total_uv=104 es la suma por filas. La Práctica Profesional supervisada de 400 horas (requisito de graduación de la pág. 1; la duración declarada es de 7 períodos y la tabla trae 6) va como séptimo período extra sin código ni CA, fuera del conteo de 27. El archivo enlazado en la oferta se llama ...-2025.pdf pero la revisión impresa es marzo 2026; se registró la impresa. Código 'HH- 101' impreso con espacio en primer período; se registró HH-101. Todo requisito codificado existe en el plan. El PDF advierte que es una síntesis informativa y su versión oficial está en la Secretaría General."
+}

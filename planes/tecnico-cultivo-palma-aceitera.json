@@ -1,0 +1,272 @@
+{
+  "carrera": "Técnico Universitario en el Cultivo Sostenible de la Palma Aceitera",
+  "facultad": "Facultad de Ingeniería",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Tecnico-Cultivo-Sostenible-de-la-Palma-Aceitera-2025.pdf",
+  "revision": "última revisión marzo 2025",
+  "duracion": "2 años y 8 meses",
+  "total_asignaturas": 28,
+  "total_uv": 115,
+  "periodos": [
+    {
+      "nombre": "Primer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemáticas I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "TUPA-051",
+          "nombre": "Agroecología",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-110",
+          "nombre": "Química General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "TUPA-092",
+          "nombre": "Botánica general y Morfología de la Palma Aceitera",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "TUPA-113",
+          "nombre": "Introducción a Ciencias del Suelo",
+          "uv": 4,
+          "requisitos": [
+            "QQ-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "QQ-116",
+          "nombre": "Química Agrícola",
+          "uv": 4,
+          "requisitos": [
+            "QQ-110"
+          ]
+        },
+        {
+          "codigo": "TUPA-133",
+          "nombre": "Topografía Básica",
+          "uv": 4,
+          "requisitos": [
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "TUPA-143",
+          "nombre": "Introducción a la Producción Sostenible de Palma Aceitera",
+          "uv": 3,
+          "requisitos": [
+            "TUPA-051",
+            "TUPA-092"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TUPA-164",
+          "nombre": "Fisiología vegetal y Nutrición de la Palma Aceitera",
+          "uv": 4,
+          "requisitos": [
+            "QQ-116",
+            "TUPA-092"
+          ]
+        },
+        {
+          "codigo": "TUPA-174",
+          "nombre": "Introducción a la Agroindustria de la Palma Aceitera",
+          "uv": 4,
+          "requisitos": [
+            "TUPA-143"
+          ]
+        },
+        {
+          "codigo": "TUPA-184",
+          "nombre": "Genética, Tecnología e Innovación en el Cultivo de Palma Aceitera",
+          "uv": 4,
+          "requisitos": [
+            "TUPA-143"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "TUPA-195",
+          "nombre": "Manejo Integrado de Plagas",
+          "uv": 4,
+          "requisitos": [
+            "TUPA-164"
+          ]
+        },
+        {
+          "codigo": "TUPA-205",
+          "nombre": "Taller Acondicionamiento y establecimiento de Plantaciones de Palma Aceitera",
+          "uv": 4,
+          "requisitos": [
+            "TUPA-133",
+            "TUPA-174"
+          ]
+        },
+        {
+          "codigo": "TES-031",
+          "nombre": "Introducción y Principios de la Economía Solidaria",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TUPA-225",
+          "nombre": "Gestión Operativa de Fincas",
+          "uv": 4,
+          "requisitos": [
+            "TUPA-174"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TES-102",
+          "nombre": "Formas de Organización de la Economía Solidaria",
+          "uv": 4,
+          "requisitos": [
+            "SC-101",
+            "TES-031"
+          ]
+        },
+        {
+          "codigo": "TUPA-246",
+          "nombre": "Legislación Ambiental y Certificación de Palma Aceitera",
+          "uv": 4,
+          "requisitos": [
+            "TUPA-205",
+            "TUPA-225"
+          ]
+        },
+        {
+          "codigo": "TUPA-256",
+          "nombre": "Comunicación y Transferencia de Tecnología Agrícola",
+          "uv": 3,
+          "requisitos": [
+            "TUPA-184",
+            "TUPA-225"
+          ]
+        },
+        {
+          "codigo": "TUPA-266",
+          "nombre": "Producción de Semilla y Manejo de Viveros de Palma",
+          "uv": 4,
+          "requisitos": [
+            "TUPA-205"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "TUPA-277",
+          "nombre": "Taller de Manejo Agronómico en Plantaciones de Palma Aceitera",
+          "uv": 6,
+          "requisitos": [
+            "TUPA-266",
+            "TUPA-164"
+          ]
+        },
+        {
+          "codigo": "TUPA-287",
+          "nombre": "Taller de Investigación Aplicada",
+          "uv": 6,
+          "requisitos": [
+            "TES-102",
+            "TUPA-256"
+          ]
+        },
+        {
+          "codigo": null,
+          "nombre": "Práctica profesional 600 horas",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "Documento VOAE de 2 páginas (Facultad de Ingeniería, disponible en UNAH Atlántida); la tabla del plan está en la página 2. El PDF advierte: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General'. El nombre impreso en el PDF es 'Técnico Universitario en Cultivo Sostenible de la Palma Aceitera' (sin 'el'); grado académico impreso: 'técnico Universitario'; título a obtener: 'Tecnólogo en Cultivo Sostenible de la Palma Aceitera'.",
+    "La columna de créditos se encabeza 'CA', con subtotales impresos por período (I=20, II=22, III=15, IV=16, V=15, VI=15, VII=12); los valores se registraron como uv. Verificación: las 28 asignaturas con código suman 115 UV, coincidiendo con los subtotales, con el total impreso 'Créditos y horas totales por semana de la carrera 115' y con los aspectos curriculares (115 créditos académicos, 28 módulos/asignaturas).",
+    "Práctica profesional de 600 horas: sin código ni UV impresos (codigo y uv en null), no contada en las 28 asignaturas; requisito textual impreso: 'Haber aprobado todos los espacios de aprendizaje obligatorios' (requisitos=[] por no ser código). Por eso periodos contiene 29 registros (28 asignaturas + práctica).",
+    "Anomalía de períodos: los aspectos curriculares declaran 'Número de Períodos: 8 períodos académicos' de 15 semanas, pero la tabla solo encabeza 7 períodos y la práctica profesional aparece impresa bajo la columna del séptimo período, sin encabezado propio (presumiblemente el octavo período es la práctica, pero el PDF no lo rotula); se registró dentro del séptimo período tal como se imprime, sin inventar un octavo encabezado.",
+    "Anomalías de impresión: la introducción (pág. 1) dice por error de copiado 'el presente Profesional de la carrera de Ingeniería Mecánica Industrial'; el requisito de TUPA-092 se imprime 'BI- 121' (con espacio, normalizado a BI-121) y el de TUPA-205 'TUPA-133 ;TUPA-174'; una raya horizontal impresa cruza la fila de TUPA-256 en la pág. 2 (no afecta la lectura de código, nombre, CA ni requisitos).",
+    "Requisitos múltiples impresos con ';' o en líneas sucesivas (TUPA-113 y TUPA-143); se registraron todos como requisitos. Verificación: todos los códigos citados como requisito existen en el plan y pertenecen a períodos anteriores; sin códigos huérfanos ni duplicados.",
+    "Requisitos de graduación impresos (pág. 1): haber aprobado todas las asignaturas del plan, realizar 60 horas de trabajo comunitario (30 en la carrera y 30 en VOAE) y cumplir 600 horas de práctica profesional supervisada. Modalidad presencial."
+  ]
+}

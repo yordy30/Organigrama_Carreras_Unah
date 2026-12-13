@@ -1,0 +1,226 @@
+{
+  "carrera": "Técnico Universitario en Microfinanzas",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://daft.unah.edu.hn/dmsdocument/20049-12-tu-microfinanzas-2025-pdf",
+  "revision": "última revisión octubre 2025",
+  "duracion": "2 años",
+  "total_asignaturas": 25,
+  "total_uv": 101,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TMF-041",
+          "nombre": "Introducción a Microfinanzas",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DET-175",
+          "nombre": "Métodos Cuantitativos I",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-0304",
+          "nombre": "Contabilidad Financiera I",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "TMF-072",
+          "nombre": "Economía Microempresarial",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "TMF-082",
+          "nombre": "Introducción a la Informática",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TMF-102",
+          "nombre": "Introducción a la Estadística",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "TMF-113",
+          "nombre": "Administración",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TMF-123",
+          "nombre": "Legislación Aplicada a las Microfinanzas",
+          "uv": 4,
+          "requisitos": [
+            "TMF-041"
+          ]
+        },
+        {
+          "codigo": "TMF-133",
+          "nombre": "Contabilidad Aplicada a las Microfinanzas",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0304"
+          ]
+        },
+        {
+          "codigo": "TMF-143",
+          "nombre": "Tecnología Aplicada a las Microfinanzas I",
+          "uv": 4,
+          "requisitos": [
+            "TMF-082"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "TMF-154",
+          "nombre": "Comportamiento Individual y Organizacional",
+          "uv": 4,
+          "requisitos": [
+            "TMF-113"
+          ]
+        },
+        {
+          "codigo": "TMF-164",
+          "nombre": "Tecnología Aplicada a las Microfinanzas II",
+          "uv": 4,
+          "requisitos": [
+            "TMF-143"
+          ]
+        },
+        {
+          "codigo": "TMF-174",
+          "nombre": "Mercadotecnia Aplicada a las Microfinanzas",
+          "uv": 4,
+          "requisitos": [
+            "TMF-113"
+          ]
+        },
+        {
+          "codigo": "TMF-184",
+          "nombre": "Microfinanzas I",
+          "uv": 4,
+          "requisitos": [
+            "TMF-133"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "TMF-195",
+          "nombre": "Mercadeo de Productos y Servicios Financieros",
+          "uv": 4,
+          "requisitos": [
+            "TMF-174"
+          ]
+        },
+        {
+          "codigo": "TMF-205",
+          "nombre": "Análisis Financiero con Énfasis en Microfinanzas",
+          "uv": 4,
+          "requisitos": [
+            "TMF-133"
+          ]
+        },
+        {
+          "codigo": "TMF-215",
+          "nombre": "Tecnología Aplicada a las Microfinanzas III",
+          "uv": 4,
+          "requisitos": [
+            "TMF-164"
+          ]
+        },
+        {
+          "codigo": "TMF-225",
+          "nombre": "Planeación Estratégica",
+          "uv": 4,
+          "requisitos": [
+            "TMF-174"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TMF-236",
+          "nombre": "Microfinanzas II",
+          "uv": 4,
+          "requisitos": [
+            "TMF-184"
+          ]
+        },
+        {
+          "codigo": "TMF-246",
+          "nombre": "Introducción a la Auditoría Financiera",
+          "uv": 4,
+          "requisitos": [
+            "TMF-205"
+          ]
+        },
+        {
+          "codigo": "TMF-256",
+          "nombre": "Emprendimiento e Innovación Financiera",
+          "uv": 4,
+          "requisitos": [
+            "TMF-225"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Subtotales impresos por período 21+20+16+16+16+12=101 créditos académicos (CA registrados como uv); sin total general impreso. Sexto período titulado 'SEXTOPERÍODO' [sic] y lista 3 asignaturas. Práctica profesional de 400 horas solo requisito de graduación, sin período propio. La oferta académica indica duración 2.5 años; el PDF imprime 2 años."
+}

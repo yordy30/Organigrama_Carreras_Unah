@@ -1,0 +1,521 @@
+{
+  "carrera": "Licenciatura en Astronomía Cultural",
+  "facultad": "Ciencias Espaciales",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Astronomia-cultural-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "5 años",
+  "total_asignaturas": 55,
+  "total_uv": 213,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-202",
+          "nombre": "Cálculo II",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "FS-100",
+          "nombre": "Física General I",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "AC-123",
+          "nombre": "Introducción a la Astronomía Cultural",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "AN-101",
+          "nombre": "Introducción a la Antropología General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AC-154",
+          "nombre": "Historia y Teoría de la Astronomía Cultural",
+          "uv": 3,
+          "requisitos": [
+            "AC-123"
+          ]
+        },
+        {
+          "codigo": "AC-164",
+          "nombre": "Introducción a la Epistemología",
+          "uv": 4,
+          "requisitos": [
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "AAF-111",
+          "nombre": "Introducción a la Astronomía",
+          "uv": 3,
+          "requisitos": [
+            "MM-202",
+            "FS-100"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "IN-103",
+          "nombre": "Inglés III",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        },
+        {
+          "codigo": "FF-201",
+          "nombre": "Lógica Matemática",
+          "uv": 3,
+          "requisitos": [
+            "FF-101",
+            "AC164"
+          ]
+        },
+        {
+          "codigo": "AC-205",
+          "nombre": "Fundamentos y métodos de Arqueología",
+          "uv": 3,
+          "requisitos": [
+            "AN-101"
+          ]
+        },
+        {
+          "codigo": "AC-215",
+          "nombre": "Historia Cultural",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AC-225",
+          "nombre": "Astronomía Cultural en África y Oceanía",
+          "uv": 4,
+          "requisitos": [
+            "AC-154",
+            "AAF-111"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Optativa de Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AC-246",
+          "nombre": "Etnología",
+          "uv": 4,
+          "requisitos": [
+            "AC-205",
+            "AC215"
+          ]
+        },
+        {
+          "codigo": "AC-256",
+          "nombre": "Métodos en Astronomía Cultural I",
+          "uv": 4,
+          "requisitos": [
+            "AC-225",
+            "FF-201"
+          ]
+        },
+        {
+          "codigo": "AC-266",
+          "nombre": "Astronomía de Posición",
+          "uv": 5,
+          "requisitos": [
+            "AAF-111"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Optativa en el ámbito de las humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AC-287",
+          "nombre": "Astronomía Cultural en Asia",
+          "uv": 4,
+          "requisitos": [
+            "AC-225"
+          ]
+        },
+        {
+          "codigo": "AC-297",
+          "nombre": "Etnoastronomía",
+          "uv": 4,
+          "requisitos": [
+            "AC-154",
+            "AC-266"
+          ]
+        },
+        {
+          "codigo": "LG-106",
+          "nombre": "Introducción a la Lingüística",
+          "uv": 4,
+          "requisitos": [
+            "AC-246"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "AC-318",
+          "nombre": "Geografía Física",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AC-328",
+          "nombre": "Métodos en Astronomía Cultural II",
+          "uv": 4,
+          "requisitos": [
+            "AC-256",
+            "AC-266"
+          ]
+        },
+        {
+          "codigo": "AAF-321",
+          "nombre": "Historia de la Astronomía",
+          "uv": 3,
+          "requisitos": [
+            "AC-123",
+            "AC-266"
+          ]
+        },
+        {
+          "codigo": "MM-401",
+          "nombre": "Estadística I",
+          "uv": 3,
+          "requisitos": [
+            "MM-201"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "AC-359",
+          "nombre": "Tradición e Historia Oral",
+          "uv": 4,
+          "requisitos": [
+            "LG-106"
+          ]
+        },
+        {
+          "codigo": "AC-369",
+          "nombre": "Etnohistoria I",
+          "uv": 3,
+          "requisitos": [
+            "AC-215",
+            "AC-246"
+          ]
+        },
+        {
+          "codigo": "AC-379",
+          "nombre": "Geografía Humana",
+          "uv": 3,
+          "requisitos": [
+            "AC-318"
+          ]
+        },
+        {
+          "codigo": "AC-389",
+          "nombre": "Astronomía Cultural Europa",
+          "uv": 4,
+          "requisitos": [
+            "AC-287",
+            "AAF-321",
+            "AC-328",
+            "AC-318"
+          ]
+        },
+        {
+          "codigo": "AC-399",
+          "nombre": "Fundamentos Matemáticos y astronómicos de los calendarios",
+          "uv": 3,
+          "requisitos": [
+            "AC-266"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "AC-4010",
+          "nombre": "Epigrafía",
+          "uv": 3,
+          "requisitos": [
+            "AC-359"
+          ]
+        },
+        {
+          "codigo": "AC-4110",
+          "nombre": "Astronomía Cultural en América",
+          "uv": 4,
+          "requisitos": [
+            "AC-389"
+          ]
+        },
+        {
+          "codigo": "AC-4210",
+          "nombre": "Métodos en Astronomía Cultural III",
+          "uv": 4,
+          "requisitos": [
+            "AC-328",
+            "AC-389",
+            "MM-401"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa en el campo del Arte y el Deporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "AC-4411",
+          "nombre": "Etnohistoria II",
+          "uv": 3,
+          "requisitos": [
+            "AC-369"
+          ]
+        },
+        {
+          "codigo": "AC-4511",
+          "nombre": "Patrimonio Cultural y su Gestión",
+          "uv": 3,
+          "requisitos": [
+            "AC-379"
+          ]
+        },
+        {
+          "codigo": "AC-4611",
+          "nombre": "Cosmovisiones Comparadas",
+          "uv": 4,
+          "requisitos": [
+            "AC-369"
+          ]
+        },
+        {
+          "codigo": "AC-4711",
+          "nombre": "Aspectos Culturales de los Calendarios",
+          "uv": 3,
+          "requisitos": [
+            "AC-399"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "AC-4812",
+          "nombre": "Patrimonio Astronómico",
+          "uv": 3,
+          "requisitos": [
+            "AC-4511",
+            "AC-4210"
+          ]
+        },
+        {
+          "codigo": "AC-4912",
+          "nombre": "Métodos en Astronomía Cultural IV",
+          "uv": 4,
+          "requisitos": [
+            "AC-4110",
+            "AC-4210",
+            "AC-297"
+          ]
+        },
+        {
+          "codigo": "AC-5012",
+          "nombre": "Arqueoastronomía Maya",
+          "uv": 4,
+          "requisitos": [
+            "AC-4010",
+            "AC-4711"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo tercer período",
+      "asignaturas": [
+        {
+          "codigo": "AC-5113",
+          "nombre": "Práctica de Campo",
+          "uv": 16,
+          "requisitos": [
+            "AC-4411",
+            "AC4611",
+            "AC4812",
+            "AC4912",
+            "AC-5012"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Electiva I",
+          "uv": 2,
+          "requisitos": [
+            "AC-5113"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva II",
+          "uv": 2,
+          "requisitos": [
+            "AC-5113"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva III",
+          "uv": 2,
+          "requisitos": [
+            "AC-5113"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo quinto período",
+      "asignaturas": [
+        {
+          "codigo": "AC-5515",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Carrera nueva: la oferta académica la lista en Ciencias Espaciales, CU, 5.0 años (inició en el III PAC 2026 según la facultad). PDF VOAE de 2 páginas; tabla en pág. 2. El PDF no imprime total general de asignaturas ni de UV: total_asignaturas=55 y total_uv=213 son la suma de las filas de la tabla (15 períodos). Inconsistencia del PDF: los 'Total de créditos' impresos por período suman 211 (18+16+17+18+17+16+15+13+17+14+13+11+16+6+4), porque el segundo período imprime Total 16 pero sus filas suman 18 (SC-101 4, FF-101 4, MM-201 5, MM-211 5); MM-211 Vectores y Matrices vale 3 UV en otros planes de la facultad, lo que daría el 16 impreso, pero aquí se transcribe el 5 tal como viene y total_uv=213 es suma de filas (con totales impresos daría 211). Las optativas/electivas traen código impreso 'Variable' (registradas con codigo vacío): Optativa de Ciencias Naturales, Optativa en el ámbito de las humanidades, Optativa en el campo del Arte y el Deporte y Electiva I, II y III del décimo cuarto período (2 UV c/u, requisito AC-5113). Requisito textual de AC-5515: '3 clases electivas por seleccionar' (requisitos=[]). Anomalías tal cual impresas: códigos AC de 4 dígitos desde el décimo período (AC-4010 en adelante); requisitos sin guion AC164 (en FF-201), AC215 (en AC-246) y AC4611, AC4812, AC4912 (en AC-5113); AC-5113 Práctica de Campo vale 16 UV y es el único espacio del décimo tercer período. Sin requisitos huérfanos: todos los códigos citados existen en la tabla (los sin guion corresponden a AC-164, AC-215, AC-4611, AC-4812 y AC-4912). Práctica profesional supervisada de 800 horas, 40 horas de trabajo social y taller de investigación en paralelo: requisitos de graduación pág. 1, no vienen como asignaturas en la tabla (la Práctica de Campo AC-5113 es otra cosa)."
+}

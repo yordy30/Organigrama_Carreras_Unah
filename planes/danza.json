@@ -1,0 +1,506 @@
+{
+  "carrera": "Licenciatura en Danza",
+  "facultad": "Humanidades y Artes",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Danza-2026.pdf",
+  "revision": "última revisión Marzo, 2026",
+  "duracion": "4 años y medio (períodos 1.º a 13.º y «Décimo quinto» en la tabla).",
+  "total_asignaturas": 58,
+  "total_uv": 204,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "DAE-0101",
+          "nombre": "Introducción a la Técnica de la Danza Contemporánea",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Lenguas Extranjeras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "DAE-0502",
+          "nombre": "Introducción a la Técnica de la Danza Clásica",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DAE-0902",
+          "nombre": "Estética del Arte para la Danza",
+          "uv": 2,
+          "requisitos": [
+            "FF-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "DAE-1003",
+          "nombre": "Introducción a la Técnica de la Danza Folklórica",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Arte o Deportes",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Introducción a la Estadística social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DAE-1403",
+          "nombre": "Historia del Arte para la Danza",
+          "uv": 3,
+          "requisitos": [
+            "HH-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "DAE-1504",
+          "nombre": "Técnica de Danza Contemporánea I",
+          "uv": 5,
+          "requisitos": [
+            "DAE-0101"
+          ]
+        },
+        {
+          "codigo": "DAE-1604",
+          "nombre": "Técnica de Danza Clásica I",
+          "uv": 5,
+          "requisitos": [
+            "DAE-0502"
+          ]
+        },
+        {
+          "codigo": "DAE-1704",
+          "nombre": "Anatomía y Kinesiología Aplicada a la Danza",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "DAE-1804",
+          "nombre": "Prácticas Escénicas en Danza",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "DAE-1904",
+          "nombre": "Integración Sensorial para la Danza",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "DAE-2005",
+          "nombre": "Técnica de Danza Contemporánea II",
+          "uv": 5,
+          "requisitos": [
+            "DAE-1504"
+          ]
+        },
+        {
+          "codigo": "DAE-2105",
+          "nombre": "Técnica de Danza Clásica II",
+          "uv": 5,
+          "requisitos": [
+            "DAE-1604"
+          ]
+        },
+        {
+          "codigo": "DAE-2205",
+          "nombre": "Música y Movimiento",
+          "uv": 2,
+          "requisitos": [
+            "DAE-1604"
+          ]
+        },
+        {
+          "codigo": "DAE-2305",
+          "nombre": "Composición Coreográfica I",
+          "uv": 4,
+          "requisitos": [
+            "DAE-1804"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "DAE-2406",
+          "nombre": "Técnica de Danza Contemporánea III",
+          "uv": 5,
+          "requisitos": [
+            "DAE-2005"
+          ]
+        },
+        {
+          "codigo": "DAE-2506",
+          "nombre": "Técnica de Danza Clásica III",
+          "uv": 5,
+          "requisitos": [
+            "DAE-2105"
+          ]
+        },
+        {
+          "codigo": "DAE-2606",
+          "nombre": "Acondicionamiento Físico para Bailarines I",
+          "uv": 2,
+          "requisitos": [
+            "DAE-1704"
+          ]
+        },
+        {
+          "codigo": "DAE-2706",
+          "nombre": "Composición Coreográfica II",
+          "uv": 4,
+          "requisitos": [
+            "DAE-2305"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "DAE-2807",
+          "nombre": "Técnica de Danza Contemporánea IV",
+          "uv": 5,
+          "requisitos": [
+            "DAE-2406"
+          ]
+        },
+        {
+          "codigo": "DAE-2907",
+          "nombre": "Técnica de Danza Clásica IV",
+          "uv": 5,
+          "requisitos": [
+            "DAE-2506"
+          ]
+        },
+        {
+          "codigo": "DAE-3007",
+          "nombre": "Acondicionamiento Físico para Bailarines II",
+          "uv": 2,
+          "requisitos": [
+            "DAE-2606"
+          ]
+        },
+        {
+          "codigo": "DAE-3107",
+          "nombre": "Composición Coreográfica III",
+          "uv": 4,
+          "requisitos": [
+            "DAE-2706"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "DAE-3208",
+          "nombre": "Técnica de Danza Contemporánea V",
+          "uv": 5,
+          "requisitos": [
+            "DAE-2807"
+          ]
+        },
+        {
+          "codigo": "DAE-3308",
+          "nombre": "Técnica de Danza Clásica V",
+          "uv": 5,
+          "requisitos": [
+            "DAE-2907"
+          ]
+        },
+        {
+          "codigo": "DAE-3408",
+          "nombre": "Dramaturgia del Cuerpo y la Voz para la Danza",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "DAE-3508",
+          "nombre": "Composición Coreográfica IV",
+          "uv": 4,
+          "requisitos": [
+            "DAE-3107"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "DAE-3609",
+          "nombre": "Técnica de Danza Contemporánea VI",
+          "uv": 4,
+          "requisitos": [
+            "DAE-3208"
+          ]
+        },
+        {
+          "codigo": "DAE-3709",
+          "nombre": "Técnica de Danza Clásica VI",
+          "uv": 4,
+          "requisitos": [
+            "DAE-3308"
+          ]
+        },
+        {
+          "codigo": "DAE-3809",
+          "nombre": "Manifestaciones y Técnicas Folklóricas I",
+          "uv": 4,
+          "requisitos": [
+            "DAE-1003"
+          ]
+        },
+        {
+          "codigo": "DAE-3909",
+          "nombre": "Métodos y Técnicas de Investigación en Danza I",
+          "uv": 4,
+          "requisitos": [
+            "MM-100"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "DAE-4010",
+          "nombre": "Técnica de Danza Contemporánea VII",
+          "uv": 4,
+          "requisitos": [
+            "DAE-3609"
+          ]
+        },
+        {
+          "codigo": "DAE-4110",
+          "nombre": "Técnica de Danza Clásica VII",
+          "uv": 4,
+          "requisitos": [
+            "DAE-3709"
+          ]
+        },
+        {
+          "codigo": "DAE-4210",
+          "nombre": "Manifestaciones y Técnicas Folklóricas II",
+          "uv": 4,
+          "requisitos": [
+            "DAE-3809"
+          ]
+        },
+        {
+          "codigo": "DAE-4310",
+          "nombre": "Métodos y Técnicas de Investigación en Danza II",
+          "uv": 4,
+          "requisitos": [
+            "DAE-3909"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "DAE-4411",
+          "nombre": "Técnica de Danza Contemporánea VIII",
+          "uv": 4,
+          "requisitos": [
+            "DAE-4010"
+          ]
+        },
+        {
+          "codigo": "DAE-4511",
+          "nombre": "Técnica de Danza Clásica VIII",
+          "uv": 4,
+          "requisitos": [
+            "DAE-4110"
+          ]
+        },
+        {
+          "codigo": "DAE-4611",
+          "nombre": "Manifestaciones y Técnicas Folklóricas III",
+          "uv": 4,
+          "requisitos": [
+            "DAE-4210"
+          ]
+        },
+        {
+          "codigo": "DAE-4711",
+          "nombre": "Seminario de Investigación en Danza",
+          "uv": 4,
+          "requisitos": [
+            "DAE-431"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Electiva de Educación Somática",
+          "uv": 4,
+          "requisitos": [
+            "DAE-4411"
+          ]
+        },
+        {
+          "codigo": "DAE-5012",
+          "nombre": "Pedagogía y Didáctica en la Danza",
+          "uv": 4,
+          "requisitos": [
+            "DAE-4411"
+          ]
+        },
+        {
+          "codigo": "DAE-5112",
+          "nombre": "Metodología de la Enseñanza de la Danza Clásica",
+          "uv": 4,
+          "requisitos": [
+            "DAE-4511"
+          ]
+        },
+        {
+          "codigo": "DAE-5212",
+          "nombre": "Seminario de Reflexión: Procesos Legales y Sociales en las Artes",
+          "uv": 2,
+          "requisitos": [
+            "DAE-4711"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo tercer período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Electiva de Técnica de Danza",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva de Educación Somática",
+          "uv": null,
+          "requisitos": []
+        },
+        {
+          "codigo": "DAE-5513",
+          "nombre": "Elaboración y Gestión de Proyectos Artístico Culturales",
+          "uv": 3,
+          "requisitos": [
+            "DAE-5212"
+          ]
+        },
+        {
+          "codigo": "DAE-5613",
+          "nombre": "Metodología de la Enseñanza del Movimiento Corporal",
+          "uv": 4,
+          "requisitos": [
+            "DAE-5112"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional Docente en Danza",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo quinto período",
+      "asignaturas": [
+        {
+          "codigo": "DAE-5714",
+          "nombre": "Producción Escénica en Danza",
+          "uv": 3,
+          "requisitos": [
+            "DAE-5513"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional Montaje y Producción Escénica Multidisciplinaria",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "En la oferta figura como «No Disponible» (CU, compite por cupo, requisito PAED); apertura anunciada para 2027. Declarado: 55 espacios de aprendizaje + 2 prácticas profesionales = 204 créditos. La tabla trae 58 filas (56 espacios + 2 prácticas de 0 UV) que suman exactamente los 204 créditos impresos, contando un solo «4» para las dos electivas de 13.º («Electiva de Técnica de Danza» 4 y «Electiva de Educación Somática» con casilla UV en blanco, uv=null): todo indica que en 13.º se cursa una sola electiva de 4 UV, con lo que el recorrido real es 55 espacios + 2 prácticas, como declara el PDF; total_asignaturas cuenta las 58 filas impresas. No hay «Décimo cuarto período»: tras el 13.º viene «DECIMO QUINTO PERÍODO» (DAE-5714 sugiere 14.º). Electivas impresas al final (opciones para las electivas de 12.º/13.º): DAE-4812 Danza Movimiento Terapia 4 req. DAE-4411; DAE-4912 Danza Inclusiva 4 req. DAE-4411; DAE-5313 Técnicas Mixtas Contemporáneas 4 req. DAE-4812 o DAE-4912; DAE-5413 Estilos de Danza 4 req. DAE-4812 o DAE-4912. Requisito truncado DAE-431 (Seminario de Investigación, 11.º) tal cual, sin asignatura con ese código en la tabla."
+}

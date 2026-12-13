@@ -1,0 +1,726 @@
+{
+  "carrera": "Ingeniería Civil",
+  "facultad": "Ingeniería",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Ingeneria-Civil-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "5.0 años, incluyendo el desarrollo de la Práctica Profesional Supervisada",
+  "total_asignaturas": 62,
+  "total_uv": 250,
+  "periodos": [
+    {
+      "nombre": "Primer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "CIV-101",
+          "nombre": "Introducción a la Ingeniería Civil",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Electiva de Lenguas Extranjeras (IN101-Inglés I)",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "CIV-102",
+          "nombre": "Ofimática",
+          "uv": 2,
+          "requisitos": [
+            "CIV-101"
+          ]
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-100",
+          "nombre": "Química Fundamental",
+          "uv": 4,
+          "requisitos": [
+            "MM-110"
+          ]
+        },
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-103",
+          "nombre": "Inglés III",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        },
+        {
+          "codigo": "MM-202",
+          "nombre": "Cálculo II",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "MM-411",
+          "nombre": "Ecuaciones Diferenciales",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "MMI-302",
+          "nombre": "Probabilidad y Estadística Aplicada",
+          "uv": 3,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "FS-100",
+          "nombre": "Física General I",
+          "uv": 5,
+          "requisitos": [
+            "MM-201",
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "*****",
+          "nombre": "Optativa Campo de Humanidades",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "FS-200",
+          "nombre": "Física General II",
+          "uv": 5,
+          "requisitos": [
+            "MM-202",
+            "FS-100"
+          ]
+        },
+        {
+          "codigo": "CIV-201",
+          "nombre": "Dibujo Técnico I",
+          "uv": 4,
+          "requisitos": [
+            "MM-201",
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "CIV-202",
+          "nombre": "Estática",
+          "uv": 5,
+          "requisitos": [
+            "MM-202",
+            "FS-100"
+          ]
+        },
+        {
+          "codigo": "*****",
+          "nombre": "Optativa Campo de Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "CIV-203",
+          "nombre": "Dinámica",
+          "uv": 4,
+          "requisitos": [
+            "CIV-202",
+            "MM-411"
+          ]
+        },
+        {
+          "codigo": "CIV-204",
+          "nombre": "Topografía I (L)",
+          "uv": 5,
+          "requisitos": [
+            "MMI-302",
+            "CIV-201"
+          ]
+        },
+        {
+          "codigo": "MMI-200",
+          "nombre": "Programación I",
+          "uv": 3,
+          "requisitos": [
+            "MM-202",
+            "CIV-102"
+          ]
+        },
+        {
+          "codigo": "*****",
+          "nombre": "Optativa Campo de Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "CIV-301",
+          "nombre": "Mecánica de Materiales I (L)",
+          "uv": 5,
+          "requisitos": [
+            "CIV-203",
+            "FS-200"
+          ]
+        },
+        {
+          "codigo": "CIV-302",
+          "nombre": "Topografía II (L)",
+          "uv": 5,
+          "requisitos": [
+            "CIV-204"
+          ]
+        },
+        {
+          "codigo": "CIV-303",
+          "nombre": "Dibujo Técnico II",
+          "uv": 4,
+          "requisitos": [
+            "CIV-201",
+            "CIV-204"
+          ]
+        },
+        {
+          "codigo": "CIV-304",
+          "nombre": "Mecánica de Fluidos (L)",
+          "uv": 4,
+          "requisitos": [
+            "FS-200",
+            "CIV-201",
+            "CIV-203"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "CIV-305",
+          "nombre": "Administración General",
+          "uv": 4,
+          "requisitos": [
+            "MMI-200"
+          ]
+        },
+        {
+          "codigo": "CIV-306",
+          "nombre": "Mecánica de Materiales II",
+          "uv": 5,
+          "requisitos": [
+            "CIV-301"
+          ]
+        },
+        {
+          "codigo": "CIV-307",
+          "nombre": "Geología",
+          "uv": 4,
+          "requisitos": [
+            "CIV-301",
+            "QQ-100"
+          ]
+        },
+        {
+          "codigo": "CIV-308",
+          "nombre": "Dibujo Técnico Aplicado",
+          "uv": 4,
+          "requisitos": [
+            "CIV-302",
+            "CIV-303"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "CIV-309",
+          "nombre": "Análisis Estructural I",
+          "uv": 5,
+          "requisitos": [
+            "CIV-306"
+          ]
+        },
+        {
+          "codigo": "CIV-310",
+          "nombre": "Hidráulica Aplicada",
+          "uv": 5,
+          "requisitos": [
+            "CIV-204",
+            "CIV-304"
+          ]
+        },
+        {
+          "codigo": "CIV-311",
+          "nombre": "Hidrología I",
+          "uv": 4,
+          "requisitos": [
+            "CIV-304",
+            "MMI-302"
+          ]
+        },
+        {
+          "codigo": "CIV-312",
+          "nombre": "Mecánica de Suelos I (L)",
+          "uv": 5,
+          "requisitos": [
+            "CIV-304",
+            "CIV-306",
+            "CIV-307"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período / Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "CIV-401",
+          "nombre": "Mecánica de Suelos II (L)",
+          "uv": 5,
+          "requisitos": [
+            "CIV-312"
+          ]
+        },
+        {
+          "codigo": "CIV-402",
+          "nombre": "Materiales de Construcción (L)",
+          "uv": 4,
+          "requisitos": [
+            "CIV-301",
+            "CIV-312"
+          ]
+        },
+        {
+          "codigo": "CIV-403",
+          "nombre": "Análisis Estructural II",
+          "uv": 5,
+          "requisitos": [
+            "CIV-309",
+            "CIV-312"
+          ]
+        },
+        {
+          "codigo": "CIV-404",
+          "nombre": "Ingeniería Sanitaria I",
+          "uv": 4,
+          "requisitos": [
+            "CIV-308",
+            "CIV-310",
+            "CIV-311"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "CIV-405",
+          "nombre": "Irrigación y Avenamiento",
+          "uv": 4,
+          "requisitos": [
+            "CIV-310",
+            "CIV-311",
+            "CIV-312"
+          ]
+        },
+        {
+          "codigo": "CIV-406",
+          "nombre": "Estructuras de Acero y Madera",
+          "uv": 4,
+          "requisitos": [
+            "CIV-403"
+          ]
+        },
+        {
+          "codigo": "CIV-407",
+          "nombre": "Ingeniería Ambiental",
+          "uv": 4,
+          "requisitos": [
+            "CIV-402",
+            "CIV-404"
+          ]
+        },
+        {
+          "codigo": "CIV-408",
+          "nombre": "Organización y Métodos",
+          "uv": 4,
+          "requisitos": [
+            "CIV-404",
+            "CIV-305"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "CIV-409",
+          "nombre": "Ingeniería Sanitaria II",
+          "uv": 4,
+          "requisitos": [
+            "CIV-404",
+            "CIV-407"
+          ]
+        },
+        {
+          "codigo": "CIV-410",
+          "nombre": "Estructuras de Concreto I",
+          "uv": 5,
+          "requisitos": [
+            "CIV-402",
+            "CIV-403",
+            "CIV-407"
+          ]
+        },
+        {
+          "codigo": "CIV-411",
+          "nombre": "Diseño Geométrico de Carreteras (L)",
+          "uv": 5,
+          "requisitos": [
+            "CIV-302",
+            "CIV-401",
+            "CIV-407"
+          ]
+        },
+        {
+          "codigo": "CIV-412",
+          "nombre": "Procedimiento y Equipo de Construcción",
+          "uv": 4,
+          "requisitos": [
+            "CIV-408"
+          ]
+        },
+        {
+          "codigo": "CIV-413",
+          "nombre": "Costos y Presupuestos",
+          "uv": 4,
+          "requisitos": [
+            "CIV-408"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo tercer período / Quinto año",
+      "asignaturas": [
+        {
+          "codigo": "CIV-501",
+          "nombre": "Instalaciones Sanitarias",
+          "uv": 3,
+          "requisitos": [
+            "CIV-409"
+          ]
+        },
+        {
+          "codigo": "CIV-502",
+          "nombre": "Estructuras de Concreto II",
+          "uv": 5,
+          "requisitos": [
+            "CIV-410"
+          ]
+        },
+        {
+          "codigo": "CIV-503",
+          "nombre": "Diseño de Pavimentos (L)",
+          "uv": 5,
+          "requisitos": [
+            "CIV-402",
+            "CIV-411"
+          ]
+        },
+        {
+          "codigo": "CIV-504",
+          "nombre": "Planificación Urbana",
+          "uv": 4,
+          "requisitos": [
+            "CIV-407",
+            "CIV-411",
+            "CIV-413"
+          ]
+        },
+        {
+          "codigo": "CIV-505",
+          "nombre": "Ingeniería Económica",
+          "uv": 4,
+          "requisitos": [
+            "CIV-413"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "CIV-506",
+          "nombre": "Instalaciones Eléctricas",
+          "uv": 2,
+          "requisitos": [
+            "FS-200",
+            "CIV-309"
+          ]
+        },
+        {
+          "codigo": "CIV-507",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "*****",
+          "nombre": "Electiva I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "*****",
+          "nombre": "Electiva II",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Práctica Profesional Supervisada",
+      "asignaturas": [
+        {
+          "codigo": "PPS",
+          "nombre": "Práctica Profesional Supervisada",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "orientaciones": [
+    {
+      "nombre": "Geotecnia",
+      "asignaturas": [
+        {
+          "codigo": "CIV-511",
+          "nombre": "Estabilidad de Taludes",
+          "uv": 4,
+          "requisitos": [
+            "CIV-401",
+            "CIV-411"
+          ]
+        },
+        {
+          "codigo": "CIV-512",
+          "nombre": "Diseño de Cimentaciones",
+          "uv": 4,
+          "requisitos": [
+            "CIV-401",
+            "CIV-410"
+          ]
+        },
+        {
+          "codigo": "CIV-513",
+          "nombre": "Estabilización de Suelos",
+          "uv": 4,
+          "requisitos": [
+            "CIV-401",
+            "CIV-503"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Estructuras",
+      "asignaturas": [
+        {
+          "codigo": "CIV-521",
+          "nombre": "Análisis Estructural III",
+          "uv": 4,
+          "requisitos": [
+            "CIV-403"
+          ]
+        },
+        {
+          "codigo": "CIV-522",
+          "nombre": "Introducción a la Dinámica Estructural e Ingeniería Sísmica",
+          "uv": 4,
+          "requisitos": [
+            "CIV-406"
+          ]
+        },
+        {
+          "codigo": "CIV-523",
+          "nombre": "Ingeniería de Puentes",
+          "uv": 4,
+          "requisitos": [
+            "CIV-406",
+            "CIV-410"
+          ]
+        },
+        {
+          "codigo": "CIV-524",
+          "nombre": "Concreto Pre Esforzado",
+          "uv": 4,
+          "requisitos": [
+            "CIV-410"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Transporte",
+      "asignaturas": [
+        {
+          "codigo": "CIV-531",
+          "nombre": "Ingeniería de Tráfico",
+          "uv": 4,
+          "requisitos": [
+            "CIV-503"
+          ]
+        },
+        {
+          "codigo": "CIV-532",
+          "nombre": "Conservación de Carreteras",
+          "uv": 4,
+          "requisitos": [
+            "CIV-412",
+            "CIV-503"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Hidrotecnia",
+      "asignaturas": [
+        {
+          "codigo": "CIV-541",
+          "nombre": "Diseño de Obras Hidráulicas",
+          "uv": 4,
+          "requisitos": [
+            "CIV-409"
+          ]
+        },
+        {
+          "codigo": "CIV-542",
+          "nombre": "Hidrología II",
+          "uv": 4,
+          "requisitos": [
+            "CIV-409"
+          ]
+        },
+        {
+          "codigo": "CIV-543",
+          "nombre": "Aguas Subterráneas",
+          "uv": 4,
+          "requisitos": [
+            "CIV-409"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "Documento VOAE 'síntesis informativa' proporcionada por el Coordinador de la Carrera; la versión oficial se encuentra en la Secretaría General (texto impreso en el PDF). Se descartó el PDF antiguo https://www.unah.edu.hn/assets/UNAH/plan-de-estudios/PLAN-DE-ESTUDIOS-INGENIERIA-CIVIL.pdf (creación 2013, duración 5.5 años, códigos IC-xxx) por ser anterior a esta revisión de marzo 2026.",
+    "El PDF trae los códigos sin guion de forma consistente (CIV101, MM110, MMI302...); se normalizaron con guion (CIV-101, MM-110, MMI-302).",
+    "La columna de créditos se encabeza 'CA' pero los subtotales impresos dicen 'Subtotal UV'; los valores coinciden, se registraron como uv. El PDF no imprime total general de asignaturas ni de UV: total_uv=250 es la suma de los 14 subtotales impresos (20+19+20+14+17+15+18+17+19+18+16+22+21+14) y total_asignaturas=62 = 61 asignaturas de la tabla (períodos 1-14) + Práctica Profesional Supervisada.",
+    "Práctica Profesional Supervisada: no aparece como fila en la tabla de períodos ni con UV; la pág. 1 la exige como requisito de graduación (800 horas, se inicia al terminar todas las clases). Se incluyó como último período con codigo PPS (sigla usada en el documento), uv 0 y sin requisitos codificados.",
+    "Electiva de Lenguas Extranjeras (primer período): la columna Código trae '*****' y el nombre indica '(IN101-Ingles I)' [sic: 'Extrajeras' e 'Ingles' en el PDF]; se registró codigo IN-101 porque IN-102 la referencia como requisito IN101. Su requisito impreso es la nota (1), no un código: según la nota (1) el estudiante cursará obligatoriamente Inglés I, II y III; requisitos=[] por no ser requisito-código.",
+    "Optativa Campo de Ciencias Naturales (quinto período): requisito impreso '(1)'; según la nota (1), en la optativa de CCNN puede cursar el espacio de aprendizaje de elección del estudiante. requisitos=[] por no ser requisito-código.",
+    "Seminario de Investigación CIV-507: requisito impreso '(2)'; según la nota (2) debe cursarse previo a realizar la práctica, conforme al Acuerdo No.82 de la Comisión de Transición y reformas (Acuerdo CU-O-050-04-2009). requisitos=[] por no ser requisito-código.",
+    "Electiva I y Electiva II (décimo cuarto período): requisito impreso '(3)'; según la nota (3) el estudiante cursará dos espacios electivos (misma o diferente área) según oferta del Departamento, con los requisitos de la tabla de electivas (campo 'orientaciones': Geotecnia, Estructuras, Transporte, Hidrotecnia; sección 6.2.3 del plan). requisitos=[] en el tronco; los requisitos concretos están en cada asignatura de 'orientaciones', que NO se sumaron a total_asignaturas/total_uv.",
+    "Las optativas/electivas sin código en el PDF se registraron con codigo '*****' tal como impreso (se repite en Optativa de Humanidades, Optativa de Ciencias Naturales, Optativa de Arte o Deporte, Electiva I y Electiva II).",
+    "Nota (L) del PDF: las asignaturas con (L) llevan laboratorio matriculado simultáneamente con la teoría y ambos componentes deben aprobarse de forma independiente.",
+    "El encabezado del período 11 se imprime solo como 'DECIMO PRIMERO' (sin la palabra período); se registró 'Décimo primer período'.",
+    "MMI-200 Programación I trae requisitos 'MM202; CIV102' con punto y coma en el PDF; se registraron ambos.",
+    "Todos los códigos referenciados como requisito existen en el tronco común (incluido IN-101 según la nota anterior); no se encontraron códigos inexistentes."
+  ]
+}

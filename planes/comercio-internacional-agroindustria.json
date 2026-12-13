@@ -1,0 +1,478 @@
+{
+  "carrera": "Licenciatura en Comercio Internacional con Orientación en Agroindustria",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://curlp.unah.edu.hn/assets/Uploads/Comercio-Internacional-con-orientacion-en-Agroindustria-2023-CURLP-2.pdf",
+  "revision": "última revisión marzo 2023",
+  "duracion": "12 períodos (oferta: 5 años)",
+  "total_asignaturas": 52,
+  "total_uv": 208,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Ingles I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-114",
+          "nombre": "Matemáticas",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "CI-720",
+          "nombre": "Ingles Técnico",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "MM-214",
+          "nombre": "Pre-Calculo",
+          "uv": 5,
+          "requisitos": [
+            "MM-114"
+          ]
+        },
+        {
+          "codigo": "CE-020",
+          "nombre": "Principios de Economia",
+          "uv": 4,
+          "requisitos": [
+            "MM-114"
+          ]
+        },
+        {
+          "codigo": "CF-014",
+          "nombre": "Contabilidad I",
+          "uv": 4,
+          "requisitos": [
+            "MM-114"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "CI-721",
+          "nombre": "Historia del Comercio Internacional",
+          "uv": 4,
+          "requisitos": [
+            "HH-101"
+          ]
+        },
+        {
+          "codigo": "CI-722",
+          "nombre": "Administración de Empresas",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "IA-281",
+          "nombre": "Informática I",
+          "uv": 4,
+          "requisitos": [
+            "MM-114"
+          ]
+        },
+        {
+          "codigo": "CE-040",
+          "nombre": "Microeconomía",
+          "uv": 4,
+          "requisitos": [
+            "CE-020"
+          ]
+        },
+        {
+          "codigo": "MM-315",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-214"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "CI-723",
+          "nombre": "Introducción al Comercio Internacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-721"
+          ]
+        },
+        {
+          "codigo": "CE-075",
+          "nombre": "Macroeconomía",
+          "uv": 4,
+          "requisitos": [
+            "CE-040"
+          ]
+        },
+        {
+          "codigo": "CI-724",
+          "nombre": "Costos y Control Presupuestario",
+          "uv": 4,
+          "requisitos": [
+            "CF-014"
+          ]
+        },
+        {
+          "codigo": "AE-303",
+          "nombre": "Análisis Cuantitativo",
+          "uv": 4,
+          "requisitos": [
+            "MM-315"
+          ]
+        },
+        {
+          "codigo": "IA-291",
+          "nombre": "Informática II",
+          "uv": 4,
+          "requisitos": [
+            "IA-281"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "CI-725",
+          "nombre": "Desarrollo Organizacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-722"
+          ]
+        },
+        {
+          "codigo": "CI-726",
+          "nombre": "Empresa y Derecho",
+          "uv": 4,
+          "requisitos": [
+            "CI-722"
+          ]
+        },
+        {
+          "codigo": "CI-727",
+          "nombre": "Mercadotecnia",
+          "uv": 4,
+          "requisitos": [
+            "CE-075"
+          ]
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "CE-094",
+          "nombre": "Métodos y Tecnicas de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "AE-303"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "CI-728",
+          "nombre": "Cooperacion Internacional e Integración Económica",
+          "uv": 4,
+          "requisitos": [
+            "CI-723",
+            "CI-727"
+          ]
+        },
+        {
+          "codigo": "CI-729",
+          "nombre": "Aspectos legales del Comercio internacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-726"
+          ]
+        },
+        {
+          "codigo": "CI-730",
+          "nombre": "Estructura Económica Mundial y de Honduras",
+          "uv": 4,
+          "requisitos": [
+            "CE-075"
+          ]
+        },
+        {
+          "codigo": "EO-021/EO-025/23",
+          "nombre": "Optativa Humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "RR-150-070/RR-171-190",
+          "nombre": "Taller Artístico o Cultura, Física o Deportes",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "CI-731",
+          "nombre": "Legislación y Practica Aduanera I",
+          "uv": 4,
+          "requisitos": [
+            "CI-729"
+          ]
+        },
+        {
+          "codigo": "CI732",
+          "nombre": "Tecnologia de Productos Agroindustriales",
+          "uv": 4,
+          "requisitos": [
+            "CI728"
+          ]
+        },
+        {
+          "codigo": "CI-733",
+          "nombre": "Mercadotecnia Internacional I",
+          "uv": 4,
+          "requisitos": [
+            "CI-727"
+          ]
+        },
+        {
+          "codigo": "CI-734",
+          "nombre": "Financiación en el Comercio Internacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-728"
+          ]
+        },
+        {
+          "codigo": "CI-735",
+          "nombre": "Promoción de Mercados Externos",
+          "uv": 4,
+          "requisitos": [
+            "CI-729"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "CI-736",
+          "nombre": "Economía Internacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-728",
+            "CI-730"
+          ]
+        },
+        {
+          "codigo": "CI-737",
+          "nombre": "Legislación y Practica Aduanera II",
+          "uv": 4,
+          "requisitos": [
+            "CI-731"
+          ]
+        },
+        {
+          "codigo": "CI-738",
+          "nombre": "Distribución Física internacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-729"
+          ]
+        },
+        {
+          "codigo": "CI-739",
+          "nombre": "Investigacion y Seleccion de mercados externos para productos",
+          "uv": 4,
+          "requisitos": [
+            "CI-733"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "CI-740",
+          "nombre": "Política Económica",
+          "uv": 4,
+          "requisitos": [
+            "CI-736"
+          ]
+        },
+        {
+          "codigo": "CI-741",
+          "nombre": "Costo y Precio en el Comercio Internacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-737"
+          ]
+        },
+        {
+          "codigo": "CI-742",
+          "nombre": "Operativa del Comercio Internacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-738"
+          ]
+        },
+        {
+          "codigo": "CI-743",
+          "nombre": "Relaciones Institucionales, Protocolo y Ceremonial",
+          "uv": 4,
+          "requisitos": [
+            "CI-736"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "CI-744",
+          "nombre": "La agroindustria y el Ecosistema",
+          "uv": 4,
+          "requisitos": [
+            "CI739"
+          ]
+        },
+        {
+          "codigo": "CI-745",
+          "nombre": "Desarrollo de Productos Agroindustriales y Control de Calidad para la Exportación",
+          "uv": 4,
+          "requisitos": [
+            "CI-740",
+            "CI-742"
+          ]
+        },
+        {
+          "codigo": "CF-110",
+          "nombre": "Finanzas de Empresa",
+          "uv": 4,
+          "requisitos": [
+            "CI-741"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "CI-746",
+          "nombre": "Finanzas Internacionales",
+          "uv": 4,
+          "requisitos": [
+            "CF-110"
+          ]
+        },
+        {
+          "codigo": "CI-747",
+          "nombre": "Estrategia de Mercadotecnia Internacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-745"
+          ]
+        },
+        {
+          "codigo": "CI-748",
+          "nombre": "Comercializacion internacional de productos internacionales",
+          "uv": 4,
+          "requisitos": [
+            "CI-745"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "CI-749",
+          "nombre": "Negociaciones Comerciales Internacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-748"
+          ]
+        },
+        {
+          "codigo": "CI-750",
+          "nombre": "Formulacion y Evaluacion de Proyectos agroindustriales para el Comercio Internacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-748"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Seminario (sin período impreso)",
+      "asignaturas": [
+        {
+          "codigo": "CIA-092",
+          "nombre": "Seminario Taller de Investigación de Comercio Internacional",
+          "uv": 4,
+          "requisitos": [
+            "T:Haber aprobado todas las asignaturas del plan de Estudios"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Solo centros regionales según la oferta (Copán, Comayagua, Choluteca, Olancho; PDF del CURLP). Totales impresos: 12 periodos, Total de asignaturas: 52, Total de Unidades Valorativas: 208 incluyendo el seminario taller de investigacion; subtotales por período 21+21+21+20+19+18+20+16+16+12+12+8=204, más 4 del seminario = 208, y conteo 51+1=52, cuadra. El seminario CIA-092 aparece tras el décimo segundo período sin título de período propio; se registró como período final 'Seminario (sin período impreso)'. Códigos compuestos literales: Optativa Humanidades 'EO-021 / EO-025/23', Taller 'RR-150-070 / RR-171-190'. Códigos sin guion literales: CI732, y requisitos CI728, CI739. El PDF contiene texto de relleno 'Lorem ipsum' al pie. Práctica profesional supervisada de 800 h solo requisito de graduación."
+}

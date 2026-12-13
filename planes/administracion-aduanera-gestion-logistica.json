@@ -1,0 +1,465 @@
+{
+  "carrera": "Licenciatura en Administración Aduanera y Gestión Logística",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Administracion-Aduanera-y-Gestion-Logistica-2026.pdf",
+  "revision": "última revisión noviembre 2026",
+  "duracion": "4 años a tiempo completo",
+  "total_asignaturas": 51,
+  "total_uv": 203,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DET-175",
+          "nombre": "Métodos Cuantitativos I",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "RR-150/193",
+          "nombre": "Optativa En El Campo De Las Artes Y Deportes",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "ALE-072",
+          "nombre": "Introducción a la Administración Aduanera",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DET-280",
+          "nombre": "Métodos Cuantitativos II",
+          "uv": 5,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "CE-020",
+          "nombre": "Principios De Economía",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental para el Desarrollo Sostenible/Optativa campo de las Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "ALE-113",
+          "nombre": "Legislación y Procedimientos Aduaneros I",
+          "uv": 4,
+          "requisitos": [
+            "ALE-072"
+          ]
+        },
+        {
+          "codigo": "CE-040",
+          "nombre": "Microeconomía I",
+          "uv": 4,
+          "requisitos": [
+            "DET-280",
+            "CE-020"
+          ]
+        },
+        {
+          "codigo": "AGE-194",
+          "nombre": "Análisis Cuantitativo I",
+          "uv": 4,
+          "requisitos": [
+            "DET-280"
+          ]
+        },
+        {
+          "codigo": "EO-025",
+          "nombre": "Optativa En El Campo De Las Humanidades (Redacción General)",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "IN-101",
+          "nombre": "Ingles I/ Optativa en el Campo de Leguas Extranjeras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "ALE-164",
+          "nombre": "Legislación Y Procedimientos Aduaneros II",
+          "uv": 4,
+          "requisitos": [
+            "ALE-113"
+          ]
+        },
+        {
+          "codigo": "CE-075",
+          "nombre": "Macroeconomía I",
+          "uv": 4,
+          "requisitos": [
+            "CE-040"
+          ]
+        },
+        {
+          "codigo": "AGE-102",
+          "nombre": "Administración",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "CE-094",
+          "nombre": "Métodos y Técnicas de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "AGE-194"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "CF-030",
+          "nombre": "Métodos Cuantitativos en Finanzas I",
+          "uv": 4,
+          "requisitos": [
+            "DET-280"
+          ]
+        },
+        {
+          "codigo": "ALE-215",
+          "nombre": "Merceología I",
+          "uv": 4,
+          "requisitos": [
+            "ALE-072"
+          ]
+        },
+        {
+          "codigo": "ALE-225",
+          "nombre": "Legislación y Procedimientos Aduaneros III",
+          "uv": 4,
+          "requisitos": [
+            "ALE-164"
+          ]
+        },
+        {
+          "codigo": "AGE-113",
+          "nombre": "Desarrollo Gerencial",
+          "uv": 4,
+          "requisitos": [
+            "AGE-102"
+          ]
+        },
+        {
+          "codigo": "CPE-0304",
+          "nombre": "Contabilidad Financiera I",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "ALE-256",
+          "nombre": "Merceología II",
+          "uv": 4,
+          "requisitos": [
+            "ALE-215"
+          ]
+        },
+        {
+          "codigo": "AGE-215",
+          "nombre": "Desarrollo Del Capital Humano",
+          "uv": 4,
+          "requisitos": [
+            "AGE-113"
+          ]
+        },
+        {
+          "codigo": "CPE-0505",
+          "nombre": "Contabilidad Financiera II",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0304",
+            "DET-280"
+          ]
+        },
+        {
+          "codigo": "CPE-0605",
+          "nombre": "Tecnologías de Información y Comunicación",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0304"
+          ]
+        },
+        {
+          "codigo": "ALE-296",
+          "nombre": "Introducción A La Gestión Logística Y Cadena De Suministro",
+          "uv": 4,
+          "requisitos": [
+            "ALE-225"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "ALE-307",
+          "nombre": "Merceología III",
+          "uv": 4,
+          "requisitos": [
+            "ALE-256"
+          ]
+        },
+        {
+          "codigo": "ALE-317",
+          "nombre": "Control Aduanero I",
+          "uv": 4,
+          "requisitos": [
+            "ALE-225"
+          ]
+        },
+        {
+          "codigo": "ALE-327",
+          "nombre": "Salud y Seguridad Ocupacional",
+          "uv": 4,
+          "requisitos": [
+            "ALE-296"
+          ]
+        },
+        {
+          "codigo": "AGE-174",
+          "nombre": "Contabilidad Administrativa I",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0505"
+          ]
+        },
+        {
+          "codigo": "AGE-204",
+          "nombre": "Mercadotecnia",
+          "uv": 4,
+          "requisitos": [
+            "CE-075",
+            "CE-094"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "ALE-358",
+          "nombre": "Clasificación Arancelaria I",
+          "uv": 4,
+          "requisitos": [
+            "ALE-307"
+          ]
+        },
+        {
+          "codigo": "ALE-368",
+          "nombre": "Gestión De La Compra-Venta Internacional",
+          "uv": 4,
+          "requisitos": [
+            "ALE-327"
+          ]
+        },
+        {
+          "codigo": "ALE-378",
+          "nombre": "Control Aduanero II",
+          "uv": 4,
+          "requisitos": [
+            "ALE-317"
+          ]
+        },
+        {
+          "codigo": "CF-110",
+          "nombre": "Finanzas De Empresas",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0505"
+          ]
+        },
+        {
+          "codigo": "AGE-286",
+          "nombre": "Creatividad E Innovación Empresarial",
+          "uv": 4,
+          "requisitos": [
+            "AGE-194",
+            "AGE-204"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "ALE-409",
+          "nombre": "Clasificación Arancelaria II",
+          "uv": 4,
+          "requisitos": [
+            "ALE-358"
+          ]
+        },
+        {
+          "codigo": "ALE-419",
+          "nombre": "Sistemas De Transporte",
+          "uv": 4,
+          "requisitos": [
+            "ALE-368"
+          ]
+        },
+        {
+          "codigo": "ALE-429",
+          "nombre": "Integración Aduanera",
+          "uv": 4,
+          "requisitos": [
+            "ALE-378"
+          ]
+        },
+        {
+          "codigo": "ALE-439",
+          "nombre": "Control Aduanero III",
+          "uv": 4,
+          "requisitos": [
+            "ALE-378"
+          ]
+        },
+        {
+          "codigo": "ALE-449",
+          "nombre": "Valoración Aduanera I",
+          "uv": 4,
+          "requisitos": [
+            "ALE-225"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "ALE-4510",
+          "nombre": "Valoración Aduanera II",
+          "uv": 4,
+          "requisitos": [
+            "ALE-449"
+          ]
+        },
+        {
+          "codigo": "ALE-4610",
+          "nombre": "Tratados y Convenios Internacionales",
+          "uv": 4,
+          "requisitos": [
+            "ALE-429"
+          ]
+        },
+        {
+          "codigo": "AGE-378",
+          "nombre": "Administración Tributaria",
+          "uv": 4,
+          "requisitos": [
+            "CF-110"
+          ]
+        },
+        {
+          "codigo": "ALE-4810",
+          "nombre": "Gestión De Almacén y Administración de Inventarios",
+          "uv": 4,
+          "requisitos": [
+            "ALE-419"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Undécimo período",
+      "asignaturas": [
+        {
+          "codigo": "ALE-4911",
+          "nombre": "Política Arancelaria",
+          "uv": 4,
+          "requisitos": [
+            "ALE-4610"
+          ]
+        },
+        {
+          "codigo": "ALE-5011",
+          "nombre": "Practica Aduanera",
+          "uv": 4,
+          "requisitos": [
+            "ALE-439",
+            "ALE-4510",
+            "ALE-409",
+            "ALE-4610"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Duodécimo período",
+      "asignaturas": [
+        {
+          "codigo": "ALE-5212",
+          "nombre": "Seminario de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "T:Haber cursado todas las asignaturas del plan"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Plan nuevo con cambio de denominación (antes Administración Aduanera); revisión noviembre 2026, la más reciente localizada y enlazada en la oferta. Sin totales impresos; conteo de tabla 51 asignaturas. Créditos en 'Cr' registrados como uv. Códigos impresos con espacios ('DET -175', 'FF - 101', 'IN – 101', 'CF -110', 'RR – 150/193') normalizados sin espacios. Electivas impresas: BI-130 Educación Ambiental o cualquier electiva de las ciencias naturales; RR-150/194 Física o Deporte o cualquier electiva de Cultura Artística (en la tabla el campo Arte/Deporte figura RR-150/193). ALE-5212 requisito textual 'Haber cursado todas las asignaturas del plan'. Práctica profesional supervisada (800 h) tras cursar el 94% de asignaturas, sin período propio; ALE-5011 Practica Aduanera sí es asignatura del undécimo período. La oferta indica duración 4.5 años; el PDF imprime 4 años."
+}

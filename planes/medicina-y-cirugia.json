@@ -1,0 +1,508 @@
+{
+  "carrera": "Medicina y Cirugía",
+  "facultad": "Ciencias Médicas",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Medicina-y-Cirugia-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "8 años (PDF); la oferta académica indica 7.0 años. Internado rotatorio en el séptimo año y servicio social obligatorio en el octavo año.",
+  "total_asignaturas": 68,
+  "total_uv": 409,
+  "periodos": [
+    {
+      "nombre": "Primer período/Primer año",
+      "asignaturas": [
+        {
+          "codigo": "FS-111",
+          "nombre": "Física Médica",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-111",
+          "nombre": "Química Médica",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-112",
+          "nombre": "Matemáticas",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "BI-123",
+          "nombre": "Biología Médica",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-112",
+          "nombre": "Química Médica II",
+          "uv": 5,
+          "requisitos": [
+            "QQ-111",
+            "MM-112"
+          ]
+        },
+        {
+          "codigo": "FF-206",
+          "nombre": "Ética",
+          "uv": 3,
+          "requisitos": [
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Ingles II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período/Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "FS-210",
+          "nombre": "Biofísica",
+          "uv": 4,
+          "requisitos": [
+            "FS-111",
+            "BI-123"
+          ]
+        },
+        {
+          "codigo": "RR-150;RR-190",
+          "nombre": "Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-241",
+          "nombre": "Bioestadística",
+          "uv": 5,
+          "requisitos": [
+            "MM-112"
+          ]
+        },
+        {
+          "codigo": "IN-103",
+          "nombre": "Inglés III",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "SP-101",
+          "nombre": "Introducción a la Salud Pública",
+          "uv": 6,
+          "requisitos": [
+            "SC-101",
+            "HH-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "AM-121",
+          "nombre": "Anatomía Macro",
+          "uv": 7,
+          "requisitos": []
+        },
+        {
+          "codigo": "EL-124",
+          "nombre": "Embriología",
+          "uv": 7,
+          "requisitos": []
+        },
+        {
+          "codigo": "NA-123",
+          "nombre": "Neuroanatomía",
+          "uv": 7,
+          "requisitos": []
+        },
+        {
+          "codigo": "AI-122",
+          "nombre": "Anatomía Micro",
+          "uv": 7,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período/Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "FO-101",
+          "nombre": "Fisiología",
+          "uv": 11,
+          "requisitos": []
+        },
+        {
+          "codigo": "BQ-113",
+          "nombre": "Bioquímica",
+          "uv": 7,
+          "requisitos": []
+        },
+        {
+          "codigo": "PS-110",
+          "nombre": "Psicología Médica",
+          "uv": 6,
+          "requisitos": []
+        },
+        {
+          "codigo": "SP-211",
+          "nombre": "Salud Pública I",
+          "uv": 6,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "MB-610",
+          "nombre": "Microbiología",
+          "uv": 8,
+          "requisitos": []
+        },
+        {
+          "codigo": "MI-134",
+          "nombre": "Genética",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "SF-102",
+          "nombre": "Servicio Social Formativo",
+          "uv": 6,
+          "requisitos": []
+        },
+        {
+          "codigo": "SP-212",
+          "nombre": "Salud Pública II",
+          "uv": 7,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período/Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "PA-100",
+          "nombre": "Patología I",
+          "uv": 7,
+          "requisitos": []
+        },
+        {
+          "codigo": "PG-201",
+          "nombre": "Farmacología I",
+          "uv": 6,
+          "requisitos": []
+        },
+        {
+          "codigo": "FP-211",
+          "nombre": "Fisiopatología I",
+          "uv": 6,
+          "requisitos": []
+        },
+        {
+          "codigo": "CL-100",
+          "nombre": "Introducción a la Clínica I",
+          "uv": 8,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "PA-200",
+          "nombre": "Patología II",
+          "uv": 7,
+          "requisitos": [
+            "PA-100"
+          ]
+        },
+        {
+          "codigo": "PG-202",
+          "nombre": "Farmacología II",
+          "uv": 6,
+          "requisitos": [
+            "PG-201"
+          ]
+        },
+        {
+          "codigo": "FP-212",
+          "nombre": "Fisiopatología II",
+          "uv": 6,
+          "requisitos": [
+            "FP-211"
+          ]
+        },
+        {
+          "codigo": "CL-200",
+          "nombre": "Introducción a la Clínica II",
+          "uv": 8,
+          "requisitos": [
+            "PA-100",
+            "PG-201",
+            "FP-211",
+            "CI-100"
+          ]
+        },
+        {
+          "codigo": "PS-112",
+          "nombre": "Psicopatología",
+          "uv": 3,
+          "requisitos": [
+            "PA-100",
+            "PG-201",
+            "PG-211",
+            "CL-100"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno y décimo período/Quinto año",
+      "asignaturas": [
+        {
+          "codigo": "CL-205",
+          "nombre": "Cirugía I",
+          "uv": 7,
+          "requisitos": []
+        },
+        {
+          "codigo": "CL-206",
+          "nombre": "Medicina I",
+          "uv": 7,
+          "requisitos": []
+        },
+        {
+          "codigo": "RD-301",
+          "nombre": "Radiología",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "MQ-411",
+          "nombre": "Técnicas y Proc. Med.",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "CL-207",
+          "nombre": "Gineco Obstetricia I",
+          "uv": 10,
+          "requisitos": []
+        },
+        {
+          "codigo": "CL-208",
+          "nombre": "Pediatría",
+          "uv": 10,
+          "requisitos": []
+        },
+        {
+          "codigo": "EC-110",
+          "nombre": "Epidemiología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "PS-113",
+          "nombre": "Psiquiatría",
+          "uv": 6,
+          "requisitos": []
+        },
+        {
+          "codigo": "SP-213",
+          "nombre": "Salud Pública III",
+          "uv": 11,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Onceavo y duodécimo período/Sexto año",
+      "asignaturas": [
+        {
+          "codigo": "CL-209",
+          "nombre": "Clínico Cirugía II",
+          "uv": 7,
+          "requisitos": []
+        },
+        {
+          "codigo": "UR-403",
+          "nombre": "Urología",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "CL-210",
+          "nombre": "Clínica Médica II",
+          "uv": 7,
+          "requisitos": []
+        },
+        {
+          "codigo": "CL-211",
+          "nombre": "Clínica Gineco Obstetricia II",
+          "uv": 10,
+          "requisitos": []
+        },
+        {
+          "codigo": "CL-212",
+          "nombre": "Clínica Pediatría",
+          "uv": 10,
+          "requisitos": []
+        },
+        {
+          "codigo": "OF-403",
+          "nombre": "Oftalmología",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "ML-205",
+          "nombre": "Medicina Legal",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "RD-402",
+          "nombre": "Radiología II",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "PS-115",
+          "nombre": "Medicina Psicosomática",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "PS-116",
+          "nombre": "Higiene Mental",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "NE-403",
+          "nombre": "Neurología",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "OT-403",
+          "nombre": "Ortopedia",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "DE-403",
+          "nombre": "Dermatología",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "SP-214",
+          "nombre": "Salud Pública IV",
+          "uv": 8,
+          "requisitos": []
+        },
+        {
+          "codigo": "OR-403",
+          "nombre": "Otorrinolaringología",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Internado Rotatorio/Séptimo año",
+      "asignaturas": [
+        {
+          "codigo": "TC-501",
+          "nombre": "Terapéutica Clínica",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "CL-213",
+          "nombre": "Internado en Cirugía",
+          "uv": 16,
+          "requisitos": []
+        },
+        {
+          "codigo": "CL-214",
+          "nombre": "Internado en Gineco-Obstetricia",
+          "uv": 16,
+          "requisitos": []
+        },
+        {
+          "codigo": "CL-215",
+          "nombre": "Internado en Medicina",
+          "uv": 16,
+          "requisitos": []
+        },
+        {
+          "codigo": "CL-216",
+          "nombre": "Internado en Pediatría",
+          "uv": 16,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Oferta académica: Licenciatura, presencial, CU y C.Cortes, compite por cupo. PDF VOAE enlazado en la oferta (verificado en la ruta oficial de Admisiones). Verificación: 68 asignaturas y 409 UV, igual que lo impreso ('Total asignaturas: 68', 'Total UV: 409'); sumas por período 26, 25, 25, 28, 30, 26, 27, 30, 59, 67, 66. ANOMALÍA: el bloque onceavo/duodécimo imprime 'TOTAL 73' pero sus filas suman 67; el total general 409 cuadra con las filas (con 73 daría 415). Requisitos textuales por bloque (requisitos=[] en esas filas, no codificados): cuarto período 'Todas las anteriores excepto Arte o Deporte e Introducción a la Salud'; quinto 'Todas hasta el IV Período (Segundo año)'; sexto y séptimo 'Todas las del anterior bloque'; noveno/décimo 'Todas hasta el IV año'; onceavo/duodécimo 'Todas hasta el V año'; internado 'Todas hasta el VI año'. Requisitos huérfanos tal cual impresos: CI-100 en CL-200 (la asignatura del plan es CL-100) y PG-211 en PS-112 (no existe en el plan; probablemente FP-211, sin corregir). Código de Arte o Deporte impreso 'RR-150;RR-190'. El octavo año es 'Servicio social obligatorio distribuidos en todo el país', sin código ni UV en la tabla y no contado en los 68/409. Nota: existe un rediseño curricular anunciado (7 años, 74 asignaturas, trimestral) aún no reflejado en este PDF VOAE de marzo 2026, que sigue siendo el plan enlazado."
+}

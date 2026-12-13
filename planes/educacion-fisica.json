@@ -1,0 +1,506 @@
+{
+  "carrera": "Licenciatura en Educación Física",
+  "facultad": "Humanidades y Artes",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Educacion-Fisica-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "4 años (12 períodos; oferta: 5.0 años).",
+  "total_asignaturas": 56,
+  "total_uv": 184,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EF-100",
+          "nombre": "Introducción al Estudio de Educación Física",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "EF-113",
+          "nombre": "Educación Física de Base",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "EF-114",
+          "nombre": "Actividades Recreativas I",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EF-215",
+          "nombre": "Anatomía Humana",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva Campo de las Humanidades",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "PS-101",
+          "nombre": "Psicología General",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "EF-101",
+          "nombre": "Atletismo I",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "EF-103",
+          "nombre": "Volibol I",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "EF-001",
+          "nombre": "Asistencia Técnica en Eventos Deportivos I",
+          "uv": 0,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "EF-424",
+          "nombre": "Folklore Nacional",
+          "uv": 3,
+          "requisitos": [
+            "EF-114"
+          ]
+        },
+        {
+          "codigo": "RR-150/RR-193",
+          "nombre": "Educación Artística ó Taller de Cultura Física",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "PA-101",
+          "nombre": "Pedagogía General",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "EF-225",
+          "nombre": "Fisiología Humana",
+          "uv": 4,
+          "requisitos": [
+            "EF-215"
+          ]
+        },
+        {
+          "codigo": "PS-323",
+          "nombre": "Psicología del Desarrollo I",
+          "uv": 4,
+          "requisitos": [
+            "PS-101"
+          ]
+        },
+        {
+          "codigo": "EF-107",
+          "nombre": "Natación I",
+          "uv": 3,
+          "requisitos": [
+            "EF-100",
+            "EF-113",
+            "Saber Nadar"
+          ]
+        },
+        {
+          "codigo": "EF-104",
+          "nombre": "Fútbol I",
+          "uv": 3,
+          "requisitos": [
+            "EF-100",
+            "EF-113"
+          ]
+        },
+        {
+          "codigo": "EF-102",
+          "nombre": "Baloncesto I",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "EF-002",
+          "nombre": "Asisten. Técnica en Eventos Deportivos II",
+          "uv": 0,
+          "requisitos": [
+            "EF-001"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "EF-315",
+          "nombre": "Primeros Auxilios",
+          "uv": 4,
+          "requisitos": [
+            "EF-225"
+          ]
+        },
+        {
+          "codigo": "EF-106",
+          "nombre": "Gimnasia Artística I",
+          "uv": 3,
+          "requisitos": [
+            "EF-100",
+            "EF-113"
+          ]
+        },
+        {
+          "codigo": "EF-105",
+          "nombre": "* Gimnasia Básica I",
+          "uv": 3,
+          "requisitos": [
+            "EF-100",
+            "EF-113"
+          ]
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Intro. a la Estadística Social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EF-326",
+          "nombre": "Deporte y Salud I",
+          "uv": 4,
+          "requisitos": [
+            "EF-225"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "EG-O11",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "PA-102",
+          "nombre": "Didáctica General",
+          "uv": 5,
+          "requisitos": [
+            "PA-101"
+          ]
+        },
+        {
+          "codigo": "EF-404",
+          "nombre": "Seminario I",
+          "uv": 2,
+          "requisitos": [
+            "SC-101",
+            "HH-101"
+          ]
+        },
+        {
+          "codigo": "EF-003",
+          "nombre": "Asistencia Técnica en Eventos Deportivos III",
+          "uv": 0,
+          "requisitos": [
+            "EF-002"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "EF-314",
+          "nombre": "Didáctica de la Educ. Física",
+          "uv": 4,
+          "requisitos": [
+            "PA-102"
+          ]
+        },
+        {
+          "codigo": "EF-432",
+          "nombre": "Teo.del Movimiento Humano I",
+          "uv": 4,
+          "requisitos": [
+            "PS-323",
+            "EF-225"
+          ]
+        },
+        {
+          "codigo": "EF-503",
+          "nombre": "* Estadística Aplicada",
+          "uv": 4,
+          "requisitos": [
+            "MM-100"
+          ]
+        },
+        {
+          "codigo": "EF-220",
+          "nombre": "Salvamento Acuático",
+          "uv": 2,
+          "requisitos": [
+            "EF-107",
+            "EF-315"
+          ]
+        },
+        {
+          "codigo": "EF-200",
+          "nombre": "**Atletismo II",
+          "uv": 3,
+          "requisitos": [
+            "EF-100",
+            "EF-113",
+            "EF-101"
+          ]
+        },
+        {
+          "codigo": "EF-202",
+          "nombre": "** Baloncesto II",
+          "uv": 3,
+          "requisitos": [
+            "EF-102",
+            "EF-100",
+            "EF-113"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "EF-331",
+          "nombre": "Intro.Al Entrenamiento Dept.",
+          "uv": 4,
+          "requisitos": [
+            "EF-432",
+            "EF-326"
+          ]
+        },
+        {
+          "codigo": "EF-330",
+          "nombre": "Taller de Enseñanza",
+          "uv": 2,
+          "requisitos": [
+            "EF-314",
+            "EF-114"
+          ]
+        },
+        {
+          "codigo": "PS-423",
+          "nombre": "** Psicología del Desarrollo II",
+          "uv": 4,
+          "requisitos": [
+            "PS-323"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva Idioma Extranjero",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EF-412",
+          "nombre": "Medición y Evaluación",
+          "uv": 4,
+          "requisitos": [
+            "EF-314",
+            "MM-100"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "BI-130",
+          "nombre": "Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "EF-402",
+          "nombre": "Historia de la Educación Física y los Deportes",
+          "uv": 3,
+          "requisitos": [
+            "SC-101",
+            "HH-101"
+          ]
+        },
+        {
+          "codigo": "EF-506",
+          "nombre": "Introducción a la Investigación",
+          "uv": 4,
+          "requisitos": [
+            "EF-404",
+            "EF-503/MM-106"
+          ]
+        },
+        {
+          "codigo": "EF-344",
+          "nombre": "*Atletismo III",
+          "uv": 3,
+          "requisitos": [
+            "EF-200",
+            "EF-331"
+          ]
+        },
+        {
+          "codigo": "EF-345",
+          "nombre": "* Baloncesto III",
+          "uv": 3,
+          "requisitos": [
+            "EF-202",
+            "EF-331"
+          ]
+        },
+        {
+          "codigo": "EF-508",
+          "nombre": "** Educación para la Salud orientación A y B",
+          "uv": 4,
+          "requisitos": [
+            "EF-326"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "EF-550",
+          "nombre": "*Taller de Terapia Física",
+          "uv": 3,
+          "requisitos": [
+            "EF-326",
+            "EF-315"
+          ]
+        },
+        {
+          "codigo": "EF-509",
+          "nombre": "Deporte y Sociedad",
+          "uv": 3,
+          "requisitos": [
+            "EF-402"
+          ]
+        },
+        {
+          "codigo": "EF-507",
+          "nombre": "Educación Física Especial",
+          "uv": 4,
+          "requisitos": [
+            "EF-113",
+            "PS-323"
+          ]
+        },
+        {
+          "codigo": "EF-512",
+          "nombre": "*Teoría Curricular Aplicada a la Educación Física (Orientación A)",
+          "uv": 4,
+          "requisitos": [
+            "EF-330"
+          ]
+        },
+        {
+          "codigo": "EF-411",
+          "nombre": "* Org. y Planif. En Educación Física (Orientación A)",
+          "uv": 3,
+          "requisitos": [
+            "EF-314"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "EF-504",
+          "nombre": "*Seminario II",
+          "uv": 2,
+          "requisitos": [
+            "EF-506"
+          ]
+        },
+        {
+          "codigo": "EF-513",
+          "nombre": "*Supervisión y Orientación en Educación Física",
+          "uv": 3,
+          "requisitos": [
+            "EF-411"
+          ]
+        },
+        {
+          "codigo": "EF-410",
+          "nombre": "*Práctica Supervisada “A”",
+          "uv": 5,
+          "requisitos": [
+            "EF-506",
+            "EF-411",
+            "EF-330",
+            "EF-412"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Orientaciones: «A» Educación Física, «B» Recreación, «C» Deportes (título: Licenciado en Educación Física con orientación en Docencia, Recreación y Deportes). El PDF no imprime totales y la tabla mezcla tronco, deportes a seleccionar y filas de las tres orientaciones, con los Deportes II repetidos en 7.º (**) y 8.º (*); periodos trae UN recorrido posible de la Orientación A con estas elecciones impresas: 5.º una de las * (EF-105; alternativas EF-108 *Tenis de Mesa I, EF-110 * Balonmano I, EF-111 * Béisbol / Softbol I, todas 3 UV req. EF-100/113, «*Seleccionar >1»); 7.º EF-503 en vez de MM-106 * Estadística Social 4 req. MM-100, y dos Deportes II ** (EF-200, EF-202; alternativas ** EF-203 Voleibol II 3 EF-104, EF-204 Fútbol II 3 EF-104, EF-205 Gimnasia Básica II 3 EF-105, EF-349 Gimnasia Artística III 3 EF-106, EF-207 Natación II 3 EF-107, EF-208 Tenis de Mesa II 3 EF-108, EF-210 Balonmano II 3 EF-110, EF-211 Béisbol / Softbol II 3 EF-111; «**Seleccionar >2»); 10.º dos Deportes III * (EF-344, EF-345; alternativas EF-346 * Volibol III 3 EF-203/331, EF-347 * Fútbol III 3 EF-204/331, EF-348 * Gimnasia Rítmica II 3 EF-205/331, EF-349 * Gimnasia Artística III 3 EF-206/331, EF-350 * Natación III 3 EF-207/331, EF-351 *Tenis de Mesa III 3 EF-208/331, EF-352 * Balonmano III 3 EF-210/331, EF-353 * Béisbol / Softbol III 3 EF-211/331; «* Seleccione 2»); 11.º un taller * (EF-550; alternativas EF-551 *Taller de Análisis Motor 3 EF-432/503 MM-106, EF-552 *Taller de Implementos Deportivos 3 EF-113, EF-511 *Tec.Aplic. a la Educ. Física y el Deporte 3 EF-314, EF-555 * El Movimiento Olímpico 3 EF-402; «*Seleccionar>1»). Filas de Orientación B impresas: 8.º EF-422 **Actividades Recreativas II 4 EF-314/424, EF-421 ** Planificación y Org. En Rec. I 4 EF-314; 11.º EF-522 **Actividades Recreativas III (O.B) 3 EF-422, EF-521 ** Planific.Y Org. En Recreación II (Orientación B) 4 EF-421; 12.º EF-523 **Aspectos Psicosociales del Tiempo Libre 3 EF-509, EF-420 **Práctica Supervisada “B” 5 EF-506,421,422,412. Filas de Orientación C: 8.º EF-403 *** Org. Legis. Y Admon. Deport 4 EF-402/PA-102, EF-516 *** Deporte y Salud II 4 EF-326, EF-532 ***Teo. del Mov. Humano II 4 EF-432; 10.º EF-431 ***Teoría del Entrenamiento Deportivo, orientación C 4 EF-331; 11.º EF-460 *** Preparación Física 3 EF-431 y Deportes IV *** EF-444 Atletismo IV 3 EF-344/431, EF-445 Baloncesto IV 3 EF-345/431, EF-446 Volibol IV 3 EF-346/431, EF-447 Fútbol IV 3 EF-347/431, EF-448 Gimnasia Rítmica II 3 EF-348/431, EF-449 Gimnasia Artística IV 3 EF-349/431, EF-450 Natación IV 3 EF-350/431, EF-451 Tenis de Mesa IV 3 EF-351/431, EF-452 Balonmano IV 3 EF-352/432, EF-453 Béisbol / Softbol IV 3 EF-353/431; 12.º EF-533 ***Psicología del Deporte 3 EF-509,PS-323, EF-430 ***Práctica Supervisada “C” 5 EF-532,506,412,*444-453(1). En 8.º se repite la lista de Deportes II con * (EF-200,202,203,204,205,206 Gimnasia Artística II 3 EF-106,207,208,210,211). Anomalías tal cual: «EG-O11» con letra O, «DÉCIMO SEGUNDO PERÍDO», EF-349 Gimnasia Artística III aparece en 7.º (req. EF-106) y en 10.º (req. EF-206/331), EF-448 Gimnasia Rítmica II repite nombre de EF-348, requisito «EF-100/113 (Saber Nadar)» y «EF-404/503,o MM-106» en EF-506, EF-452 exige EF-432 en vez de EF-431. Las Asistencias Técnicas EF-001/002/003 valen 0 UV."
+}

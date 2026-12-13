@@ -1,0 +1,702 @@
+{
+  "carrera": "Ingeniería Química",
+  "facultad": "Facultad de Ingeniería",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Ingenieria-Quimica-2026.pdf",
+  "revision": "última revisión Marzo 2026",
+  "duracion": "5.0 años, incluyendo el desarrollo de la Práctica Profesional Supervisada",
+  "total_asignaturas": 59,
+  "total_uv": 237,
+  "periodos": [
+    {
+      "nombre": "Primer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "IQ-101",
+          "nombre": "Introducción a la Ingeniería Química",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "QQI-115",
+          "nombre": "Química General I para I.Q.",
+          "uv": 5,
+          "requisitos": [
+            "IQ-101",
+            "MM-110"
+          ]
+        },
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "IQ-102",
+          "nombre": "Dibujo Técnico para I.Q.",
+          "uv": 4,
+          "requisitos": [
+            "MM-111"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "QQI-215",
+          "nombre": "Química General II para I.Q.",
+          "uv": 5,
+          "requisitos": [
+            "QQI-115",
+            "MM-201",
+            "IQ-102"
+          ]
+        },
+        {
+          "codigo": "MM-202",
+          "nombre": "Cálculo II",
+          "uv": 5,
+          "requisitos": [
+            "MM-201",
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "MM-401",
+          "nombre": "Estadística I",
+          "uv": 3,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I (1)",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "QQI-225",
+          "nombre": "Química Analítica Cuantitativa para I.Q.(L)",
+          "uv": 5,
+          "requisitos": [
+            "QQI-215",
+            "MM-401"
+          ]
+        },
+        {
+          "codigo": "MM-411",
+          "nombre": "Ecuaciones Diferenciales",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "FS-100",
+          "nombre": "Física General I (L)",
+          "uv": 5,
+          "requisitos": [
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "QQI-313",
+          "nombre": "Química Orgánica I para I.Q. (L)",
+          "uv": 5,
+          "requisitos": [
+            "QQI-225"
+          ]
+        },
+        {
+          "codigo": "MM-314",
+          "nombre": "Programación (L)",
+          "uv": 3,
+          "requisitos": [
+            "MM-411"
+          ]
+        },
+        {
+          "codigo": "FS-200",
+          "nombre": "Física General II",
+          "uv": 5,
+          "requisitos": [
+            "FS-100"
+          ]
+        },
+        {
+          "codigo": "IN-103",
+          "nombre": "Ingles III",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "QQI-323",
+          "nombre": "Química Orgánica II I.Q. (L)",
+          "uv": 5,
+          "requisitos": [
+            "QQI-313"
+          ]
+        },
+        {
+          "codigo": "MM-412",
+          "nombre": "Análisis Numérico",
+          "uv": 3,
+          "requisitos": [
+            "MM-314"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "IQ-301",
+          "nombre": "Fisicoquímica para I.Q.(L)",
+          "uv": 4,
+          "requisitos": [
+            "QQI-323",
+            "FS-200"
+          ]
+        },
+        {
+          "codigo": "IQ-302",
+          "nombre": "Procesos Analíticos Instrumentales (L)",
+          "uv": 4,
+          "requisitos": [
+            "QQI-323",
+            "FS-200"
+          ]
+        },
+        {
+          "codigo": "IQ-303",
+          "nombre": "Balance de Materia",
+          "uv": 4,
+          "requisitos": [
+            "QQI-323",
+            "FS-200",
+            "MM-411"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "IQ-304",
+          "nombre": "Balance de Energía",
+          "uv": 4,
+          "requisitos": [
+            "IQ-301",
+            "IQ-303"
+          ]
+        },
+        {
+          "codigo": "FS-341",
+          "nombre": "Física Moderna para I.Q.(L)",
+          "uv": 5,
+          "requisitos": [
+            "IQ-301",
+            "MM-412"
+          ]
+        },
+        {
+          "codigo": "IQ-305",
+          "nombre": "Métodos Matemáticos para IQ",
+          "uv": 4,
+          "requisitos": [
+            "IQ-303"
+          ]
+        },
+        {
+          "codigo": "OPTATIVA-ARTE-O-DEPORTE",
+          "nombre": "Optativa Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "IQ-306",
+          "nombre": "Termodinámica I para I.Q. (L)",
+          "uv": 4,
+          "requisitos": [
+            "IQ-304",
+            "FS-341"
+          ]
+        },
+        {
+          "codigo": "IQ-307",
+          "nombre": "Fenómenos de Transporte",
+          "uv": 4,
+          "requisitos": [
+            "IQ-304",
+            "IQ-305",
+            "FS-341"
+          ]
+        },
+        {
+          "codigo": "IQ-308",
+          "nombre": "Empresas I",
+          "uv": 4,
+          "requisitos": [
+            "IQ-305"
+          ]
+        },
+        {
+          "codigo": "OPTATIVA-HUMANIDADES",
+          "nombre": "Optativa Humanidades",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período / Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "IQ-401",
+          "nombre": "Termodinámica II para I.Q. (L)",
+          "uv": 4,
+          "requisitos": [
+            "IQ-306",
+            "IQ-307"
+          ]
+        },
+        {
+          "codigo": "OPTATIVA-CIENCIAS",
+          "nombre": "Optativa Ciencias",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "IQ-402",
+          "nombre": "Empresas II",
+          "uv": 4,
+          "requisitos": [
+            "IQ-308"
+          ]
+        },
+        {
+          "codigo": "ELECTIVA-I",
+          "nombre": "Electiva I",
+          "uv": 4,
+          "requisitos": [],
+          "requisito_texto": "Cumplir con el requisito"
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "IQ-403",
+          "nombre": "Operaciones de Transporte de Fluidos (L)",
+          "uv": 5,
+          "requisitos": [
+            "IQ-401"
+          ]
+        },
+        {
+          "codigo": "IQ-404",
+          "nombre": "Sistemas de Calidad I",
+          "uv": 4,
+          "requisitos": [
+            "IQ-401",
+            "IQ-402"
+          ]
+        },
+        {
+          "codigo": "IQ-405",
+          "nombre": "Ingeniería Ambiental",
+          "uv": 4,
+          "requisitos": [
+            "IQ-403"
+          ]
+        },
+        {
+          "codigo": "ELECTIVA-II",
+          "nombre": "Electiva II",
+          "uv": 4,
+          "requisitos": [],
+          "requisito_texto": "Cumplir con el requisito"
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "IQ-406",
+          "nombre": "Lab. de Operaciones de Transferencia de Fluidos y Calor",
+          "uv": 5,
+          "requisitos": [
+            "IQ-403"
+          ]
+        },
+        {
+          "codigo": "IQ-407",
+          "nombre": "Operaciones Unitarias I",
+          "uv": 4,
+          "requisitos": [
+            "IQ-403"
+          ]
+        },
+        {
+          "codigo": "IQ-408",
+          "nombre": "Sistemas de Calidad II",
+          "uv": 4,
+          "requisitos": [
+            "IQ-404",
+            "IQ-405"
+          ]
+        },
+        {
+          "codigo": "ELECTIVA-III",
+          "nombre": "Electiva III",
+          "uv": 4,
+          "requisitos": [],
+          "requisito_texto": "Cumplir con el requisito"
+        },
+        {
+          "codigo": "IQ-409",
+          "nombre": "Taller de Investigación Científica para IQ",
+          "uv": 4,
+          "requisitos": [
+            "IQ-403",
+            "IQ-405"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo tercer período / Quinto año",
+      "asignaturas": [
+        {
+          "codigo": "IQ-503",
+          "nombre": "Ingeniería de las Reacciones Químicas",
+          "uv": 4,
+          "requisitos": [
+            "IQ-407"
+          ]
+        },
+        {
+          "codigo": "IQ-504",
+          "nombre": "Operaciones Unitarias II",
+          "uv": 4,
+          "requisitos": [
+            "IQ-406",
+            "IQ-407"
+          ]
+        },
+        {
+          "codigo": "IQ-505",
+          "nombre": "Instrumentación y Control de Procesos",
+          "uv": 4,
+          "requisitos": [
+            "IQ-407",
+            "IQ-408"
+          ]
+        },
+        {
+          "codigo": "ELECTIVA-IV",
+          "nombre": "Electiva IV",
+          "uv": 4,
+          "requisitos": [],
+          "requisito_texto": "Cumpli con el requisito"
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "IQ-506",
+          "nombre": "Proyectos en Ingeniería Química",
+          "uv": 5,
+          "requisitos": [
+            "IQ-503",
+            "IQ-504",
+            "IQ-505"
+          ]
+        },
+        {
+          "codigo": "IQ-507",
+          "nombre": "Operaciones Unitarias III",
+          "uv": 4,
+          "requisitos": [
+            "IQ-504"
+          ]
+        },
+        {
+          "codigo": "IQ-508",
+          "nombre": "Laboratorio de Operaciones de Separación",
+          "uv": 5,
+          "requisitos": [
+            "IQ-504"
+          ]
+        },
+        {
+          "codigo": "ELECTIVA-V",
+          "nombre": "Electiva V",
+          "uv": 4,
+          "requisitos": [],
+          "requisito_texto": "Cumplir con el requisito"
+        },
+        {
+          "codigo": "IQ-509",
+          "nombre": "Taller de Ética y Orientación Profesional",
+          "uv": 1,
+          "requisitos": [
+            "IQ-504"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Práctica Profesional Supervisada",
+      "asignaturas": [
+        {
+          "codigo": "PPS",
+          "nombre": "Práctica Profesional Supervisada",
+          "uv": 0,
+          "requisitos": [],
+          "requisito_texto": "Cumplir 800 horas de práctica profesional supervisada la cual se inicia al aprobar el pensum"
+        }
+      ]
+    }
+  ],
+  "orientaciones": {
+    "Biotecnología": [
+      {
+        "codigo": "IQ-603",
+        "nombre": "Bioquímica para I.Q. (L)",
+        "uv": 4,
+        "requisitos": [
+          "IQ-302"
+        ]
+      },
+      {
+        "codigo": "IQ-604",
+        "nombre": "Microbiología Industrial (L)",
+        "uv": 4,
+        "requisitos": [
+          "IQ-603"
+        ]
+      },
+      {
+        "codigo": "IQ-605",
+        "nombre": "Biotecnología para I.Q. (L)",
+        "uv": 4,
+        "requisitos": [
+          "IQ-604"
+        ]
+      }
+    ],
+    "Procesos Industriales": [
+      {
+        "codigo": "IQ-620",
+        "nombre": "Procesos Industriales",
+        "uv": 4,
+        "requisitos": [
+          "IQ-302",
+          "IQ-303"
+        ]
+      },
+      {
+        "codigo": "IQ-621",
+        "nombre": "Computación en I.Q. (L)",
+        "uv": 4,
+        "requisitos": [
+          "IQ-620",
+          "IQ-401"
+        ]
+      },
+      {
+        "codigo": "IQ-622",
+        "nombre": "Tópicos Especiales en I.Q.",
+        "uv": 4,
+        "requisitos": [
+          "IQ-407",
+          "IQ-621"
+        ]
+      }
+    ],
+    "Metalurgia": [
+      {
+        "codigo": "IQ-633",
+        "nombre": "Metalurgia Extractiva I",
+        "uv": 4,
+        "requisitos": [
+          "IQ-302"
+        ]
+      },
+      {
+        "codigo": "IQ-634",
+        "nombre": "Metalurgia Extractiva II",
+        "uv": 4,
+        "requisitos": [
+          "IQ-633"
+        ]
+      },
+      {
+        "codigo": "IQ-635",
+        "nombre": "Exploración y Explotación de Yacimientos",
+        "uv": 4,
+        "requisitos": [
+          "IQ-634"
+        ]
+      }
+    ],
+    "Tecnología de Alimentos": [
+      {
+        "codigo": "IQ-640",
+        "nombre": "Química de Alimentos para I.Q. (L)",
+        "uv": 4,
+        "requisitos": [
+          "IQ-302"
+        ]
+      },
+      {
+        "codigo": "IQ-641",
+        "nombre": "Procesamiento de Alimentos en I.Q. (L)",
+        "uv": 4,
+        "requisitos": [
+          "IQ-640"
+        ]
+      },
+      {
+        "codigo": "IQ-642",
+        "nombre": "Procesos y Equipos en Ind. Alimenticia (L)",
+        "uv": 4,
+        "requisitos": [
+          "IQ-641"
+        ]
+      }
+    ],
+    "Energía y Medio Ambiente": [
+      {
+        "codigo": "IQ-650",
+        "nombre": "Prod. Energética Sostenible",
+        "uv": 4,
+        "requisitos": [
+          "IQ-306"
+        ]
+      },
+      {
+        "codigo": "IQ-651",
+        "nombre": "Tec. para el manejo de residuos",
+        "uv": 4,
+        "requisitos": [
+          "IQ-403",
+          "IQ-405",
+          "IQ-650"
+        ]
+      },
+      {
+        "codigo": "IQ-652",
+        "nombre": "Gestión y Norm. Ambiental",
+        "uv": 4,
+        "requisitos": [
+          "IQ-408",
+          "IQ-651"
+        ]
+      }
+    ]
+  },
+  "notas": [
+    "Plan DISTINTO y posterior al de Ingeniería Química Industrial 2024 (última revisión marzo, 2024; ya extraído en ingenieria-quimica-industrial.json): es el rediseño curricular con cambio de denominación de Ingeniería Química Industrial a Ingeniería Química, aprobado en 2025 (actas CTC 395/396, des.unah.edu.hn; nota blogs.unah.edu.hn 2025: 'pasará a llamarse únicamente Ingeniería Química', disponible desde III PAC 2025). Este PDF VOAE 2026 se localizó el 2026-12-12 siguiendo el enlace 'Descargar Plan de estudios' de la oferta académica oficial https://www.unah.edu.hn/oferta-academica/carrera/97 ('Ingeniería Química'); las búsquedas site:unah.edu.hn por el nombre sin 'Industrial' solo devolvían los PDF 2024/2022 de Química Industrial, porque el archivo 2026 aún no está indexado con ese nombre. Título por obtener: Ingeniero (a) Químico (a); grado académico: Licenciatura; disponible en UNAH Ciudad Universitaria. No confundir con Licenciatura en Química Industrial (UNAH-VS).",
+    "Documento VOAE 'síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General' (texto impreso, con 'última revisión Marzo 2026'). La columna de créditos se encabeza 'CA' y los subtotales impresos dicen 'CA Total'; los valores se registraron en el campo uv de la forma estándar.",
+    "Totales: el PDF no imprime total general. total_uv=237 es la suma de los CA de las 58 asignaturas del tronco común tal como están impresas por fila. OJO, inconsistencia del propio PDF (verificada visualmente con ampliación): el octavo período suma 16 CA por filas (IQ-304 4 + FS-341 5 + IQ-305 4 + Optativa Arte o Deporte 3) pero su 'CA Total' impreso dice 15; los otros 13 períodos sí coinciden fila a fila con su CA Total impreso (18,17,17,17,17,16,16,[15 impreso/16 por filas],15,15,17,21,16,19), por lo que la suma de los CA Total impresos es 236, 1 menos que la suma por filas. No se alteró ninguna fila para forzar el cuadre. total_asignaturas=59 = 58 asignaturas de los 14 períodos del tronco común (incluidas las 3 optativas de campo general Arte o Deporte/Humanidades/Ciencias, 3 CA c/u, y Electiva I-V, 4 CA c/u = 20 CA) + Práctica Profesional Supervisada. Las 15 asignaturas electivas ofrecidas en 'orientaciones' (5 áreas x 3, 4 CA c/u) NO se suman a los totales salvo las 5 que el estudiante curse como Electiva I-V: nota impresa: 'En el campo de las Electivas, el estudiante deberá cursar mínimo de cinco (5) espacios de aprendizaje de la oferta que propone el Plan de estudio de la carrera, teniendo en cuenta que tres (3) deben de ser de la misma área del conocimiento y los otros dos (2) pueden ser de las otras áreas del conocimiento'.",
+    "Práctica Profesional Supervisada: no aparece como fila en la tabla de períodos ni con código/CA; la pág. 1 la exige como requisito de graduación (800 horas, 'se inicia al aprobar el pensum') y la duración de 5.0 años la incluye. Se incluyó como último período con codigo PPS, uv 0 y requisito_texto impreso, sin inventar CA.",
+    "Sin código impreso en el PDF (la columna Código trae el rótulo 'Optativa'/'Electiva I-V'): se asignaron códigos marcadores únicos OPTATIVA-ARTE-O-DEPORTE, OPTATIVA-HUMANIDADES, OPTATIVA-CIENCIAS y ELECTIVA-I..V para que el organigrama no fusione nodos; no son códigos oficiales. Su requisito impreso es 'Ninguno' (optativas de campo general) o el texto 'Cumplir con el requisito' (Electiva I-V; en Electiva IV impreso 'Cumpli con el requisito' [sic]), guardado en requisito_texto con requisitos=[]; el requisito concreto depende de la asignatura electiva elegida en 'orientaciones'.",
+    "Anomalías de impresión normalizadas para enlazar requisitos (verificadas visualmente con pdftoppm, págs. 1-2): código de Operaciones de Transporte de Fluidos impreso 'IIQ-403' -> IQ-403 (así lo citan IQ-405, IQ-406, IQ-407, IQ-409, IQ-651); requisito de IQ-506 impreso 'IQ-503;IQ-504 Q-505' -> IQ-503, IQ-504, IQ-505; requisito de IQ-504 impreso 'IQ-406:IQ-407' (dos puntos) -> IQ-406 e IQ-407. En las electivas, los requisitos conservan la numeración del plan anterior y no existen en este plan, por lo que se enlazaron a la asignatura anterior de la misma área: IQ-604 impreso 'IQ-600' -> IQ-603; IQ-605 impreso 'IQ-601' -> IQ-604; IQ-634 impreso 'IQ-630' -> IQ-633; IQ-635 impreso 'IQ-631' -> IQ-634; requisito de IQ-652 impreso truncado 'IQ-408;IQ-65' -> IQ-408 e IQ-651 (anterior de su área; el último dígito está cortado en el PDF, así que esta última es interpretación, no texto impreso completo).",
+    "Ortografía como impresa: 'Ingles III' (IN-103, sin tilde), 'Inglés I (1)' (IN-101, con el (1) impreso y sin nota al pie visible en el PDF), encabezado 'BIOTECNOLOGIA' sin tilde (en 'orientaciones' se registró 'Biotecnología'), 'Química Orgánica II I.Q. (L)' sin 'para' (QQI-323). 'Ninguno' se registró como requisitos=[].",
+    "Verificación: 58 asignaturas en 14 períodos + PPS; suma CA por período coincide con su CA Total impreso en 13 de 14 períodos (excepción: octavo, 16 por filas vs 15 impreso, ver nota de totales); sin códigos duplicados en el tronco (salvo marcadores únicos); tras las normalizaciones señaladas, todos los requisitos-código existen en el tronco u orientaciones, sin requisitos huérfanos. Única relación no estrictamente anterior: IQ-405 Ingeniería Ambiental exige IQ-403, que está en su mismo décimo primer período tal como está impreso (posible co-requisito de hecho; el PDF no lo marca como tal)."
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "carrera": "Licenciatura en Contaduría Pública y Finanzas",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Contaduria-Publica-y-Finanzas-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "5 años sin incluir la Práctica Profesional Supervisada",
+  "total_asignaturas": 55,
+  "total_uv": 220,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DET-175",
+          "nombre": "Métodos Cuantitativos I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "EO-025",
+          "nombre": "Redacción general",
+          "uv": 3,
+          "requisitos": [
+            "EG-011"
+          ]
+        },
+        {
+          "codigo": "DET-280",
+          "nombre": "Métodos cuantitativos II",
+          "uv": 5,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación ambiental",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "RR-150-170 ó 171-191",
+          "nombre": "Educación Artística ó cultura física",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "CE-020",
+          "nombre": "Principios de economía",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-0103",
+          "nombre": "Derecho mercantil y laboral",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "CPE-0203",
+          "nombre": "Introducción a la contabilidad",
+          "uv": 4,
+          "requisitos": [
+            "DET-280"
+          ]
+        },
+        {
+          "codigo": "DET-385",
+          "nombre": "Métodos cuantitativos III",
+          "uv": 5,
+          "requisitos": [
+            "DET-280"
+          ]
+        },
+        {
+          "codigo": "CE-040",
+          "nombre": "Microeconomía I",
+          "uv": 4,
+          "requisitos": [
+            "CE-020",
+            "DET-280"
+          ]
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-0304",
+          "nombre": "Contabilidad financiera I",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0203"
+          ]
+        },
+        {
+          "codigo": "AGE-102",
+          "nombre": "Administración",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0103"
+          ]
+        },
+        {
+          "codigo": "CE-075",
+          "nombre": "Macroeconomía",
+          "uv": 4,
+          "requisitos": [
+            "CE-040"
+          ]
+        },
+        {
+          "codigo": "CPE-0404",
+          "nombre": "Matemática financiera",
+          "uv": 4,
+          "requisitos": [
+            "DET-385"
+          ]
+        },
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-0505",
+          "nombre": "Contabilidad Financiera II",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0304",
+            "CPE-0404"
+          ]
+        },
+        {
+          "codigo": "CPE-0605",
+          "nombre": "Tecnología de Información y Comunicación",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0304"
+          ]
+        },
+        {
+          "codigo": "CPE-0705",
+          "nombre": "Derecho Administrativo",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0304"
+          ]
+        },
+        {
+          "codigo": "AGE-337",
+          "nombre": "Generacion de Negocios",
+          "uv": 4,
+          "requisitos": [
+            "AGE-102"
+          ]
+        },
+        {
+          "codigo": "AGE-113",
+          "nombre": "Desarrollo Gerencial",
+          "uv": 4,
+          "requisitos": [
+            "AGE-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-0906",
+          "nombre": "Contabilidad de sociedades Mercantiles",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0505",
+            "CPE-0103"
+          ]
+        },
+        {
+          "codigo": "CPE-1006",
+          "nombre": "Costos industriales",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0505"
+          ]
+        },
+        {
+          "codigo": "CPE-1106",
+          "nombre": "Análisis de Estados Financieros",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0505"
+          ]
+        },
+        {
+          "codigo": "AGE-194",
+          "nombre": "Análisis cuantitativo I",
+          "uv": 4,
+          "requisitos": [
+            "DET-385"
+          ]
+        },
+        {
+          "codigo": "AGE-215",
+          "nombre": "Desarrollo de Capital Humano",
+          "uv": 4,
+          "requisitos": [
+            "AGE-113"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-1207",
+          "nombre": "Contabilidad Avanzada",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0906"
+          ]
+        },
+        {
+          "codigo": "CPE-1307",
+          "nombre": "Costos Gerenciales",
+          "uv": 4,
+          "requisitos": [
+            "CPE-1006"
+          ]
+        },
+        {
+          "codigo": "CPE-1407",
+          "nombre": "Finanzas Corporativas",
+          "uv": 4,
+          "requisitos": [
+            "CPE-1106"
+          ]
+        },
+        {
+          "codigo": "CPE-1507",
+          "nombre": "Contabilidad Gubernamental",
+          "uv": 4,
+          "requisitos": [
+            "CPE-0906"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-1608",
+          "nombre": "Contabilidad Gerencial",
+          "uv": 4,
+          "requisitos": [
+            "CPE-1307"
+          ]
+        },
+        {
+          "codigo": "CPE-1708",
+          "nombre": "Informática Aplicada",
+          "uv": 4,
+          "requisitos": [
+            "CPE-1407"
+          ]
+        },
+        {
+          "codigo": "CE-176",
+          "nombre": "Finanzas Públicas",
+          "uv": 4,
+          "requisitos": [
+            "CPE-1507"
+          ]
+        },
+        {
+          "codigo": "CPE-1808",
+          "nombre": "Fundamentos de Auditoría",
+          "uv": 4,
+          "requisitos": [
+            "CPE-1407"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-1909",
+          "nombre": "Seminario Tributario Contable",
+          "uv": 4,
+          "requisitos": [
+            "CPE-1808"
+          ]
+        },
+        {
+          "codigo": "CE-094",
+          "nombre": "Métodos y Técnicas de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "CE-176"
+          ]
+        },
+        {
+          "codigo": "CPE-2009",
+          "nombre": "Mercado de Dinero y Capitales",
+          "uv": 4,
+          "requisitos": [
+            "CE-176"
+          ]
+        },
+        {
+          "codigo": "CPE-2109",
+          "nombre": "Auditoría Financiera",
+          "uv": 4,
+          "requisitos": [
+            "CPE-1808"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-2210",
+          "nombre": "Estrategias Financieras y Fiscales",
+          "uv": 4,
+          "requisitos": [
+            "CPE-2009"
+          ]
+        },
+        {
+          "codigo": "CPE-2310",
+          "nombre": "Organización Administrativa y Financiera",
+          "uv": 4,
+          "requisitos": [
+            "CE-094"
+          ]
+        },
+        {
+          "codigo": "CPE-2410",
+          "nombre": "Contabilidad para entidades regualdas",
+          "uv": 4,
+          "requisitos": [
+            "CPE-2009"
+          ]
+        },
+        {
+          "codigo": "CPE-2510",
+          "nombre": "Auditoria Interna",
+          "uv": 4,
+          "requisitos": [
+            "CPE-2109"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-2611",
+          "nombre": "Sistema de Gestión de Riesgos",
+          "uv": 4,
+          "requisitos": [
+            "CPE-2410"
+          ]
+        },
+        {
+          "codigo": "CPE-2711",
+          "nombre": "Normativa contable internacional",
+          "uv": 4,
+          "requisitos": [
+            "CPE-2510"
+          ]
+        },
+        {
+          "codigo": "CPE-2811",
+          "nombre": "Auditoría de entidades reguladas",
+          "uv": 4,
+          "requisitos": [
+            "CPE-2510"
+          ]
+        },
+        {
+          "codigo": "CPE-2911",
+          "nombre": "Etica Profesional",
+          "uv": 4,
+          "requisitos": [
+            "CPE-2510"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-3012",
+          "nombre": "Análisis y evaluación de proyectos de inversión",
+          "uv": 4,
+          "requisitos": [
+            "CPE-2811"
+          ]
+        },
+        {
+          "codigo": "CPE-3112",
+          "nombre": "Investigación financiera",
+          "uv": 4,
+          "requisitos": [
+            "CPE-2711"
+          ]
+        },
+        {
+          "codigo": "CPE-3212",
+          "nombre": "Auditoría de sistemas informáticos",
+          "uv": 4,
+          "requisitos": [
+            "CPE-2811"
+          ]
+        },
+        {
+          "codigo": "CPE-3312",
+          "nombre": "Gestión integral de riesgo",
+          "uv": 4,
+          "requisitos": [
+            "CPE-2611"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo tercer período",
+      "asignaturas": [
+        {
+          "codigo": "CPE-3413",
+          "nombre": "Proyecto de investigacíon",
+          "uv": 4,
+          "requisitos": [
+            "T:Todas las Asignaturas"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Subtotales impresos por período: 21, 18, 21, 20, 20, 20, 16, 16, 16, 16, 16, 16, 4 = 220 UV; conteo de tabla 55 asignaturas (sin total general impreso). CPE-0906 imprime dos requisitos en dos líneas: CPE-0505 y CPE-0103. Código de Arte/Deporte impreso como 'RR-150-170 ó 171-191', conservado literal. Grafías tal como impresas: 'entidades regualdas' (CPE-2410), 'Proyecto de investigacíon' (CPE-3413, requisito textual 'Todas las Asignaturas'). Práctica Profesional Supervisada de 800 h solo como requisito de graduación, sin período propio en la tabla."
+}

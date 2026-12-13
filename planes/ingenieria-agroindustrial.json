@@ -1,0 +1,504 @@
+{
+  "carrera": "Ingeniería Agroindustrial",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://tecdanli.unah.edu.hn/dmsdocument/18968-ingenieria-agroindustrial-2024-pdf",
+  "revision": "última revisión marzo 2024",
+  "duracion": "4.5 años",
+  "total_asignaturas": 55,
+  "total_uv": 208,
+  "periodos": [
+    {
+      "nombre": "Primer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemáticas I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IA-100",
+          "nombre": "Introducción a la Agroindustria",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "MM-201",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "DD-101",
+          "nombre": "Dibujo I",
+          "uv": 2,
+          "requisitos": [
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "QQ-103",
+          "nombre": "Química General",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-211",
+          "nombre": "Química Analítica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-103"
+          ]
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-211",
+          "nombre": "Vectores y Matrices",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "II-952",
+          "nombre": "Higiene y Seguridad Industrial",
+          "uv": 2,
+          "requisitos": [
+            "QQ-103"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "IN-102",
+          "nombre": "Inglés II",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        },
+        {
+          "codigo": "MM-202",
+          "nombre": "Cálculo II",
+          "uv": 5,
+          "requisitos": [
+            "MM-201"
+          ]
+        },
+        {
+          "codigo": "FS-100",
+          "nombre": "Física General I",
+          "uv": 5,
+          "requisitos": [
+            "MM-201",
+            "MM-211"
+          ]
+        },
+        {
+          "codigo": "AG-212",
+          "nombre": "Procesos Agroindustriales",
+          "uv": 3,
+          "requisitos": [
+            "QQ-103",
+            "IA-101"
+          ]
+        },
+        {
+          "codigo": "QQ-221",
+          "nombre": "Química Orgánica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-103"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "FS-200",
+          "nombre": "Física General II",
+          "uv": 5,
+          "requisitos": [
+            "FS-100",
+            "MM-202"
+          ]
+        },
+        {
+          "codigo": "CF-021",
+          "nombre": "Contabilidad I",
+          "uv": 4,
+          "requisitos": [
+            "AG-212"
+          ]
+        },
+        {
+          "codigo": "MM-401",
+          "nombre": "Estadística",
+          "uv": 3,
+          "requisitos": [
+            "MM-202"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "QQ-528",
+          "nombre": "Operaciones Unitarias I",
+          "uv": 2,
+          "requisitos": [
+            "FS-200"
+          ]
+        },
+        {
+          "codigo": "DQ-103",
+          "nombre": "Dibujo Técnico",
+          "uv": 2,
+          "requisitos": [
+            "DQ-101"
+          ]
+        },
+        {
+          "codigo": "MM-116",
+          "nombre": "Introducción a la Computación",
+          "uv": 3,
+          "requisitos": [
+            "MM-110"
+          ]
+        },
+        {
+          "codigo": "PO-940",
+          "nombre": "Psicología Industrial",
+          "uv": 4,
+          "requisitos": [
+            "AG-212"
+          ]
+        },
+        {
+          "codigo": "MB-113",
+          "nombre": "Microbiología General",
+          "uv": 4,
+          "requisitos": [
+            "BI-121",
+            "QQ-221"
+          ]
+        },
+        {
+          "codigo": "AG-131",
+          "nombre": "Costos Agroindustriales",
+          "uv": 4,
+          "requisitos": [
+            "CF-021"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "AE-621",
+          "nombre": "Mercadotecnia",
+          "uv": 4,
+          "requisitos": [
+            "AG-131"
+          ]
+        },
+        {
+          "codigo": "AQQ-533",
+          "nombre": "Bioquímica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-528",
+            "QQ-221"
+          ]
+        },
+        {
+          "codigo": "AG-214",
+          "nombre": "Producción Agrícola I",
+          "uv": 4,
+          "requisitos": [
+            "CF-021",
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "AG-323",
+          "nombre": "Producción Pecuaria I",
+          "uv": 4,
+          "requisitos": [
+            "CF-021",
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "QQ-530",
+          "nombre": "Operaciones Unitarias II",
+          "uv": 3,
+          "requisitos": [
+            "QQ-528"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "AG-230",
+          "nombre": "Ingeniería de Métodos",
+          "uv": 3,
+          "requisitos": [
+            "MM-401"
+          ]
+        },
+        {
+          "codigo": "AG-321",
+          "nombre": "Biotecnología",
+          "uv": 3,
+          "requisitos": [
+            "AQQ-533"
+          ]
+        },
+        {
+          "codigo": "EO-026",
+          "nombre": "Optativa de Humanidades",
+          "uv": 4,
+          "requisitos": [
+            "EG-011"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Redacción General",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "AG-322",
+          "nombre": "Producción Agrícola II",
+          "uv": 4,
+          "requisitos": [
+            "AG-214"
+          ]
+        },
+        {
+          "codigo": "AG-324",
+          "nombre": "Producción Pecuaria II",
+          "uv": 4,
+          "requisitos": [
+            "AG-323"
+          ]
+        },
+        {
+          "codigo": "AG-326",
+          "nombre": "Máquinas y Plantas Agroindustriales",
+          "uv": 4,
+          "requisitos": [
+            "AG-230"
+          ]
+        },
+        {
+          "codigo": "AG-327",
+          "nombre": "Administración Agroindustrial",
+          "uv": 4,
+          "requisitos": [
+            "AE-621"
+          ]
+        },
+        {
+          "codigo": "TL-12",
+          "nombre": "Inglés Técnico",
+          "uv": 4,
+          "requisitos": [
+            "IN-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período / Cuarto año",
+      "asignaturas": [
+        {
+          "codigo": "AG-425",
+          "nombre": "Procesamiento de carnes",
+          "uv": 4,
+          "requisitos": [
+            "AG-324"
+          ]
+        },
+        {
+          "codigo": "AG-328",
+          "nombre": "Procesamiento de Granos Básicos, frutas y hortalizas",
+          "uv": 4,
+          "requisitos": [
+            "AG-222"
+          ]
+        },
+        {
+          "codigo": "AG-329",
+          "nombre": "Manejo y Procesamiento de Desechos agroindustriales",
+          "uv": 4,
+          "requisitos": [
+            "AG-326",
+            "AG-331"
+          ]
+        },
+        {
+          "codigo": "AG-330",
+          "nombre": "Calidad Total",
+          "uv": 4,
+          "requisitos": [
+            "AG-326"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Educación, Arte y Deporte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AG-331",
+          "nombre": "Procesamiento de Cultivos Agroindustriales",
+          "uv": 4,
+          "requisitos": [
+            "AG-223"
+          ]
+        },
+        {
+          "codigo": "MB-114",
+          "nombre": "Microbiología de Alimentos",
+          "uv": 4,
+          "requisitos": [
+            "MB-113"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "AG-422",
+          "nombre": "Procesamiento de Lacteos",
+          "uv": 4,
+          "requisitos": [
+            "AG-324"
+          ]
+        },
+        {
+          "codigo": "AG-333",
+          "nombre": "Formulación y Elaboración de Proyectos Agroindustriales",
+          "uv": 3,
+          "requisitos": [
+            "AG-331",
+            "AG-330",
+            "AG-510",
+            "AG-520",
+            "AG-530",
+            "AG-540",
+            "AG-550",
+            "AG-560",
+            "AG-570"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa",
+          "uv": 3,
+          "requisitos": [
+            "CF-021"
+          ]
+        },
+        {
+          "codigo": "AG-334",
+          "nombre": "Tecnología de Alimentos",
+          "uv": 4,
+          "requisitos": [
+            "MB-114"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Adscrita a Ciencias Económicas, Administrativas y Contables según la oferta académica (solo centros regionales: Copán, El Paraíso, Comayagua, Choluteca, Olancho, Yoro; no Ciudad Universitaria), aunque el trifolio imprime 'Facultad de Ingeniería'. Sin totales impresos. Segundo período lista solo 3 asignaturas y octavo solo 3-4 (verificado visualmente). EO-026 imprime dos líneas con UV/requisito distintos ('Optativa de Humanidades 4 EG-011' / 'Redacción General 5 Ninguno'); se registraron como dos filas, la segunda sin código, por ambigüedad del PDF. Requisitos huérfanos literales: IA-101 (de AG-212; existe IA-100), DQ-101 (de DQ-103; existe DD-101), AG-222 (de AG-328), AG-223 (de AG-331). AG-329 (10.º) cita AG-331 (11.º, requisito hacia adelante). AG-333 cita como requisitos AG-331, AG-330 y las siete optativas AG-510 a AG-570. Optativas impresas: AG-510 Adm. de Recursos Humanos 3 (AG-327), AG-520 Instalaciones Mecánicas, Eléctricas agroindustriales 3 (AG-326), AG-530 Refrigeración y Aire Acondicionado 3 (AG-326), AG-540 Electrónica Industrial Básica 3 (AG-326), AG-550 Métodos y técnicas de investigación 3 (AG-330), AG-560 Industria de la madera 3 (AG-329), AG-570 Acuicultura 3 (AG-329); en 12.º período figura una 'Optativa' sin código de 3 UV (req. CF-021). Educación, Arte y Deporte sin código. Práctica 800 h solo requisito de graduación."
+}

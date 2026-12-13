@@ -1,0 +1,364 @@
+{
+  "carrera": "Licenciatura en Microbiología",
+  "facultad": "Ciencias",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Microbiologia-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "cuatro años y un año en Servicio Social (orientación Clínica) o Práctica Profesional supervisada (Industrial/Veterinaria)",
+  "total_asignaturas": 40,
+  "total_uv": 153,
+  "periodos": [
+    {
+      "nombre": "Primer período, primer año",
+      "asignaturas": [
+        {
+          "codigo": "MB-011",
+          "nombre": "Introducción a la Microbiología",
+          "uv": 1,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-112",
+          "nombre": "Matemáticas I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-103",
+          "nombre": "Química General",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período, primer año",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FS-104",
+          "nombre": "Física General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-113",
+          "nombre": "Química Orgánica I",
+          "uv": 5,
+          "requisitos": [
+            "QQ-103"
+          ]
+        },
+        {
+          "codigo": "QQ-114",
+          "nombre": "Química Analítica I",
+          "uv": 5,
+          "requisitos": [
+            "QQ-103"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período, primer año",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-123",
+          "nombre": "Química Orgánica II",
+          "uv": 5,
+          "requisitos": [
+            "QQ-113"
+          ]
+        },
+        {
+          "codigo": "QQ-124",
+          "nombre": "Química Analítica II",
+          "uv": 5,
+          "requisitos": [
+            "QQ-114"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa del Campo de las Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período, segundo año",
+      "asignaturas": [
+        {
+          "codigo": "MB-024",
+          "nombre": "Química Biológica",
+          "uv": 5,
+          "requisitos": [
+            "QQ-123",
+            "QQ-124"
+          ]
+        },
+        {
+          "codigo": "BI-640",
+          "nombre": "Genética para Microbiología",
+          "uv": 3,
+          "requisitos": [
+            "BI-121",
+            "QQ-123"
+          ]
+        },
+        {
+          "codigo": "QQ-315",
+          "nombre": "Físico Química",
+          "uv": 5,
+          "requisitos": [
+            "FS-104",
+            "QQ-124"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Campo de Lenguas Extranjeras",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período, segundo año",
+      "asignaturas": [
+        {
+          "codigo": "MB-035",
+          "nombre": "Inmunología",
+          "uv": 5,
+          "requisitos": [
+            "BI-640",
+            "MB-024"
+          ]
+        },
+        {
+          "codigo": "MB-045",
+          "nombre": "Microbiología General",
+          "uv": 4,
+          "requisitos": [
+            "BI-640",
+            "MB-011",
+            "MB-024"
+          ]
+        },
+        {
+          "codigo": "MB-055",
+          "nombre": "Técnicas Básica e Instrumentales",
+          "uv": 4,
+          "requisitos": [
+            "QQ-315"
+          ]
+        },
+        {
+          "codigo": "AM-111",
+          "nombre": "Anatomía Humana",
+          "uv": 3,
+          "requisitos": [
+            "BI-121"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período, segundo año",
+      "asignaturas": [
+        {
+          "codigo": "MB-066",
+          "nombre": "Bacteriología Médica",
+          "uv": 5,
+          "requisitos": [
+            "MB-035",
+            "MB-045",
+            "AM-111"
+          ]
+        },
+        {
+          "codigo": "MB-076",
+          "nombre": "Protozoología",
+          "uv": 4,
+          "requisitos": [
+            "MB-035",
+            "MB-045"
+          ]
+        },
+        {
+          "codigo": "AI-111",
+          "nombre": "Histología normal",
+          "uv": 3,
+          "requisitos": [
+            "AM-111"
+          ]
+        },
+        {
+          "codigo": "MM-241",
+          "nombre": "Bioestadística",
+          "uv": 4,
+          "requisitos": [
+            "MM-112"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Campo de las Humanidades",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período, tercer año",
+      "asignaturas": [
+        {
+          "codigo": "FL-121",
+          "nombre": "Fisiología",
+          "uv": 5,
+          "requisitos": [
+            "MB-024"
+          ]
+        },
+        {
+          "codigo": "MB-087",
+          "nombre": "Seminario I",
+          "uv": 1,
+          "requisitos": [
+            "MB-066",
+            "MB-076"
+          ]
+        },
+        {
+          "codigo": "MB-097",
+          "nombre": "Micología Médica",
+          "uv": 4,
+          "requisitos": [
+            "MB-066"
+          ]
+        },
+        {
+          "codigo": "MB-107",
+          "nombre": "Helmintología",
+          "uv": 4,
+          "requisitos": [
+            "MB-076"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período, tercer año",
+      "asignaturas": [
+        {
+          "codigo": "MB-118",
+          "nombre": "Virología",
+          "uv": 4,
+          "requisitos": [
+            "MB-035",
+            "MB-045"
+          ]
+        },
+        {
+          "codigo": "MB-128",
+          "nombre": "Seminario II",
+          "uv": 1,
+          "requisitos": [
+            "MB-087"
+          ]
+        },
+        {
+          "codigo": "MB-138",
+          "nombre": "Hematología I",
+          "uv": 4,
+          "requisitos": [
+            "MB-035",
+            "MB-045",
+            "FL-121"
+          ]
+        },
+        {
+          "codigo": "MB-148",
+          "nombre": "Salud Pública",
+          "uv": 5,
+          "requisitos": [
+            "MM-241"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Campo del arte o el deporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período, tercer año",
+      "asignaturas": [
+        {
+          "codigo": "BI-130",
+          "nombre": "Educación Ambiental",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "MB-159",
+          "nombre": "Bioquímica Clínica I",
+          "uv": 4,
+          "requisitos": [
+            "FL-121",
+            "MB-055",
+            "MB-035"
+          ]
+        },
+        {
+          "codigo": "MB-169",
+          "nombre": "Métodos de investigación",
+          "uv": 2,
+          "requisitos": [
+            "MM-241"
+          ]
+        },
+        {
+          "codigo": "MB-179",
+          "nombre": "Principios de Administración",
+          "uv": 3,
+          "requisitos": [
+            "MB-148"
+          ]
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Tronco común de 3 años (9 períodos) en 'periodos': 40 asignaturas / 153 UV, que coincide con la nota impresa en cada orientación ('Es obligatorio haber cursado todo el tronco común (40 asignaturas)'). El PDF no imprime total general de asignaturas ni de UV; total_asignaturas y total_uv son los del tronco común. Recorridos completos según orientación: Análisis Clínico 56 asignaturas / 192 UV; Microbiología Industrial 48 / 185 UV; Microbiología Veterinaria 49 / 186 UV (sin contar el año de Servicio Social de la orientación Clínica ni la Práctica Profesional Supervisada de 800 horas de Industrial/Veterinaria, requisitos de graduación de la pág. 1 que no vienen como período en la tabla; la duración impresa es 'cuatro años y un año en Servicio Social, en la orientación Clínica o Práctica Profesional supervisada en las Orientaciones Industrial y Veterinaria'). Las 4 optativas de campo del tronco no traen código ni requisito impreso (codigo='', requisitos=[]). Orientación en Análisis Clínico, cuarto año. Primer período: PA-221 Patología 3 (MB-138, MB-159, MB-097, MB-118, MB-107); MB-180 Microbiología Clínica 6 (MB-066, MB-097, MB-179); MB-190 Hematología II 3 (MM-138); MB-195 Bioquímica Clínica II 3 (MB-159, MB-128); MB-210 Inmuno-Hematología 3 (MB-138, MB-159). Segundo período: MB-220 Seminario de Análisis Clínico 1 (MB-128, PA-221); MB-230 Pasantía en Microbiología 2 (MB-180, MB-190, MB-210, MB-195); MB-240 Pasantía en Parasitología 2 (MB-180, MB190, MB-195, MB-210); MB-250 Pasantía en Uroanalisis y Liquidos Corporales 2 (MB-180, MB-190, MB-210, MB-195); MB-260 Pasantía en Hematología 2 (MB-180, MB-190, MB-195, MB-210); MB-270 Pasantía en Bioquímica 2 (MB-180, MB-190, MB-195, MB-210). Tercer período: MB-280 Pasantía en Práctica general 2 (MB-230, MB-240, MB-250, MB-260, MB-270); MB-290 Pasantía Enfermedades Tropicales 2 (MB-230, MB-240); MB-345 Pasantía en Salud Pública 2 (MB-230, MB-240, MB-250, MB-260, MB-270); MB-310 Pasantía en Banco de Sangre 2 (MB-260); MB-344 Pasantía en Serología y Pruebas especiales 2 (MB-230, MB-240, MB-270). Subtotal orientación: 16 asignaturas / 39 UV. Anomalías: MB-190 trae requisito 'MM-138', código que no existe en el plan (parece errata por MB-138 Hematología I, no se corrigió); MB-240 cita 'MB190' sin guion. Orientación en Microbiología Industrial, cuarto año. Primer período: MB-335 Microbiología Aguas y Alimentos I 5 (MB-107, MB-066, MB-118, MB-179, MB-138); MB-343 Bioquímica industrial 4 (MB-066, MB-107, MB-159); MB-350 Biotecnología I 4 (MB-169, MB-066, MB-107, MB-118, MB-128, MB-097). Segundo período: MB-360 Microbiología Aguas y Alimentos II 5 (MB-335, MB-343, MB-350); MB-370 Biotecnología II 4 (MB-335, MB-343, MB-350); MB-380 Investigación en Microbiología Industrial 3 (MB-335, MB-343, MB-350); MB-390 Seminario en Microbiología Industrial 1 (MB-335, MB-343, MB-350). Tercer período: MB-400 Práctica General en Microbiología Industrial 6 (MB-360, MB-370, MB-380, MB-390). Subtotal: 8 asignaturas / 32 UV. Orientación en Microbiología Veterinaria, cuarto año. Primer período: MB-410 Microbiología Veterinaria 4 (MB-066, MB-097, MB-179); MB-420 Entomología Veterinaria 4 (MB-107, MB-118, MB-169); MB-430 Hematología Veterinaria 3 (MB-138, MB-159, MB-179, MB-128). Segundo período: MB-440 Serología Veterinaria 3 (MB-410, MB-420, MB-430); MB-450 Parasitología Veterinaria 4 (MB-410, MB-420, MB-430); MB-460 Investigación en Microbiología Veterinaria 4 (MB-410, MB-420, MB-430); MB-470 Control Microbiológico de Plagas 4 (MB-410, MB-420, MB-430). Tercer período: MB-480 Práctica General en Microbiología Veterinaria 6 (MB-440, MB-450, MB-470, MB-460); MB-490 Seminario Microbiología Veterinaria 1 (MB-440, MB-450, MB-470, MB-460). Subtotal: 9 asignaturas / 33 UV. Título según orientación: Doctor en Microbiología con Orientación en Análisis Clínico / Microbiología Industrial / Microbiología Veterinaria. Compite por cupo (90 cupos dos veces al año, pág. 1). Todo requisito codificado del tronco existe en el plan. El PDF advierte que es una síntesis informativa y su versión oficial está en la Secretaría General, última revisión marzo 2026."
+}

@@ -1,0 +1,450 @@
+{
+  "carrera": "Licenciatura en Artes Visuales",
+  "facultad": "Humanidades y Artes",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Artes-Visuales-2026.pdf",
+  "revision": "última revisión marzo, 2026",
+  "duracion": "4 años (12 trimestres) según la oferta; el PDF imprime «Duración de la Carrera: años (12 trimestres)» sin el número, 49 clases.",
+  "total_asignaturas": 51,
+  "total_uv": 184,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "AVE-0101",
+          "nombre": "Introducción a las Artes Visuales",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AVE-0201",
+          "nombre": "Taller de Fotografía I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AVE-0301",
+          "nombre": "Historia del Arte Universal",
+          "uv": 4,
+          "requisitos": [
+            "AVE-0101"
+          ]
+        },
+        {
+          "codigo": "AVE-0401",
+          "nombre": "Taller de Dibujo I",
+          "uv": 4,
+          "requisitos": [
+            "AVE-0101"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Lenguas Extranjeras I",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "AVE-0501",
+          "nombre": "Taller de Pintura I",
+          "uv": 4,
+          "requisitos": [
+            "AVE-0401"
+          ]
+        },
+        {
+          "codigo": "AVE-0601",
+          "nombre": "Taller Espacio Volumen Construcción I",
+          "uv": 4,
+          "requisitos": [
+            "AVE-0401"
+          ]
+        },
+        {
+          "codigo": "AVE-0701",
+          "nombre": "Taller de Dibujo II",
+          "uv": 4,
+          "requisitos": [
+            "AVE-0401"
+          ]
+        },
+        {
+          "codigo": "AVE-0801",
+          "nombre": "Taller de Fotografía II",
+          "uv": 4,
+          "requisitos": [
+            "AVE-0201"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Lenguas Extranjeras Ii",
+          "uv": 4,
+          "requisitos": [
+            "Lenguas Extranjeras I"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "AAVE-0902",
+          "nombre": "Taller de pintura ii",
+          "uv": 4,
+          "requisitos": [
+            "AVE-0501"
+          ]
+        },
+        {
+          "codigo": "AVE-1002",
+          "nombre": "Taller Espacio Volumen Construcción II",
+          "uv": 4,
+          "requisitos": [
+            "AVE-0601"
+          ]
+        },
+        {
+          "codigo": "AVE-1102",
+          "nombre": "Historia del Arte Latinoamericano",
+          "uv": 3,
+          "requisitos": [
+            "AVE-0301"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Lenguas Extranjeras III",
+          "uv": 4,
+          "requisitos": [
+            "Lenguas Extranjeras II"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "AN-101",
+          "nombre": "Antropología General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AVE-1202",
+          "nombre": "Analisis de la Imagen",
+          "uv": 4,
+          "requisitos": [
+            "AVE-0801",
+            "AVE-0902"
+          ]
+        },
+        {
+          "codigo": "AVE-1302",
+          "nombre": "Ontología y Epistemología de las Artes",
+          "uv": 3,
+          "requisitos": [
+            "FF-101"
+          ]
+        },
+        {
+          "codigo": "PS-101",
+          "nombre": "Psicología General",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "AVE-1402",
+          "nombre": "Patrimonio Cultural",
+          "uv": 4,
+          "requisitos": [
+            "AVE-1102"
+          ]
+        },
+        {
+          "codigo": "AVE-1502",
+          "nombre": "Arte Contexto y Sociedad",
+          "uv": 4,
+          "requisitos": [
+            "SC-101"
+          ]
+        },
+        {
+          "codigo": "AVE-1602",
+          "nombre": "Estética",
+          "uv": 3,
+          "requisitos": [
+            "AVE-1202"
+          ]
+        },
+        {
+          "codigo": "MM-100",
+          "nombre": "Introducción a la Estadística Social",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AVE-1702",
+          "nombre": "Educación en Artes",
+          "uv": 4,
+          "requisitos": [
+            "AVE-1302",
+            "PS-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "AVE-1803",
+          "nombre": "Ilustración y Comic",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AVE-1903",
+          "nombre": "Taller de Cerámica i",
+          "uv": 4,
+          "requisitos": [
+            "AVE-1002"
+          ]
+        },
+        {
+          "codigo": "AVE-2003",
+          "nombre": "Taller Arte y Cuerpo",
+          "uv": 3,
+          "requisitos": [
+            "AVE-1002"
+          ]
+        },
+        {
+          "codigo": "AVE-2103",
+          "nombre": "Investigación en Artes",
+          "uv": 4,
+          "requisitos": [
+            "MM-100"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "AVE-2203",
+          "nombre": "Arte Digital",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "AVE-2303",
+          "nombre": "Taller de Sistemas de Impresión",
+          "uv": 4,
+          "requisitos": [
+            "AVE-1803"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Ciencias",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "AVE-2403",
+          "nombre": "Etica en las Artes",
+          "uv": 4,
+          "requisitos": [
+            "AVE-2103"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "AVE-2503",
+          "nombre": "Arte en la Re#d",
+          "uv": 4,
+          "requisitos": [
+            "AVE-2203"
+          ]
+        },
+        {
+          "codigo": "AVE-2603",
+          "nombre": "Artes Digitales Aplicadas i",
+          "uv": 3,
+          "requisitos": [
+            "AVE-2203"
+          ]
+        },
+        {
+          "codigo": "AVE-2703",
+          "nombre": "Instalaciones Interactivas",
+          "uv": 4,
+          "requisitos": [
+            "AVE-2203"
+          ]
+        },
+        {
+          "codigo": "AVE-2803",
+          "nombre": "Instalaciones Artísticas",
+          "uv": 4,
+          "requisitos": [
+            "AVE-1002"
+          ]
+        },
+        {
+          "codigo": "AVE-2003",
+          "nombre": "Gestión de Mercados del Arte",
+          "uv": 4,
+          "requisitos": [
+            "AVE-2403"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "AVE-3004",
+          "nombre": "Video Arte",
+          "uv": 4,
+          "requisitos": [
+            "AVE-2203"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva i",
+          "uv": 3,
+          "requisitos": [
+            "AVE-2003"
+          ]
+        },
+        {
+          "codigo": "AVE-3104",
+          "nombre": "Arte 3d",
+          "uv": 4,
+          "requisitos": [
+            "AVE-2803"
+          ]
+        },
+        {
+          "codigo": "AVE-3204",
+          "nombre": "Curaduría",
+          "uv": 4,
+          "requisitos": [
+            "AVE-2003"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva Ii",
+          "uv": 3,
+          "requisitos": [
+            "AVE-2303"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "AVE-3304",
+          "nombre": "Arte de Contexto",
+          "uv": 3,
+          "requisitos": [
+            "AVE-1502"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Electiva Iii",
+          "uv": 3,
+          "requisitos": [
+            "AVE-3204"
+          ]
+        },
+        {
+          "codigo": "AVE-3404",
+          "nombre": "Proyecto Final de Artes VIsuales",
+          "uv": 4,
+          "requisitos": [
+            "AVE-3204"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional Supervisada 1",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo segundo período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Práctica Profesional Supervisada 2",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Carrera nueva (inicio anunciado I PAC 2027; en la oferta sin marca «No Disponible», CU). 49 clases declaradas: la tabla trae 49 asignaturas con CA más las 2 Prácticas Profesionales Supervisadas sin código, CA ni requisito impresos (uv=null); total_asignaturas cuenta las 51 filas y total_uv suma solo los CA impresos. Anomalías tal cual en el PDF: en Sexto período se repite una fila «AVE-0101 Introducción a las» sin CA ni requisito (duplicado de imprenta, no incluida como asignatura); código «AAVE-0902» con doble A (citado como requisito AVE-0902 en AVE-1202); AVE-2003 duplicado (Taller Arte y Cuerpo en 7.º y Gestión de Mercados del Arte en 9.º; Electiva i y Curaduría citan AVE-2003 como requisito); «Arte en la Re#d», «Analisis», «Etica», «Arte 3d», «VIsuales» y minúsculas Ii/i tal cual; PS-101 Psicología General 5 CA sin requisito impreso; requisitos textuales «Lenguas Extranjeras I/II» para las optativas de idiomas. 800 horas de práctica como requisito de graduación."
+}

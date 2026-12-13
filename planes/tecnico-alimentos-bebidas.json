@@ -1,0 +1,223 @@
+{
+  "carrera": "Técnico Universitario en Alimentos y Bebidas (TUAB)",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://daft.unah.edu.hn/dmsdocument/19444-alimentos-y-bebidas-2024-pdf",
+  "revision": "última revisión marzo 2023",
+  "duracion": "2.5 años (oferta académica; 4 períodos académicos + práctica)",
+  "total_asignaturas": 25,
+  "total_uv": 81,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EE-101",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TAB-010",
+          "nombre": "Legislación Turística y Hotelera",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "TAB-012",
+          "nombre": "Entorno Hotelero y Turístico",
+          "uv": 2,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "TAB-100",
+          "nombre": "Ingles Técnico I",
+          "uv": 2,
+          "requisitos": [
+            "T:Aprobar I Período"
+          ]
+        },
+        {
+          "codigo": "TAB-101",
+          "nombre": "Francés Técnico I",
+          "uv": 2,
+          "requisitos": [
+            "T:Aprobar I Período"
+          ]
+        },
+        {
+          "codigo": "TAB-102",
+          "nombre": "Técnicas Profesionales I (Cocina; restaurante, bar e ingeniería de cocina)",
+          "uv": 6,
+          "requisitos": [
+            "T:Aprobar I Período"
+          ]
+        },
+        {
+          "codigo": "TAB-103",
+          "nombre": "Gestión Hotelera I",
+          "uv": 6,
+          "requisitos": [
+            "T:Aprobar I Período"
+          ]
+        },
+        {
+          "codigo": "TAB-104",
+          "nombre": "Higiene y Nutrición alimenticia I",
+          "uv": 2,
+          "requisitos": [
+            "T:Aprobar I Período"
+          ]
+        },
+        {
+          "codigo": "TAB-011",
+          "nombre": "Teoría Económica General y Aplicada",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "TAB-200",
+          "nombre": "Ingles Técnico II",
+          "uv": 2,
+          "requisitos": [
+            "T:Aprobar II Período"
+          ]
+        },
+        {
+          "codigo": "TAB-201",
+          "nombre": "Francés Técnico II",
+          "uv": 2,
+          "requisitos": [
+            "T:Aprobar II Período"
+          ]
+        },
+        {
+          "codigo": "TAB-202",
+          "nombre": "Técnicas Profesionales II (Cocina; restaurante, bar e ingeniería de cocina)",
+          "uv": 6,
+          "requisitos": [
+            "T:Aprobar II Período"
+          ]
+        },
+        {
+          "codigo": "TAB-203",
+          "nombre": "Gestión Hotelera II",
+          "uv": 6,
+          "requisitos": [
+            "T:Aprobar II Período"
+          ]
+        },
+        {
+          "codigo": "TAB-204",
+          "nombre": "Higiene y Nutrición Alimenticia II",
+          "uv": 2,
+          "requisitos": [
+            "T:Aprobar II Período"
+          ]
+        },
+        {
+          "codigo": "TAB-205",
+          "nombre": "Mercadeo I",
+          "uv": 2,
+          "requisitos": [
+            "T:Aprobar II Período"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "TAB-300",
+          "nombre": "Ingles Técnico III",
+          "uv": 3,
+          "requisitos": [
+            "T:Aprobar III Período"
+          ]
+        },
+        {
+          "codigo": "TAB-301",
+          "nombre": "Francés Técnico III",
+          "uv": 3,
+          "requisitos": [
+            "T:Aprobar III Período"
+          ]
+        },
+        {
+          "codigo": "TAB-302",
+          "nombre": "Técnicas Profesionales III (Cocina; restaurante, bar e ingeniería de cocina)",
+          "uv": 6,
+          "requisitos": [
+            "T:Aprobar III Período"
+          ]
+        },
+        {
+          "codigo": "TAB-303",
+          "nombre": "Gestión Hotelera III",
+          "uv": 6,
+          "requisitos": [
+            "T:Aprobar III Período"
+          ]
+        },
+        {
+          "codigo": "TAB-304",
+          "nombre": "Higiene Hotelera Alimenticia III",
+          "uv": 2,
+          "requisitos": [
+            "T:Aprobar III Período"
+          ]
+        },
+        {
+          "codigo": "TAB-305",
+          "nombre": "Mercadeo II",
+          "uv": 2,
+          "requisitos": [
+            "T:Aprobar III Período"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período (Práctica Profesional)",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Practica Profesional",
+          "uv": null,
+          "requisitos": [
+            "T:haber aprobado las asignaturas de los cuatro períodos académicos"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Se imparte en el Instituto Tecnológico Superior de Tela (ITST) y Ciudad Universitaria según la oferta. Sin totales impresos en el trifolio; la DAFT declara 83 créditos para la carrera. UV explícitas: 1.º=21, 2.º=18 sin TAB-011, 3.º=20, 4.º=22, suma 81; TAB-011 Teoría Económica General y Aplicada no imprime UV (verificado visualmente, uv=null), lo que explicaría los 83 si valiera 2, pero no se asumió. Requisitos textuales por bloque: 'Aprobar I/II/III Período' en casi todas las asignaturas de 2.º a 4.º; TAB-011 requisito 'Ninguno' pese a estar en segundo período. EE-101 Español General (en otros planes EG-011), literal. Quinto período = Práctica Profesional de 3 meses a tiempo completo sin código ni UV, más redacción del informe (3 semanas) y defensa/pruebas finales (2 semanas), registradas en notas y no como asignaturas. Notas impresas: compra de uniforme de cocina/restaurante y kit de cuchillos."
+}

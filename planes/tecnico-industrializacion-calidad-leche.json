@@ -1,0 +1,268 @@
+{
+  "carrera": "Técnico Universitario en Industrialización y Calidad de la Leche",
+  "facultad": "Facultad de Ingeniería",
+  "fuente_url": "https://daft.unah.edu.hn/dmsdocument/19932-tecnico-universitario-en-calidad-de-la-leche-2025-pdf",
+  "revision": "última revisión julio 2025",
+  "duracion": "Dos (2) años y un (1) período académico",
+  "total_asignaturas": 27,
+  "total_uv": 109,
+  "periodos": [
+    {
+      "nombre": "Primer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemáticas I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TTA-041",
+          "nombre": "Introducción a la tecnología de alimentos",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "TICL-062",
+          "nombre": "Introducción a la industria láctea y su marco regulatorio",
+          "uv": 3,
+          "requisitos": [
+            "TTA-041"
+          ]
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología general",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-110",
+          "nombre": "Química general",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "MB-113",
+          "nombre": "Microbiología General",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "QQ-221",
+          "nombre": "Química Orgánica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-110"
+          ]
+        },
+        {
+          "codigo": "TICL-123",
+          "nombre": "Fisiología de la lactancia",
+          "uv": 3,
+          "requisitos": [
+            "TICL-062",
+            "QQ-110"
+          ]
+        },
+        {
+          "codigo": "TICL-133",
+          "nombre": "Residencia en Planta I: Sala de ordeño y alimentación",
+          "uv": 5,
+          "requisitos": [
+            "TICL-062"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "AGE-102",
+          "nombre": "Administración",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-533",
+          "nombre": "Bioquímica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-221"
+          ]
+        },
+        {
+          "codigo": "TICL-174",
+          "nombre": "Microbiología y calidad de la leche",
+          "uv": 5,
+          "requisitos": [
+            "MB-113",
+            "TICL-123"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "TICL-185",
+          "nombre": "Ciencia y calidad de la leche",
+          "uv": 3,
+          "requisitos": [
+            "QQ-533",
+            "TICL-174"
+          ]
+        },
+        {
+          "codigo": "TICL-195",
+          "nombre": "Costos y organización de la Producción",
+          "uv": 5,
+          "requisitos": [
+            "AGE-102",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "TICL-205",
+          "nombre": "Procesamiento y tecnología de la leche",
+          "uv": 4,
+          "requisitos": [
+            "TICL-174"
+          ]
+        },
+        {
+          "codigo": "TICL-215",
+          "nombre": "Producción artesanal de lácteos en Centroamérica",
+          "uv": 2,
+          "requisitos": [
+            "TICL-174"
+          ]
+        },
+        {
+          "codigo": "TICL-225",
+          "nombre": "Residencia en Planta II: Procesamiento",
+          "uv": 5,
+          "requisitos": [
+            "TICL-133",
+            "TICL-174"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "TICL-236",
+          "nombre": "Manejo y procesamiento de subproductos agroindustriales",
+          "uv": 4,
+          "requisitos": [
+            "TICL-185",
+            "TICL-205"
+          ]
+        },
+        {
+          "codigo": "TICL-246",
+          "nombre": "Procesamiento y tecnología de los derivados de la leche",
+          "uv": 4,
+          "requisitos": [
+            "TICL-185",
+            "TICL-205"
+          ]
+        },
+        {
+          "codigo": "TICL-256",
+          "nombre": "Desarrollo de productos lácteos",
+          "uv": 4,
+          "requisitos": [
+            "TICL-185",
+            "TICL-205",
+            "TICL-225"
+          ]
+        },
+        {
+          "codigo": "TICL-266",
+          "nombre": "Negociación y habilidades comerciales",
+          "uv": 3,
+          "requisitos": [
+            "TICL-195"
+          ]
+        },
+        {
+          "codigo": "TICL-276",
+          "nombre": "Empaques y logística de productos",
+          "uv": 4,
+          "requisitos": [
+            "TICL-185",
+            "TICL-205",
+            "TICL-225"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": null,
+          "nombre": "Práctica profesional",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "Documento VOAE de 2 páginas (Facultad de Ingeniería, disponible en UNAH Choluteca); la tabla del plan está en la página 2. El PDF advierte: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General'.",
+    "La columna de créditos se encabeza 'CA' y el total impreso dice 'Total créditos académicos 109'; los valores se registraron como uv. Verificación: las 27 asignaturas con código suman 109 UV (20+17+16+18+19+19 por período I-VI), coincidiendo con el total impreso de la tabla.",
+    "Anomalía de totales: la introducción (pág. 1) afirma que el plan contempla '27 espacios de aprendizaje que corresponde a 110 créditos académicos', pero la tabla suma e imprime 109; se registró total_uv=109 por ser la suma verificada de la tabla. La misma introducción dice que 14 asignaturas son de formación específica TICL con 54 créditos, lo que sí coincide con la tabla (14 códigos TICL que suman 54 UV).",
+    "Práctica profesional (séptimo período): sin código ni UV impresos (codigo y uv en null) y no contada en las 27 asignaturas; requisito textual impreso: 'Haber cursado todos los espacios de aprendizaje de la carrera' (requisitos=[] por no ser código). Por eso periodos contiene 28 registros (27 asignaturas + práctica). El PDF no indica las horas de la práctica en la tabla; los requisitos de graduación (pág. 1) exigen aprobar la práctica profesional y el examen final de valoración de competencias.",
+    "Anomalías de impresión: el cuarto período se encabeza 'CUARTO PERÍODO / TERCER AÑO' aunque por secuencia (7 períodos en 2 años y 1 período) correspondería al segundo año; se transcribió tal cual. El pie de la pág. 2 dice 'TÉCNICO UNIVERSITARIO DE INDUSTRIALIZACION Y CALIAD DE LA LECHE' [sic: 'CALIAD', sin acento en INDUSTRIALIZACION y con 'DE' en vez de 'EN']; el perfil de la pág. 1 también usa 'TÉCNICO UNIVERSITARIO DE INDUSTRIALIZACION Y CALIDAD DE LA LECHE'. Grado impreso: 'Tecnólogo'; título por obtener: 'Tecnólogo en Industrialización y Calidad de la Leche'.",
+    "Requisitos múltiples impresos con ';' y, en TICL-236 y TICL-246, con ':' ('TICL-185:TICL-205'); se registraron todos como requisitos. Verificación: todos los códigos citados como requisito existen en el plan y pertenecen a períodos anteriores; sin códigos huérfanos ni duplicados.",
+    "Capitalización de nombres transcrita como se imprime (p. ej. 'Biología general', 'Costos y organización de la Producción')."
+  ]
+}

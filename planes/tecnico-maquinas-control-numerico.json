@@ -1,0 +1,297 @@
+{
+  "carrera": "Técnico Universitario en Máquinas y Herramientas de Control Numérico",
+  "facultad": "Ingeniería",
+  "fuente_url": "https://daft.unah.edu.hn/dmsdocument/19927-c-cortes-maquinas-herramientas-2025-cnc-pdf",
+  "revision": "última revisión marzo, 2025",
+  "duracion": "2 años y 2 períodos académicos",
+  "total_asignaturas": 31,
+  "total_uv": 118,
+  "periodos": [
+    {
+      "nombre": "Primer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "TCNC-021",
+          "nombre": "Introducción al mecanizado",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-110",
+          "nombre": "Matemática",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-111",
+          "nombre": "Geometría y Trigonometría",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "QQ-100",
+          "nombre": "Química Fundamental",
+          "uv": 4,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "TCNC-072",
+          "nombre": "Módulo de Mecánica de Banco",
+          "uv": 4,
+          "requisitos": [
+            "TCNC-021"
+          ]
+        },
+        {
+          "codigo": "IAG-102",
+          "nombre": "Computación",
+          "uv": 2,
+          "requisitos": []
+        },
+        {
+          "codigo": "DQ-101",
+          "nombre": "Dibujo I",
+          "uv": 2,
+          "requisitos": [
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "IN-101",
+          "nombre": "Inglés I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Primer año",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DQ-102",
+          "nombre": "Dibujo II",
+          "uv": 2,
+          "requisitos": [
+            "DQ-101"
+          ]
+        },
+        {
+          "codigo": "TCNC-143",
+          "nombre": "Metrología",
+          "uv": 3,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "FS-107",
+          "nombre": "Física Tecnólogo Universitario",
+          "uv": 6,
+          "requisitos": [
+            "MM-110",
+            "MM-111"
+          ]
+        },
+        {
+          "codigo": "INE-163",
+          "nombre": "Inglés Técnico",
+          "uv": 4,
+          "requisitos": [
+            "IN-101"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "TCNC-174",
+          "nombre": "Diseño asistido por computadora",
+          "uv": 4,
+          "requisitos": [
+            "DQ-102",
+            "IAG-102"
+          ]
+        },
+        {
+          "codigo": "TCNC-184",
+          "nombre": "Módulo de Torno y Fresadora Convencional",
+          "uv": 5,
+          "requisitos": [
+            "TCNC-072",
+            "TCNC-143"
+          ]
+        },
+        {
+          "codigo": "TCNC-194",
+          "nombre": "Ciencia de los Materiales",
+          "uv": 3,
+          "requisitos": [
+            "QQ-100",
+            "FS-107"
+          ]
+        },
+        {
+          "codigo": "TCNC-204",
+          "nombre": "Electricidad básica",
+          "uv": 4,
+          "requisitos": [
+            "FS-107"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "TCNC-215",
+          "nombre": "Módulo CAD/CAM",
+          "uv": 5,
+          "requisitos": [
+            "TCNC-174"
+          ]
+        },
+        {
+          "codigo": "TCNC-225",
+          "nombre": "Gestión de Mantenimiento Industrial",
+          "uv": 3,
+          "requisitos": [
+            "TCNC-184"
+          ]
+        },
+        {
+          "codigo": "TCNC-235",
+          "nombre": "Procesos de Manufactura",
+          "uv": 4,
+          "requisitos": [
+            "TCNC-143",
+            "TCNC-194"
+          ]
+        },
+        {
+          "codigo": "TCNC-245",
+          "nombre": "Módulo de Torno y Fresadora en CNC",
+          "uv": 6,
+          "requisitos": [
+            "TCNC-184",
+            "TCNC-194"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período / Segundo año",
+      "asignaturas": [
+        {
+          "codigo": "TCNC-256",
+          "nombre": "Elementos de Máquinas",
+          "uv": 2,
+          "requisitos": [
+            "TCNC-215",
+            "TCNC-235"
+          ]
+        },
+        {
+          "codigo": "AGEE-266",
+          "nombre": "Emprendimiento e Innovación",
+          "uv": 3,
+          "requisitos": [
+            "TCNC-245"
+          ]
+        },
+        {
+          "codigo": "TCNC-276",
+          "nombre": "Módulo de centros de maquinado CNC",
+          "uv": 6,
+          "requisitos": [
+            "TCNC-215",
+            "TCNC-245"
+          ]
+        },
+        {
+          "codigo": "IIG-286",
+          "nombre": "Metodología de Investigación Tecnológica",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Primer período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": "TCNC-297",
+          "nombre": "Proyecto de Innovación en Máquinas Herramientas CNC",
+          "uv": 6,
+          "requisitos": [
+            "AGEE-266",
+            "TCNC-276",
+            "IIG-286"
+          ]
+        },
+        {
+          "codigo": "TCNC-307",
+          "nombre": "Diseño Moldes y Dados",
+          "uv": 5,
+          "requisitos": [
+            "TCNC-245",
+            "TCNC-276"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período / Tercer año",
+      "asignaturas": [
+        {
+          "codigo": null,
+          "nombre": "400 Horas de Práctica Profesional Supervisada",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "PDF VOAE oficial más reciente localizado en dominios unah.edu.hn (título interno 'C Cortes Maquinas Herramientas 2025 CNC'); disponible en UNAH Cortés según la página 1. El PDF titula la carrera 'Técnico Universitario en Máquinas Herramientas CNC' y el título a obtener 'Técnico en Máquinas Herramientas CNC'; se conserva el nombre de la oferta académica en el campo carrera. Texto impreso: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General' última revisión marzo, 2025.",
+    "Totales impresos: Total Asignaturas 30; Total Unidades Valorativas 118. Verificación: 30 asignaturas con código (5+6+5+4+4+4+2) y suma por período 20+20+19+16+18+14+11=118, coincide con lo impreso. La columna de créditos alterna encabezado 'CA' y 'UV' entre períodos; los valores se registraron como uv.",
+    "400 Horas de Práctica Profesional Supervisada: viene en el segundo período del tercer año sin código ni UV, con requisito textual '100% Asignaturas Aprobadas' (requisitos=[] por no ser códigos). Se incluyó como fila con codigo y uv en null; por eso total_asignaturas=31 cuenta esa fila además de las 30 impresas, y total_uv=118 excluye la práctica.",
+    "Verificación de requisitos: todos los códigos citados como requisito existen como asignatura en la tabla. Los requisitos impresos con '/' se registraron como lista de ambos códigos.",
+    "Los nombres de período incluyen el año para desambiguar: en el PDF el año solo se imprime en el primer período de cada año ('PRIMER PERÍODO / PRIMER AÑO', etc.) y los demás solo dicen 'SEGUNDO PERÍODO'/'TERCER PERÍODO'. Erratas conservadas: encabezado 'Espacio de Aprediizaje' en el tercer año y 'Camus Cortés' en la dirección de la página 1."
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "carrera": "Licenciatura en Comercio Internacional",
+  "facultad": "Ciencias Económicas, Administrativas y Contables",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Comercio-Internacional-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "5 años (oferta académica; el PDF no imprime duración en años, 9 períodos)",
+  "total_asignaturas": 49,
+  "total_uv": 196,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "CI-721",
+          "nombre": "Historia del Comercio Internacional",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "CI-723",
+          "nombre": "Introducción al Comercio Internacional",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DET-175",
+          "nombre": "Métodos Cuantitativos I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa del Campo Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "CPE0304",
+          "nombre": "Contabilidad Financiera",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "AGE-102",
+          "nombre": "Administración",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DET-280",
+          "nombre": "Métodos Cuantitativos II",
+          "uv": 5,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "CE-020",
+          "nombre": "Principios de Economía",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "DAE-205",
+          "nombre": "Computación I",
+          "uv": 4,
+          "requisitos": [
+            "DET-175"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa del campo Humanidades",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "DAE-900",
+          "nombre": "Desarrollo Organizacional",
+          "uv": 4,
+          "requisitos": [
+            "AGE-102"
+          ]
+        },
+        {
+          "codigo": "CI-724",
+          "nombre": "Costo y Control Presupuestario",
+          "uv": 4,
+          "requisitos": [
+            "CPE0304"
+          ]
+        },
+        {
+          "codigo": "CE-040",
+          "nombre": "Microeconomía I",
+          "uv": 4,
+          "requisitos": [
+            "CE-020"
+          ]
+        },
+        {
+          "codigo": "DAE-305",
+          "nombre": "Computación II",
+          "uv": 4,
+          "requisitos": [
+            "DAE-205"
+          ]
+        },
+        {
+          "codigo": "AGE-245",
+          "nombre": "Empresa y Derecho",
+          "uv": 4,
+          "requisitos": [
+            "AGE-102"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "CF-030",
+          "nombre": "Métodos Cuantitativos en Finanzas I",
+          "uv": 4,
+          "requisitos": [
+            "DET-280"
+          ]
+        },
+        {
+          "codigo": "AGE-204",
+          "nombre": "Mercadotecnia I",
+          "uv": 4,
+          "requisitos": [
+            "CI-723"
+          ]
+        },
+        {
+          "codigo": "CI-729",
+          "nombre": "Aspecto Legales del Comercio Internacional",
+          "uv": 4,
+          "requisitos": [
+            "AGE-245"
+          ]
+        },
+        {
+          "codigo": "CE-075",
+          "nombre": "Macroeconomía I",
+          "uv": 4,
+          "requisitos": [
+            "CE-040"
+          ]
+        },
+        {
+          "codigo": "CI-728",
+          "nombre": "Cooperación Internacional e Integración Económica",
+          "uv": 4,
+          "requisitos": [
+            "CI-723"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa del Campo de las Lenguas Extranjeras",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "AGE-194",
+          "nombre": "Análisis Cuantitativo I",
+          "uv": 4,
+          "requisitos": [
+            "CF-030"
+          ]
+        },
+        {
+          "codigo": "CI-732",
+          "nombre": "Promoción de Mercados Externos",
+          "uv": 4,
+          "requisitos": [
+            "AGE-204"
+          ]
+        },
+        {
+          "codigo": "CI-730",
+          "nombre": "Estructura Económica y Mundial de Honduras",
+          "uv": 4,
+          "requisitos": [
+            "CE-075"
+          ]
+        },
+        {
+          "codigo": "CI-731",
+          "nombre": "Legislación y Practica Aduanera I",
+          "uv": 4,
+          "requisitos": [
+            "CI-729"
+          ]
+        },
+        {
+          "codigo": "CI-734",
+          "nombre": "Financiación en el Comercio Internacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-728"
+          ]
+        },
+        {
+          "codigo": "CI-720",
+          "nombre": "Ingles Técnico",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "CE-094",
+          "nombre": "Métodos y Técnicas de Investigación",
+          "uv": 4,
+          "requisitos": [
+            "AGE-194"
+          ]
+        },
+        {
+          "codigo": "CI-733",
+          "nombre": "Mercadotecnia Internacional I",
+          "uv": 4,
+          "requisitos": [
+            "AGE-204"
+          ]
+        },
+        {
+          "codigo": "CI-735",
+          "nombre": "Economía Internacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-730"
+          ]
+        },
+        {
+          "codigo": "CF-110",
+          "nombre": "Finanzas de Empresas",
+          "uv": 4,
+          "requisitos": [
+            "CI-734"
+          ]
+        },
+        {
+          "codigo": "CI-736",
+          "nombre": "Legislación y Practica Aduanera II",
+          "uv": 4,
+          "requisitos": [
+            "CI-731"
+          ]
+        },
+        {
+          "codigo": "CI-742",
+          "nombre": "Relaciones Institucionales, Protocolo y Ceremonial",
+          "uv": 4,
+          "requisitos": [
+            "CI-729"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "CI-738",
+          "nombre": "Investigación y Selección de Mercados Externos",
+          "uv": 4,
+          "requisitos": [
+            "CE-94"
+          ]
+        },
+        {
+          "codigo": "CI-746",
+          "nombre": "Mercadotecnía Internacional II",
+          "uv": 4,
+          "requisitos": [
+            "CI-733"
+          ]
+        },
+        {
+          "codigo": "CI-745",
+          "nombre": "Dirección Estratégica para Mercados Internacionales",
+          "uv": 4,
+          "requisitos": [
+            "CI-732"
+          ]
+        },
+        {
+          "codigo": "CI-739",
+          "nombre": "Política Económica",
+          "uv": 4,
+          "requisitos": [
+            "CI-735"
+          ]
+        },
+        {
+          "codigo": "CPE2009",
+          "nombre": "Mercado de Dinero y capitales",
+          "uv": 4,
+          "requisitos": [
+            "CF-110"
+          ]
+        },
+        {
+          "codigo": "CI-737",
+          "nombre": "Distribución Fisica de Mercados Externos",
+          "uv": 4,
+          "requisitos": [
+            "CI-733"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "CI-743",
+          "nombre": "Desarrollo de Productos y Control de Calidad para Exportación",
+          "uv": 4,
+          "requisitos": [
+            "CI-738"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa del Campo de las CC.NN",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "CI-741",
+          "nombre": "Operativa del comercio Internacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-737"
+          ]
+        },
+        {
+          "codigo": "CI-740",
+          "nombre": "Costos y Precios en el Comercio Internacional",
+          "uv": 4,
+          "requisitos": [
+            "CI-736"
+          ]
+        },
+        {
+          "codigo": "CI-747",
+          "nombre": "Negociaciones Comerciales Internacionales",
+          "uv": 4,
+          "requisitos": [
+            "CI-745"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "CI-748",
+          "nombre": "Formulación y Evaluación de Proyectos para Comercio Internacional",
+          "uv": 4,
+          "requisitos": [
+            "CF-110",
+            "CI-743"
+          ]
+        },
+        {
+          "codigo": "CI-755",
+          "nombre": "Requisito de Graduación Seminario de Investigación",
+          "uv": null,
+          "requisitos": []
+        }
+      ]
+    }
+  ],
+  "notas": "Totales impresos: Total Asignaturas: 49, Total Unidades Valorativas: 196, pero la tabla lista 50 registros (incluido CI-755 Seminario de Investigación sin UV ni requisito impresos) y las UV explícitas suman 194; discrepancia de 1 asignatura y 2 UV sin explicación en el PDF, conservada sin corregir (total_asignaturas/total_uv = valores impresos). Estructura aprobada por el Consejo Universitario en diciembre de 2010 según nota del PDF. Optativas de campo sin código. Requisito CE-94 (de CI-738) impreso sin el cero de CE-094; CPE0304 y CPE2009 sin guion, literales. Práctica Profesional Supervisada de 800 h y servicio social solo como requisitos de graduación."
+}

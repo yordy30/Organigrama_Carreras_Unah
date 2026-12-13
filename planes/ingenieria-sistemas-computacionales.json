@@ -1,0 +1,508 @@
+{
+ "carrera": "Ingeniería en Sistemas Computacionales",
+ "duracion": "5 años",
+ "facultad": "Ingeniería",
+ "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Ingenieria-en-Sistemas-Computacionales-2026.pdf",
+ "notas": "El folleto imprime MM-212 como requisito de FS-100; no existe en el plan, se usan MM-201 y MM-211. La Práctica Profesional requiere completar todas las asignaturas.",
+ "periodos": [
+  {
+   "asignaturas": [
+    {
+     "codigo": "ISC-101",
+     "nombre": "Introducción a la Ingeniería en Sistemas Computacionales",
+     "requisitos": [],
+     "uv": 4
+    },
+    {
+     "codigo": "EG-011",
+     "nombre": "Español General",
+     "requisitos": [],
+     "uv": 4
+    },
+    {
+     "codigo": "MM-110",
+     "nombre": "Matemática I",
+     "requisitos": [],
+     "uv": 5
+    },
+    {
+     "codigo": "SC-101",
+     "nombre": "Sociología",
+     "requisitos": [],
+     "uv": 4
+    },
+    {
+     "codigo": "IN-101",
+     "nombre": "Optativa I: Campo de las Lenguas Extranjeras (Inglés I)",
+     "requisitos": [],
+     "uv": 4
+    }
+   ],
+   "nombre": "Primer período / Primer año"
+  },
+  {
+   "asignaturas": [
+    {
+     "codigo": "ISC-102",
+     "nombre": "Programación Estructurada",
+     "requisitos": [
+      "ISC-101"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "FF-101",
+     "nombre": "Filosofía",
+     "requisitos": [],
+     "uv": 4
+    },
+    {
+     "codigo": "MM-111",
+     "nombre": "Geometría y Trigonometría",
+     "requisitos": [],
+     "uv": 5
+    },
+    {
+     "codigo": "IN-102",
+     "nombre": "Inglés II",
+     "requisitos": [
+      "IN-101"
+     ],
+     "uv": 4
+    }
+   ],
+   "nombre": "Segundo período / Primer año"
+  },
+  {
+   "asignaturas": [
+    {
+     "codigo": "ISC-103",
+     "nombre": "Programación Orientada a Objetos",
+     "requisitos": [
+      "ISC-102"
+     ],
+     "uv": 5
+    },
+    {
+     "codigo": "MM-201",
+     "nombre": "Cálculo I",
+     "requisitos": [
+      "MM-110",
+      "MM-111"
+     ],
+     "uv": 5
+    },
+    {
+     "codigo": "MM-211",
+     "nombre": "Vectores y Matrices",
+     "requisitos": [
+      "MM-110",
+      "MM-111"
+     ],
+     "uv": 3
+    },
+    {
+     "codigo": "IN-103",
+     "nombre": "Inglés III",
+     "requisitos": [
+      "IN-102"
+     ],
+     "uv": 4
+    }
+   ],
+   "nombre": "Tercer período / Primer año"
+  },
+  {
+   "asignaturas": [
+    {
+     "codigo": "MM-420",
+     "nombre": "Matemática Discreta",
+     "requisitos": [
+      "MM-110"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "MM-202",
+     "nombre": "Cálculo II",
+     "requisitos": [
+      "MM-201",
+      "MM-211"
+     ],
+     "uv": 5
+    },
+    {
+     "codigo": "FS-100",
+     "nombre": "Física I",
+     "requisitos": [
+      "MM-201",
+      "MM-211"
+     ],
+     "uv": 5
+    },
+    {
+     "codigo": "HH-101",
+     "nombre": "Historia de Honduras",
+     "requisitos": [],
+     "uv": 4
+    }
+   ],
+   "nombre": "Primer período / Segundo año"
+  },
+  {
+   "asignaturas": [
+    {
+     "codigo": "ISC-204",
+     "nombre": "Paradigmas de Programación",
+     "requisitos": [
+      "ISC-103"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "MM-401",
+     "nombre": "Estadística I",
+     "requisitos": [
+      "MM-202"
+     ],
+     "uv": 3
+    },
+    {
+     "codigo": "FS-200",
+     "nombre": "Física II",
+     "requisitos": [
+      "FS-100",
+      "MM-202"
+     ],
+     "uv": 5
+    },
+    {
+     "codigo": "OPT-II",
+     "nombre": "Optativa II: Campo de las Humanidades",
+     "requisitos": [],
+     "uv": 3
+    }
+   ],
+   "nombre": "Segundo período / Segundo año"
+  },
+  {
+   "asignaturas": [
+    {
+     "codigo": "OPT-III",
+     "nombre": "Optativa III: Campo de las Artes y del Deporte",
+     "requisitos": [],
+     "uv": 3
+    },
+    {
+     "codigo": "ISC-211",
+     "nombre": "Estructuras de Datos",
+     "requisitos": [
+      "MM-420",
+      "MM-211",
+      "ISC-103"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "AGE-102",
+     "nombre": "Administración",
+     "requisitos": [
+      "MM-401"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "IE-326",
+     "nombre": "Instalaciones Eléctricas para Centros de Datos",
+     "requisitos": [
+      "FS-200"
+     ],
+     "uv": 4
+    }
+   ],
+   "nombre": "Tercer período / Segundo año"
+  },
+  {
+   "asignaturas": [
+    {
+     "codigo": "ISC-321",
+     "nombre": "Fundamentos de Base de Datos",
+     "requisitos": [
+      "MM-420"
+     ],
+     "uv": 5
+    },
+    {
+     "codigo": "ISC-351",
+     "nombre": "Contabilidad Financiera",
+     "requisitos": [
+      "AGE-102"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-331",
+     "nombre": "Redes de Datos I",
+     "requisitos": [
+      "IE-326"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-333",
+     "nombre": "Sistemas Operativos I",
+     "requisitos": [
+      "ISC-211"
+     ],
+     "uv": 4
+    }
+   ],
+   "nombre": "Primer período / Tercer año"
+  },
+  {
+   "asignaturas": [
+    {
+     "codigo": "ISC-312",
+     "nombre": "Teoría de la Computación",
+     "requisitos": [
+      "ISC-211",
+      "ISC-204"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-341",
+     "nombre": "Sistemas de Información",
+     "requisitos": [
+      "ISC-351"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-332",
+     "nombre": "Redes de Datos II",
+     "requisitos": [
+      "ISC-331"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-334",
+     "nombre": "Sistemas Operativos II",
+     "requisitos": [
+      "ISC-333"
+     ],
+     "uv": 4
+    }
+   ],
+   "nombre": "Segundo período / Tercer año"
+  },
+  {
+   "asignaturas": [
+    {
+     "codigo": "ISC-305",
+     "nombre": "Programación Web",
+     "requisitos": [
+      "ISC-321"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-313",
+     "nombre": "Compiladores",
+     "requisitos": [
+      "ISC-312"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-306",
+     "nombre": "Análisis de Requerimientos",
+     "requisitos": [
+      "ISC-341",
+      "ISC-321"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-336",
+     "nombre": "Diseño Digital",
+     "requisitos": [
+      "ISC-334"
+     ],
+     "uv": 4
+    }
+   ],
+   "nombre": "Tercer período / Tercer año"
+  },
+  {
+   "asignaturas": [
+    {
+     "codigo": "ISC-407",
+     "nombre": "Programación Móvil",
+     "requisitos": [
+      "ISC-305"
+     ],
+     "uv": 5
+    },
+    {
+     "codigo": "ISC-414",
+     "nombre": "Inteligencia Artificial",
+     "requisitos": [
+      "ISC-313",
+      "MM-401"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-435",
+     "nombre": "Administración de Servidores",
+     "requisitos": [
+      "ISC-334",
+      "ISC-332"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-437",
+     "nombre": "Arquitectura de Computadoras",
+     "requisitos": [
+      "ISC-336"
+     ],
+     "uv": 4
+    }
+   ],
+   "nombre": "Primer período / Cuarto año"
+  },
+  {
+   "asignaturas": [
+    {
+     "codigo": "ISC-408",
+     "nombre": "Ingeniería del Software",
+     "requisitos": [
+      "ISC-306",
+      "ISC-407"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-422",
+     "nombre": "Administración de Base de Datos",
+     "requisitos": [
+      "ISC-321"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-442",
+     "nombre": "Seguridad Informática",
+     "requisitos": [
+      "ISC-435"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-443",
+     "nombre": "Industria de TI",
+     "requisitos": [
+      "ISC-306"
+     ],
+     "uv": 4
+    }
+   ],
+   "nombre": "Segundo período / Cuarto año"
+  },
+  {
+   "asignaturas": [
+    {
+     "codigo": "ISC-409",
+     "nombre": "Calidad de Software",
+     "requisitos": [
+      "ISC-408"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-423",
+     "nombre": "Ciencia de Datos",
+     "requisitos": [
+      "ISC-422"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-415",
+     "nombre": "Tecnologías Emergentes",
+     "requisitos": [
+      "ISC-305",
+      "ISC-437",
+      "ISC-332"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-445",
+     "nombre": "Proyectos de TI",
+     "requisitos": [
+      "ISC-443",
+      "ISC-442"
+     ],
+     "uv": 4
+    }
+   ],
+   "nombre": "Tercer período / Cuarto año"
+  },
+  {
+   "asignaturas": [
+    {
+     "codigo": "OPT-IV",
+     "nombre": "Optativa IV: Campo de las Ciencias Naturales",
+     "requisitos": [],
+     "uv": 3
+    },
+    {
+     "codigo": "ISC-552",
+     "nombre": "Seminario de Investigación",
+     "requisitos": [
+      "ISC-415",
+      "ISC-445",
+      "ISC-423"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-544",
+     "nombre": "Auditoría Informática",
+     "requisitos": [
+      "ISC-442",
+      "ISC-306"
+     ],
+     "uv": 4
+    },
+    {
+     "codigo": "ISC-546",
+     "nombre": "Ejecución de Proyectos de TI",
+     "requisitos": [
+      "ISC-445"
+     ],
+     "uv": 4
+    }
+   ],
+   "nombre": "Primer período / Quinto año"
+  },
+  {
+   "asignaturas": [
+    {
+     "codigo": "PPS",
+     "nombre": "Práctica Profesional Supervisada (800 h)",
+     "requisitos": [],
+     "uv": 0
+    }
+   ],
+   "nombre": "Segundo período / Quinto año"
+  }
+ ],
+ "revision": "marzo 2026",
+ "total_asignaturas": 53,
+ "total_uv": 216
+}

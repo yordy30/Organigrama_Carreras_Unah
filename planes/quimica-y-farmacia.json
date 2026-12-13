@@ -1,0 +1,390 @@
+{
+  "carrera": "Licenciatura en Química y Farmacia",
+  "facultad": "Ciencias Químicas y Farmacia",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Quimica-y-Farmacia-2026.pdf",
+  "revision": "última revisión junio, 2026",
+  "duracion": "5 años",
+  "total_asignaturas": 41,
+  "total_uv": 184,
+  "periodos": [
+    {
+      "nombre": "Primer Período",
+      "asignaturas": [
+        {
+          "codigo": "MM-112",
+          "nombre": "Matemática I",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español I",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Lenguas Extranjeras",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo Período",
+      "asignaturas": [
+        {
+          "codigo": "MM-212",
+          "nombre": "Precálculo",
+          "uv": 5,
+          "requisitos": [
+            "MM-112"
+          ]
+        },
+        {
+          "codigo": "QQ-110",
+          "nombre": "Química General I",
+          "uv": 5,
+          "requisitos": [
+            "MM-112"
+          ]
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Ciencias Naturales",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer Período",
+      "asignaturas": [
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia General de Honduras",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FS-104",
+          "nombre": "Física General",
+          "uv": 4,
+          "requisitos": [
+            "MM-112"
+          ]
+        },
+        {
+          "codigo": "QQ-120",
+          "nombre": "Química II",
+          "uv": 5,
+          "requisitos": [
+            "QQ-110"
+          ]
+        },
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto Período",
+      "asignaturas": [
+        {
+          "codigo": "QQ-218",
+          "nombre": "Química Analítica I",
+          "uv": 5,
+          "requisitos": [
+            "QQ-120",
+            "MM-212"
+          ]
+        },
+        {
+          "codigo": "MM-320",
+          "nombre": "Cálculo I",
+          "uv": 5,
+          "requisitos": [
+            "MM-212"
+          ]
+        },
+        {
+          "codigo": "QQ-131",
+          "nombre": "Química III",
+          "uv": 5,
+          "requisitos": [
+            "QQ-110"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Campo de Humanidades",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto Período",
+      "asignaturas": [
+        {
+          "codigo": "QQ-213",
+          "nombre": "Química IV",
+          "uv": 5,
+          "requisitos": [
+            "QQ-120"
+          ]
+        },
+        {
+          "codigo": "QQ-312",
+          "nombre": "Físico-Química I",
+          "uv": 5,
+          "requisitos": [
+            "QQ-218",
+            "FS-104",
+            "MM-320"
+          ]
+        },
+        {
+          "codigo": "QQ-222",
+          "nombre": "Química Analítica II",
+          "uv": 5,
+          "requisitos": [
+            "QQ-218"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto Período",
+      "asignaturas": [
+        {
+          "codigo": "CQ-426",
+          "nombre": "Botánica Farmacéutica",
+          "uv": 5,
+          "requisitos": [
+            "BI-121",
+            "QQ-213"
+          ]
+        },
+        {
+          "codigo": "CQ-323",
+          "nombre": "Química Analítica III",
+          "uv": 5,
+          "requisitos": [
+            "QQ-222",
+            "QQ-312"
+          ]
+        },
+        {
+          "codigo": "QQ-223",
+          "nombre": "Química V",
+          "uv": 5,
+          "requisitos": [
+            "QQ-213"
+          ]
+        },
+        {
+          "codigo": "AH-221",
+          "nombre": "Anatomía Macroscópica",
+          "uv": 4,
+          "requisitos": [
+            "BI-121"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo Período",
+      "asignaturas": [
+        {
+          "codigo": "QQ-321",
+          "nombre": "Bioquímica",
+          "uv": 5,
+          "requisitos": [
+            "QQ-223",
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "CQ-414",
+          "nombre": "Química Analítica IV",
+          "uv": 5,
+          "requisitos": [
+            "CQ-323",
+            "QQ-333"
+          ]
+        },
+        {
+          "codigo": "MB-311",
+          "nombre": "Microbiología y Parasitología",
+          "uv": 3,
+          "requisitos": [
+            "QQ-213",
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "QQ-333",
+          "nombre": "Química VI",
+          "uv": 4,
+          "requisitos": [
+            "QQ-223"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo Período",
+      "asignaturas": [
+        {
+          "codigo": "QQ-516",
+          "nombre": "Química Clínica",
+          "uv": 4,
+          "requisitos": [
+            "QQ-321"
+          ]
+        },
+        {
+          "codigo": "CQ-425",
+          "nombre": "Química Analítica V",
+          "uv": 5,
+          "requisitos": [
+            "CQ-414"
+          ]
+        },
+        {
+          "codigo": "FI-422",
+          "nombre": "Fisiología",
+          "uv": 4,
+          "requisitos": [
+            "AH-221",
+            "QQ-321"
+          ]
+        },
+        {
+          "codigo": "CQ-321",
+          "nombre": "Farmacognosia I",
+          "uv": 5,
+          "requisitos": [
+            "CQ-426",
+            "CQ-323",
+            "QQ-333"
+          ]
+        },
+        {
+          "codigo": "TF-320",
+          "nombre": "Operaciones Básicas",
+          "uv": 3,
+          "requisitos": [
+            "QQ-312"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno Período",
+      "asignaturas": [
+        {
+          "codigo": "TF-411",
+          "nombre": "Farmacotecnia I",
+          "uv": 5,
+          "requisitos": [
+            "CQ-321",
+            "QQ-312",
+            "TF-320"
+          ]
+        },
+        {
+          "codigo": "TF-421",
+          "nombre": "Farmacología I",
+          "uv": 6,
+          "requisitos": [
+            "CQ-414",
+            "FI-422"
+          ]
+        },
+        {
+          "codigo": "CQ-412",
+          "nombre": "Farmacognosia II",
+          "uv": 5,
+          "requisitos": [
+            "CQ-321"
+          ]
+        },
+        {
+          "codigo": "MM-241",
+          "nombre": "Bioestadística",
+          "uv": 5,
+          "requisitos": [
+            "MM-112"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo Período",
+      "asignaturas": [
+        {
+          "codigo": "TF-517",
+          "nombre": "Farmacología II",
+          "uv": 6,
+          "requisitos": [
+            "TF-421"
+          ]
+        },
+        {
+          "codigo": "TF-422",
+          "nombre": "Farmacotécnia II",
+          "uv": 5,
+          "requisitos": [
+            "TF-411",
+            "TF-320",
+            "CQ-321",
+            "QQ-312"
+          ]
+        },
+        {
+          "codigo": "CQ-420",
+          "nombre": "Ciencia de los Alimentos",
+          "uv": 5,
+          "requisitos": [
+            "QQ-321",
+            "QQ-333",
+            "CQ-323"
+          ]
+        },
+        {
+          "codigo": "QQ-500",
+          "nombre": "Química Ambiental",
+          "uv": 3,
+          "requisitos": [
+            "QQ-131",
+            "BI-121"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "ESTRUCTURA Y TOTALES: La oferta académica la lista como 'Licenciatura en Química y Farmacia' (Facultad: Química y Farmacia, presencial, solo CU — Ciudad Universitaria —, duración 5.0 años, PHUMA 850, compite por cupo); el PDF VOAE la titula 'Licenciatura en Ciencias Químicas y Farmacia', Facultad de Ciencias Químicas y Farmacia, grado Licenciatura y título a obtener Doctor(a) en Ciencias Químicas y Farmacia, disponible en UNAH Ciudad Universitaria. El arreglo 'periodos' trae SOLO el tronco común (primer a décimo período): 41 asignaturas y 184 UV sumados de la tabla (por período: 16+17+18+18+18+19+17+21+21+19); total_asignaturas y total_uv corresponden a ese tronco común, porque tras él el estudiante sigue UNA de tres orientaciones de dos períodos cada una, detalladas completas abajo. El PDF no imprime totales de UV por período ni de la carrera, así que todos los totales son sumas de la tabla, no cifras impresas. Recorridos completos (tronco + orientación, sin optativas de orientación): Farmacia 50 asignaturas / 228 UV; Tecnología de Alimentos 50 / 224 UV; Química 51 / 226 UV. ORIENTACIÓN FARMACIA (código, asignatura, UV, requisito, tal como se imprime): PRIMER PERÍODO: TF-521 Farmacología III, 5, TF-517; TF-513 Farmacotecnia III, 6, TF-422; TF-515 Fisiopatología, 4, FI-422 y MB-311; TF-510 Toxicología, 5, TF-421 y CQ-414. SEGUNDO PERÍODO: TF-520 Farmacia Hospitalaria, 5, TF-515, TF-517 y QQ-516; TF-524 Farmacotecnia IV., 6, MM-241 y TF-513; TF-526 Farmacia Industrial., 5, TF-513; CQ-430 Análisis de Drogas y Medicamentos, 4, CQ-414; TF-008 Seminario de Investigación, 4, ** (sin códigos de requisito; ver nota ** abajo). OPTATIVAS: TF528 Farmacia Comunitaria, 3, TF-517 y TF-513; QF-102 Administración General, 3, MM-212. Subtotal orientación sin optativas: 9 asignaturas / 44 UV (20+24). ORIENTACIÓN TECNOLOGÍA DE ALIMENTOS (el PDF imprime el encabezado 'ORIENTACIÓN TECNOLOGIA DE ALIMENTOS', sin tilde): PRIMER PERÍODO: CQ-510 Nutrición, 4, CQ-420 y FI-422; CQ-511 Tecnología de Alimentos I., 5, CQ-420, TF-320 y MB-311; CQ-501 Análisis de Alimentos I, 5, CQ-420 y CQ-323; CQ-500 Control de Calidad en la Industria Alimentaria, 3, CQ-420 y MM-241. SEGUNDO PERÍODO: CQ-522 Tecnología de Alimentos II, 5, CQ-511; CQ-502 Análisis de Alimentos II, 5, CQ-501 y MB-311; CQ-523 TecnologíadelAzucar y sus Derivados, 4, CQ-501 y CQ-511; CQ-520 Investigación de Procesos en Alimentos no Convencionales, 5, CQ-501, CQ-511 y CQ-500; TF-008 Seminario de Investigación, 4, **. OPTATIVAS: CQ-521 Elaboración de Productos Fermentados, 3, CQ-501 y CQ-511; CQ-525 Tecnología de Cereales., 3, CQ-501 y CQ-511. Subtotal orientación sin optativas: 9 asignaturas / 40 UV (17+23). ORIENTACIÓN QUÍMICA: PRIMER PERÍODO: MM-340 Calculo II para QQ y FF, 5, MM-320; CQ-500 Control de Calidad en la Industria Alimentaría, 3, CQ-420 y MM-241; QQ-512 Química Inorgánica II, 5, QQ-131; QQ-514 Termodinamica Química, 4, QQ-333; QQ-501 Química Industrial I, 4, CQ-425 y QQ-333. SEGUNDO PERÍODO: QQ-512 Fisicoquímica II, 5, QQ-312; QQ-525 Química Orgánica V, 4, QQ-514; QQ-502 Química Industrial II, 5, QQ-501; QQ-600 Tópicos Avanzados de Química, 3, CQ-425; TF-008 Seminario de Investigación, 4, **. OPTATIVAS: QQ-527 Química de los polímeros ó, 3, QQ-514; QQ-520 Química Agrícola, 3, QQ-514 (la 'ó' impresa tras QQ-527 sugiere elegir una de las dos; el PDF no lo explica). Subtotal orientación sin optativas: 10 asignaturas / 42 UV (21+21). El PDF no indica cuántas optativas de orientación deben aprobarse en ninguna de las tres orientaciones, por lo que no se incluyeron en los recorridos. CQ-500 figura en dos orientaciones (Tecnología de Alimentos y Química) y TF-008 Seminario de Investigación en las tres, con los mismos datos. **REQUISITOS PARA LLEVAR SEMINARIO DE INVESTIGACIÓN (nota impresa en el PDF): 1) Alumnos con índice académico entre el 40% y 60% con una o tres asignaturas que le falten para terminar su carrera. 2) Alumnos con índice académico entre el 61% y 70% con cuatro asignaturas que le falten para terminar su carrera. 3) Alumnos con índice académico mayor de 71% con cinco asignaturas que le falten para terminar su carrera. 4) Matricular la asignatura en el último período académico (Tomado del Acuerdo No. CU-0-049-04-2009). PRÁCTICA PROFESIONAL Y GRADUACIÓN: La práctica no aparece como asignatura ni como período en la tabla; en Aspectos Curriculares es requisito de graduación: completar el plan de estudios, Seminario de investigación, realizar 800 horas de Práctica Profesional Supervisada y horas de actividades culturales, artísticas, deportivas, científico-académicas y social (así impreso, con 'actividadedes'). ANOMALÍAS Y TRANSCRIPCIÓN: (1) Código duplicado en la Orientación Química: QQ-512 figura tanto para Química Inorgánica II (primer período) como para Fisicoquímica II (segundo período); se conserva tal como está impreso, sin corregir. (2) Códigos con formato irregular impreso, normalizados en 'periodos' y en esta nota: requisito 'MM212' de QQ-218 (se registra MM-212), 'MB- 311' con espacio (MB-311), 'CQ- 321' con espacio en el requisito de TF-422 (CQ-321) y la optativa 'TF528' sin guion en Farmacia. (3) Las 4 optativas del tronco común (Lenguas Extranjeras, Ciencias Naturales, Campo de Humanidades, Arte o Deporte) no traen código en el PDF; se registran con codigo vacío. (4) MB-311 imprime su requisito como 'QQ-213/BI-121' con barra; se registraron ambos códigos, sin que el PDF aclare si la barra es 'y' u 'o'. (5) CQ-414 Química Analítica IV (séptimo período) exige QQ-333 Química VI, que está en el mismo séptimo período. (6) Grafías impresas conservadas: 'Farmacotécnia II' con tilde frente a 'Farmacotecnia I/III/IV' sin ella, 'Calculo II' y 'Termodinamica Química' sin tilde, 'TecnologíadelAzucar' sin espacios ni tilde en Azúcar, 'Industria Alimentaría' con tilde en la Orientación Química frente a 'Alimentaria' en Tecnología de Alimentos, y puntos finales en 'Farmacotecnia IV.', 'Farmacia Industrial.', 'Tecnología de Alimentos I.' y 'Tecnología de Cereales.'. (7) La duración impresa es 5 años, pero la tabla lista 10 períodos de tronco común más 2 de orientación; el PDF no aclara la equivalencia. El propio documento advierte: 'Este plan de estudio es una síntesis informativa, proporcionado por el Coordinador de la Carrera, su versión oficial se encuentra en la Secretaría General última revisión junio 2026'."
+}

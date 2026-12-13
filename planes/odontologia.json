@@ -1,0 +1,597 @@
+{
+  "carrera": "Licenciatura en Odontología",
+  "facultad": "Odontología",
+  "fuente_url": "https://www.unah.edu.hn/assets/Admisiones/plan-de-estudios/Odontologia-2026.pdf",
+  "revision": "última revisión marzo 2026",
+  "duracion": "5 años y 1 año de Servicio Social. 11 períodos académicos.",
+  "total_asignaturas": 64,
+  "total_uv": 288,
+  "periodos": [
+    {
+      "nombre": "Primer período",
+      "asignaturas": [
+        {
+          "codigo": "BI-121",
+          "nombre": "Biología General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "QQ-103",
+          "nombre": "Química General",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "SC-101",
+          "nombre": "Sociología",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "IOE-569",
+          "nombre": "Informática",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "MM-112",
+          "nombre": "Matemática",
+          "uv": 5,
+          "requisitos": []
+        },
+        {
+          "codigo": "EG-011",
+          "nombre": "Español",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Segundo período",
+      "asignaturas": [
+        {
+          "codigo": "QQ-214",
+          "nombre": "Química Orgánica",
+          "uv": 5,
+          "requisitos": [
+            "QQ-103",
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "MM-241",
+          "nombre": "Bioestadística",
+          "uv": 4,
+          "requisitos": [
+            "MM-112"
+          ]
+        },
+        {
+          "codigo": "FS-104",
+          "nombre": "Física General",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "FF-101",
+          "nombre": "Filosofía",
+          "uv": 4,
+          "requisitos": []
+        },
+        {
+          "codigo": "HH-101",
+          "nombre": "Historia de Honduras",
+          "uv": 4,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Tercer período",
+      "asignaturas": [
+        {
+          "codigo": "",
+          "nombre": "Optativa de Ciencias Naturales",
+          "uv": 3,
+          "requisitos": [
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Humanidades",
+          "uv": 3,
+          "requisitos": [
+            "FF-101",
+            "HH-101"
+          ]
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Arte o Deporte",
+          "uv": 3,
+          "requisitos": []
+        },
+        {
+          "codigo": "",
+          "nombre": "Optativa de Lenguas",
+          "uv": 4,
+          "requisitos": [
+            "EG-011"
+          ]
+        },
+        {
+          "codigo": "IOE-041",
+          "nombre": "Introducción a la Odontología",
+          "uv": 3,
+          "requisitos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Cuarto período",
+      "asignaturas": [
+        {
+          "codigo": "AM-221",
+          "nombre": "Anatomía Macroscópica",
+          "uv": 7,
+          "requisitos": [
+            "QQ-214",
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "NA-111",
+          "nombre": "Neuroanatomía",
+          "uv": 7,
+          "requisitos": [
+            "QQ-214",
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "EL-111",
+          "nombre": "Embriología General",
+          "uv": 7,
+          "requisitos": [
+            "QQ-214",
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "HX-101",
+          "nombre": "Histología General",
+          "uv": 7,
+          "requisitos": [
+            "QQ-214",
+            "BI-121"
+          ]
+        },
+        {
+          "codigo": "OSE-082",
+          "nombre": "Odontología Sanitaria I",
+          "uv": 3,
+          "requisitos": [
+            "IOE-041",
+            "MM-241"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Quinto período",
+      "asignaturas": [
+        {
+          "codigo": "AME-184",
+          "nombre": "Anatomía y Modelado Dental",
+          "uv": 3,
+          "requisitos": [
+            "AM-221"
+          ]
+        },
+        {
+          "codigo": "ACE-194",
+          "nombre": "Anatomía de Cabeza y Cuello",
+          "uv": 4,
+          "requisitos": [
+            "AM-221",
+            "NA-111"
+          ]
+        },
+        {
+          "codigo": "FM-111",
+          "nombre": "Fisiología",
+          "uv": 4,
+          "requisitos": [
+            "AM-221",
+            "NA-111"
+          ]
+        },
+        {
+          "codigo": "MB-111",
+          "nombre": "Microbiología",
+          "uv": 4,
+          "requisitos": [
+            "AM-221",
+            "NA-111"
+          ]
+        },
+        {
+          "codigo": "BQ-111",
+          "nombre": "Bioquímica",
+          "uv": 4,
+          "requisitos": [
+            "HX-101",
+            "EL 111"
+          ]
+        },
+        {
+          "codigo": "HEE-234",
+          "nombre": "Histología y Embriología Bucodental",
+          "uv": 3,
+          "requisitos": [
+            "HX-101",
+            "EL 111"
+          ]
+        },
+        {
+          "codigo": "OSE-173",
+          "nombre": "Odontología Sanitaria II",
+          "uv": 3,
+          "requisitos": [
+            "AM-221",
+            "OSE-082"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sexto período",
+      "asignaturas": [
+        {
+          "codigo": "OCE-265",
+          "nombre": "Oclusión",
+          "uv": 3,
+          "requisitos": [
+            "FM-111",
+            "AME-184"
+          ]
+        },
+        {
+          "codigo": "RDE-275",
+          "nombre": "Radiología",
+          "uv": 5,
+          "requisitos": [
+            "FS-104",
+            "ACE-194"
+          ]
+        },
+        {
+          "codigo": "PGE-285",
+          "nombre": "Patología General",
+          "uv": 3,
+          "requisitos": [
+            "MB-111",
+            "FM-111"
+          ]
+        },
+        {
+          "codigo": "POE-295",
+          "nombre": "Psicología Aplicada",
+          "uv": 4,
+          "requisitos": [
+            "NA-111",
+            "FM-111"
+          ]
+        },
+        {
+          "codigo": "FC-511",
+          "nombre": "Farmacología",
+          "uv": 4,
+          "requisitos": [
+            "BQ-111",
+            "MB-111"
+          ]
+        },
+        {
+          "codigo": "EPE-244",
+          "nombre": "Epidemiología",
+          "uv": 3,
+          "requisitos": [
+            "OSE-173"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Séptimo período",
+      "asignaturas": [
+        {
+          "codigo": "OPE-326",
+          "nombre": "Operatoria Dental I",
+          "uv": 3,
+          "requisitos": [
+            "HEE-234",
+            "OCE-265"
+          ]
+        },
+        {
+          "codigo": "ESE-336",
+          "nombre": "Estomatología I",
+          "uv": 3,
+          "requisitos": [
+            "PGE-285",
+            "RDE-275"
+          ]
+        },
+        {
+          "codigo": "SEE-346",
+          "nombre": "Semiología",
+          "uv": 4,
+          "requisitos": [
+            "PGE-285",
+            "FC-511"
+          ]
+        },
+        {
+          "codigo": "CBE-356",
+          "nombre": "Cirugía Bucal I",
+          "uv": 6,
+          "requisitos": [
+            "PGE-285",
+            "FC-511"
+          ]
+        },
+        {
+          "codigo": "TAE-366",
+          "nombre": "Terapéutica Aplicada",
+          "uv": 4,
+          "requisitos": [
+            "FC-511"
+          ]
+        },
+        {
+          "codigo": "MIE-315",
+          "nombre": "Metodología de la Investigación",
+          "uv": 3,
+          "requisitos": [
+            "EPE-244"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Octavo período",
+      "asignaturas": [
+        {
+          "codigo": "PRE-387",
+          "nombre": "Protesis Removible I",
+          "uv": 3,
+          "requisitos": [
+            "PE-326",
+            "CBE-356"
+          ]
+        },
+        {
+          "codigo": "OPE-397",
+          "nombre": "Operatoria Dental II",
+          "uv": 6,
+          "requisitos": [
+            "OPE-326",
+            "CBE356"
+          ]
+        },
+        {
+          "codigo": "ESE-407",
+          "nombre": "Estomatología II",
+          "uv": 5,
+          "requisitos": [
+            "ESE-336",
+            "SEE-340"
+          ]
+        },
+        {
+          "codigo": "CBE-417",
+          "nombre": "Cirugía Bucal II",
+          "uv": 6,
+          "requisitos": [
+            "CBE-356",
+            "TAE-366"
+          ]
+        },
+        {
+          "codigo": "PIE-427",
+          "nombre": "Periodoncia I",
+          "uv": 5,
+          "requisitos": [
+            "TAE-366",
+            "CBE-356"
+          ]
+        },
+        {
+          "codigo": "EDE-437",
+          "nombre": "Endodoncia I",
+          "uv": 3,
+          "requisitos": [
+            "OPE-326",
+            "TAE-366"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Noveno período",
+      "asignaturas": [
+        {
+          "codigo": "PRE-458",
+          "nombre": "Prótesis Removible II",
+          "uv": 5,
+          "requisitos": [
+            "PRE-387",
+            "OPE-397"
+          ]
+        },
+        {
+          "codigo": "OPE-468",
+          "nombre": "Operatoria Dental III",
+          "uv": 6,
+          "requisitos": [
+            "OPE-397",
+            "PIE-427"
+          ]
+        },
+        {
+          "codigo": "PAE-478",
+          "nombre": "Paidodoncia I",
+          "uv": 3,
+          "requisitos": [
+            "OPE-397",
+            "EDE-437"
+          ]
+        },
+        {
+          "codigo": "PFE-488",
+          "nombre": "Prótesis Fija I",
+          "uv": 4,
+          "requisitos": [
+            "PIE-427",
+            "OPE-397"
+          ]
+        },
+        {
+          "codigo": "PIE-498",
+          "nombre": "Periodoncia II",
+          "uv": 5,
+          "requisitos": [
+            "ESE-407",
+            "PIE-427"
+          ]
+        },
+        {
+          "codigo": "EDE-508",
+          "nombre": "Endodoncia II",
+          "uv": 6,
+          "requisitos": [
+            "EDE-437",
+            "CBE-417"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo período",
+      "asignaturas": [
+        {
+          "codigo": "PAE-529",
+          "nombre": "Paidodoncia II",
+          "uv": 5,
+          "requisitos": [
+            "PAE-478",
+            "OPE-468"
+          ]
+        },
+        {
+          "codigo": "ORE-539",
+          "nombre": "Ortodoncia I",
+          "uv": 4,
+          "requisitos": [
+            "PAE-478",
+            "PRE-548"
+          ]
+        },
+        {
+          "codigo": "PFE-549",
+          "nombre": "Prótesis Fija II",
+          "uv": 3,
+          "requisitos": [
+            "PFE-488",
+            "EDE-508"
+          ]
+        },
+        {
+          "codigo": "PTE-559",
+          "nombre": "Prótesis Total I",
+          "uv": 3,
+          "requisitos": [
+            "PFE-488",
+            "PIE-498"
+          ]
+        },
+        {
+          "codigo": "CIE-579",
+          "nombre": "Clínica Integral I",
+          "uv": 9,
+          "requisitos": [
+            "Asignaturas IX Periodo",
+            "MIE-315"
+          ]
+        },
+        {
+          "codigo": "CEE-589",
+          "nombre": "Clínicas Estomatológicas",
+          "uv": 10,
+          "requisitos": [
+            "Asignaturas IX Periodo"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Décimo primer período",
+      "asignaturas": [
+        {
+          "codigo": "ORE-591",
+          "nombre": "Ortodoncia II",
+          "uv": 5,
+          "requisitos": [
+            "PAE-529",
+            "ORE-539"
+          ]
+        },
+        {
+          "codigo": "PFE-601",
+          "nombre": "Prótesis Fija III",
+          "uv": 6,
+          "requisitos": [
+            "PFE-549"
+          ]
+        },
+        {
+          "codigo": "PTE-611",
+          "nombre": "Prótesis Total II",
+          "uv": 6,
+          "requisitos": [
+            "PTE-559"
+          ]
+        },
+        {
+          "codigo": "GOE-621",
+          "nombre": "Gestión de la Calidad Total en Odontología",
+          "uv": 3,
+          "requisitos": [
+            "Asignaturas X Periodo"
+          ]
+        },
+        {
+          "codigo": "OLE-631",
+          "nombre": "Odontología Legal y Forense",
+          "uv": 4,
+          "requisitos": [
+            "CIE-579"
+          ]
+        },
+        {
+          "codigo": "CIE-641",
+          "nombre": "Clínica Integral II",
+          "uv": 9,
+          "requisitos": [
+            "Asignaturas X Periodo"
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Única carrera de grado de la Facultad de Odontología en la oferta académica oficial de la UNAH (https://www.unah.edu.hn/oferta-academica, carrera/28): Licenciatura en Odontología, presencial, en Ciudad Universitaria (CU) y Campus Cortés (C.Cortes); duración en la oferta: 6.0 años. No hay técnicos universitarios ni otras licenciaturas de la facultad en la oferta; posgrados/especialidades excluidos por encargo. El PDF VOAE (trifolio, 2 págs.) dice: grado Licenciatura, título a obtener Doctor en Cirugía Dental, duración «5 Años y 1 año de Servicio Social», disponible en UNAH Ciudad Universitaria y UNAH Cortés, y «última revisión marzo 2026». La tabla trae 11 períodos (64 asignaturas incl. 4 optativas sin código del tercer período, transcritas con codigo=\"\") que suman 288 UV; los totales impresos por período (26, 21, 16, 31, 25, 22, 23, 28, 29, 34, 33) cuadran todos con la suma de sus filas. El PDF no imprime total general de asignaturas ni de UV: 64 / 288 es la suma de la tabla. El año de Servicio Social es requisito de graduación según el trifolio y NO viene como período ni asignatura en la tabla, por lo que no se agregó como período. Requisitos textuales transcritos tal cual en requisitos: CIE-579 «Asignaturas IX Periodo, MIE-315» y CEE-589 «Asignaturas IX Periodo» (décimo período); GOE-621 y CIE-641 «Asignaturas X Periodo» (décimo primer período). Requisitos huérfanos/mal impresos, transcritos tal cual sin corregir: PRE-387 pide «PE-326» (no existe en la tabla; presumiblemente OPE-326 Operatoria Dental I, sin asumir); OPE-397 pide «CBE356» (sin guion; existe CBE-356); ESE-407 pide «SEE-340» (no existe; Semiología es SEE-346); ORE-539 pide «PRE-548» (no existe; Prótesis Removible II es PRE-458, dígitos transpuestos); BQ-111 y HEE-234 piden «EL 111» (con espacio en vez de guion; existe EL-111). Separadores irregulares en el PDF (punto y coma en octavo período, punto en «PAE-529.ORE-539» de ORE-591) normalizados solo como separadores. Nombre «Protesis Removible I» (PRE-387) sin tilde tal como se imprime (las demás Prótesis sí llevan tilde). Códigos IOE-569 Informática (primer período) e IOE-041 Introducción a la Odontología (tercer período) tal como se imprimen."
+}
