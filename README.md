@@ -25,3 +25,5 @@ Pendientes: carreras de centros regionales no adscritas a una facultad y la orie
 Si encuentras un dato distinto al plan oficial de tu carrera, abre un *issue* indicando la carrera, el código de la asignatura y la fuente. Las correcciones se hacen contra el PDF oficial VOAE.
 
 Proyecto estudiantil sin afiliación oficial con la UNAH. La versión oficial de cada plan de estudios se encuentra en la Secretaría General de la universidad.
+
+<!-- despliegue -->
